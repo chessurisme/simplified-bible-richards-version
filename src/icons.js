@@ -27,6 +27,8 @@ import {
   Moon,
   Monitor,
   Eraser,
+  Search,
+  User,
 } from 'lucide';
 
 const ICONS = {
@@ -55,6 +57,8 @@ const ICONS = {
   'moon': Moon,
   'monitor': Monitor,
   'eraser': Eraser,
+  'search': Search,
+  'user': User,
 };
 
 // Turn every <i data-icon="name"></i> inside `root` into an SVG icon.

@@ -11,8 +11,6 @@ import { registerSW } from 'virtual:pwa-register'; // Workbox, via vite-plugin-p
 //   #/genesis/1/read/5      chapter text, jump to verse 5
 
 const app = document.getElementById('app');
-const topTitle = document.getElementById('top-title');
-const backBtn = document.getElementById('back-btn');
 const tools = document.getElementById('top-tools');
 
 const available = new Set(bookList); // book ids that have files
@@ -59,10 +57,11 @@ const esc = (s) =>
 
 const inline = (s) => esc(s).replace(/\*(?!\*)([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
 
-function setTop(title, backHref, toolsHtml = '') {
-  topTitle.textContent = title;
-  backBtn.hidden = !backHref;
-  if (backHref) backBtn.href = backHref;
+// The floating bar at the bottom: Home, Search, You (settings).
+function setTop(title, tab, toolsHtml = '') {
+  document.querySelectorAll('.dock-btn[data-tab]').forEach((a) =>
+    a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'),
+  );
   tools.innerHTML = toolsHtml;
   drawIcons(tools);
   document.title = title === 'Bible' ? 'Simplified Bible' : `${title} · Simplified Bible`;
@@ -189,7 +188,7 @@ function chapterHtml(book, n, ch) {
   return `
     <section class="chap" data-book="${book.id}" data-ch="${n}">
       <header class="read-head">
-        <p class="kicker">${icon('book-open', 16)}<span>${book.name}</span></p>
+        <a class="kicker" href="#/${book.id}/${n}">${icon('chevron-left', 16)}<span>${book.name}</span></a>
         <h1>Chapter ${n}</h1>
       </header>
       <div class="text">${textHtml(ch)}</div>
@@ -207,7 +206,7 @@ function flashVerse(root, v) {
 
 // ---------- pages ----------
 function booksPage() {
-  setTop('Bible', null, moreMenuHtml(false));
+  setTop('Bible', 'home', moreMenuHtml(false));
   const sections = SECTIONS.map(
     (s) => `
       <section class="group">
@@ -251,7 +250,7 @@ function booksPage() {
 }
 
 function chaptersPage(book) {
-  setTop(book.name, '#/', moreMenuHtml(false));
+  setTop(book.name, 'home', moreMenuHtml(false));
   const tiles = Array.from(
     { length: book.chapters },
     (_, i) =>
@@ -259,6 +258,7 @@ function chaptersPage(book) {
   ).join('');
   render(`
     <header class="hero">
+      <a class="crumb" href="#/">${icon('chevron-left', 16)}<span>All books</span></a>
       <h1>${book.name}</h1>
     </header>
     <div class="grid nums">${tiles}</div>
@@ -266,7 +266,7 @@ function chaptersPage(book) {
 }
 
 async function versesPage(book, n) {
-  setTop(`${book.name} ${n}`, `#/${book.id}`, moreMenuHtml(false));
+  setTop(`${book.name} ${n}`, 'home', moreMenuHtml(false));
   render(LOADING);
   let ch;
   try {
@@ -280,11 +280,76 @@ async function versesPage(book, n) {
   ).join('');
   render(`
     <header class="hero">
+      <a class="crumb" href="#/${book.id}">${icon('chevron-left', 16)}<span>${book.name}</span></a>
       <h1>${book.name} ${n}</h1>
     </header>
     <a class="wide-btn" href="#/${book.id}/${n}/read">${icon('book-open-text')}<span>Read whole chapter</span></a>
     <div class="grid nums">${tiles}</div>
   `);
+}
+
+// ---------- search ----------
+// Type a book ("gen", "1 cor") or a verse ("John 3:16", "ps 23").
+const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+function findBooks(text) {
+  const q = norm(text);
+  if (!q) return [];
+  const starts = BOOKS.filter((b) => norm(b.name).startsWith(q) || norm(b.abbr).startsWith(q) || b.id.replace(/-/g, '').startsWith(q));
+  const inside = BOOKS.filter((b) => !starts.includes(b) && norm(b.name).includes(q));
+  return [...starts, ...inside];
+}
+function searchResults(raw) {
+  const q = raw.trim();
+  if (!q) return `<p class="note">${icon('search', 14)}<span>Type a book, or a verse like John 3:16.</span></p>`;
+  const m = q.match(/^(.*?)\s*(\d+)(?:\s*[:.]\s*(\d+))?$/);
+  let books = m && m[1] ? findBooks(m[1]) : [];
+  let ch = 0;
+  let v = 0;
+  if (books.length) {
+    ch = Number(m[2]);
+    v = Number(m[3]) || 0;
+  } else books = findBooks(q);
+  if (!books.length) return `<p class="note">${icon('search', 14)}<span>No book matches “${esc(q)}”.</span></p>`;
+  const top = books[0];
+  const go =
+    ch && available.has(top.id) && ch <= top.chapters
+      ? `<a class="wide-btn" href="#/${top.id}/${ch}/read${v ? `/${v}` : ''}">${icon('book-open-text')}<span>Read ${top.name} ${ch}${v ? `:${v}` : ''}</span></a>`
+      : ch && !available.has(top.id)
+        ? `<p class="note">${icon('lock', 14)}<span>${top.name} is not added yet.</span></p>`
+        : '';
+  const tiles = books
+    .map((b) =>
+      available.has(b.id)
+        ? `<a class="tile" href="#/${b.id}" title="${b.name}">${b.abbr}<span class="sr-only"> ${b.name}</span></a>`
+        : `<span class="tile off" title="${b.name} (not added yet)">${b.abbr}<span class="sr-only"> ${b.name}, not added yet</span></span>`,
+    )
+    .join('');
+  return `${go}<div class="grid">${tiles}</div>`;
+}
+function searchPage(q = '') {
+  setTop('Search', 'search', moreMenuHtml(false));
+  render(`
+    <header class="hero"><h1>Search</h1></header>
+    <form class="search-box" role="search">
+      ${icon('search', 18)}
+      <input id="q" type="search" placeholder="Book or verse, like John 3:16" aria-label="Search books and verses"
+        autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" value="${esc(q)}" />
+    </form>
+    <div id="results">${searchResults(q)}</div>
+  `);
+  const input = app.querySelector('#q');
+  const out = app.querySelector('#results');
+  input.addEventListener('input', () => {
+    out.innerHTML = searchResults(input.value);
+    drawIcons(out);
+    history.replaceState(null, '', `#/search${input.value ? `/${encodeURIComponent(input.value)}` : ''}`);
+  });
+  app.querySelector('form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const first = out.querySelector('a.wide-btn, a.tile');
+    if (first) location.hash = first.getAttribute('href');
+  });
+  input.focus({ preventScroll: true });
 }
 
 // ---------- the "More" menu (…) ----------
@@ -294,7 +359,7 @@ function moreMenuHtml(reading = menuReading) {
     `<button data-theme-set="${value}" aria-pressed="${theme === value}" aria-label="${label}" title="${label}">${icon(ic, 16)}</button>`;
   return `
     <div class="more">
-      <button class="icon-btn" id="more-btn" aria-label="More options" title="More options" aria-haspopup="true" aria-expanded="false">${icon('ellipsis')}</button>
+      <button class="dock-btn" id="more-btn" aria-label="You: settings and bookmark" title="You" aria-haspopup="true" aria-expanded="false">${icon('user')}</button>
       <div class="more-panel" id="more-panel" hidden>
         <div class="more-row">
           <span class="lbl">${icon(theme === 'dark' ? 'moon' : theme === 'light' ? 'sun' : 'monitor', 18)}<span>Theme</span></span>
@@ -407,7 +472,7 @@ function paintBookmark(section) {
 
 // ---------- reading ----------
 async function readPage(book, n, verse) {
-  setTop(`${book.name} ${n}`, `#/${book.id}/${n}`, moreMenuHtml(true));
+  setTop(`${book.name} ${n}`, null, moreMenuHtml(true));
   render(LOADING);
   let ch;
   try {
@@ -520,7 +585,6 @@ function focusRead(book, n, ch, verse) {
   io.observe(sentinel);
 
   // As you scroll: update the title, and tuck the top bar away while reading down.
-  let lastY = scrollY;
   let ticking = false;
   let shown = `${book.id}/${n}`;
   const onScroll = () => {
@@ -528,17 +592,6 @@ function focusRead(book, n, ch, verse) {
     ticking = true;
     requestAnimationFrame(() => {
       ticking = false;
-      const y = scrollY;
-      const down = y > lastY + 4;
-      const up = y < lastY - 4;
-      if (down && y > 89) {
-        document.body.classList.add('bar-hidden');
-        setMenu(false);
-      } else if (up || y <= 89) {
-        document.body.classList.remove('bar-hidden');
-      }
-      lastY = y;
-
       let current = null;
       for (let i = chaps.length - 1; i >= 0; i--) {
         if (chaps[i].getBoundingClientRect().top < 144) {
@@ -551,9 +604,7 @@ function focusRead(book, n, ch, verse) {
       if (key === shown) return;
       shown = key;
       const b = findBook(current.dataset.book);
-      topTitle.textContent = `${b.name} ${current.dataset.ch}`;
       document.title = `${b.name} ${current.dataset.ch} · Simplified Bible`;
-      backBtn.href = `#/${b.id}/${current.dataset.ch}`;
       history.replaceState(null, '', `#/${b.id}/${current.dataset.ch}/read`);
       rememberRead(b.id, current.dataset.ch);
     });
@@ -563,7 +614,7 @@ function focusRead(book, n, ch, verse) {
   cleanup = () => {
     io.disconnect();
     removeEventListener('scroll', onScroll);
-    document.body.classList.remove('focus-on', 'bar-hidden');
+    document.body.classList.remove('focus-on');
   };
 }
 
@@ -726,9 +777,9 @@ function showBar(rect) {
   const h = bar.offsetHeight;
   const left = Math.min(innerWidth - w - 8, Math.max(8, rect.left + rect.width / 2 - w / 2));
   // On phones the system's own copy menu sits above the words, so put ours below.
-  const below = coarse && rect.bottom + h + 13 < innerHeight - 21;
+  const below = coarse && rect.bottom + h + 13 < innerHeight - 89; // stay clear of the bottom bar
   let top = below ? rect.bottom + 13 : rect.top - h - 8;
-  if (top < 63) top = rect.bottom + 8; // not enough room above: show below
+  if (top < 13) top = rect.bottom + 8; // not enough room above: show below
   bar.style.left = `${left}px`;
   bar.style.top = `${top}px`;
 }
@@ -921,8 +972,29 @@ addEventListener(
   { passive: true },
 );
 
-// Tap the title in the top bar to jump to the top.
-topTitle.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+// Tuck the bottom bar away while scrolling down; bring it back on the way up.
+let dockY = scrollY;
+let dockTick = false;
+addEventListener(
+  'scroll',
+  () => {
+    if (dockTick) return;
+    dockTick = true;
+    requestAnimationFrame(() => {
+      dockTick = false;
+      const y = scrollY;
+      const nearEnd = y + innerHeight > document.documentElement.scrollHeight - 55;
+      if (y > dockY + 4 && y > 89 && !nearEnd) {
+        document.body.classList.add('bar-hidden');
+        setMenu(false);
+      } else if (y < dockY - 4 || y <= 89 || nearEnd) {
+        document.body.classList.remove('bar-hidden');
+      }
+      dockY = y;
+    });
+  },
+  { passive: true },
+);
 
 // Arrow keys: ← → go to the last / next chapter (normal reading mode).
 document.addEventListener('keydown', (e) => {
@@ -953,6 +1025,8 @@ async function route() {
   document.body.classList.remove('reading');
   progress.style.transform = 'scaleX(0)';
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
+  document.body.classList.remove('bar-hidden');
+  if (parts[0] === 'search') return searchPage(decodeURIComponent(parts[1] || '')), window.scrollTo({ top: 0 });
   const [bookId, chap, mode, verse] = parts;
   const book = bookId && findBook(bookId);
   if (!book || !available.has(book.id)) return booksPage(), window.scrollTo({ top: 0 });
@@ -963,5 +1037,5 @@ async function route() {
 }
 
 window.addEventListener('hashchange', route);
-drawIcons(document.querySelector('.topbar'));
+drawIcons(document.querySelector('.dock'));
 route();
