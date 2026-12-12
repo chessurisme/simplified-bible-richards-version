@@ -264,7 +264,11 @@ h1, h2 {
 
 .group + .group { margin-top: var(--space-7); }
 .group-title {
-  font-size: var(--text-xl);
+  font-family: var(--sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   line-height: 1.2;
   margin: 0 0 var(--space-4);
 }
@@ -415,7 +419,6 @@ h1, h2 {
   .grid { grid-template-columns: repeat(5, 1fr); }
   .tile { font-size: var(--text-base); }
   .hero h1, .read-head h1 { font-size: var(--text-2xl); }
-  .group-title { font-size: var(--text-lg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
