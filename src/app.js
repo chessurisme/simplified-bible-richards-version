@@ -1,4 +1,4 @@
-import { SECTIONS, BOOKS, GROUPS, findBook, chapterPath } from './books.js';
+import { SECTIONS, BOOKS, findBook, chapterPath } from './books.js';
 import { drawIcons, icon } from './icons.js';
 import bookList from 'virtual:books'; // made by vite.config.js from public/books/
 import { registerSW } from 'virtual:pwa-register'; // Workbox, via vite-plugin-pwa
@@ -258,9 +258,6 @@ function booksPage() {
       <h1>Simplified Bible</h1>
     </header>
     ${resume}
-    <ul class="legend" aria-label="Kinds of books">
-      ${GROUPS.map((g) => `<li data-group="${g.id}"><i></i>${g.name}</li>`).join('')}
-    </ul>
     ${sections}
     <p class="note">${icon('lock', 14)}<span>Faded tiles are books that are not added yet.</span></p>
   `);
