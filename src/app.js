@@ -401,7 +401,6 @@ function moreMenuHtml() {
         <div class="more-sep"></div>
         <button class="more-row link" data-refresh>
           <span class="lbl">${icon('rotate-cw', 18)}<span>Refresh</span></span>
-          <span class="more-meta">Get new books</span>
         </button>
         ${
           bookmark
