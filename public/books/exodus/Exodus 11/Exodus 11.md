@@ -1,0 +1,7 @@
+# **Exodus 11**
+
+**1** Then Jehovah said to Moses: “I am going to bring one more plague on Pharaoh and Egypt. After that, he will let you go from here. When he does, he will actually chase you out of here completely. **2** Now tell the people that every man and woman should ask their neighbors for items of silver and gold.” **3** Jehovah made the Egyptians treat the Israelites kindly. In fact, Moses himself was highly respected in Egypt, both by Pharaoh’s officials and by the people.
+
+**4** Then Moses said: “This is what Jehovah says: ‘About midnight, I will go throughout Egypt, **5** and every firstborn son in Egypt will die—from the firstborn of Pharaoh sitting on his throne, to the firstborn of the slave girl grinding grain, and even the firstborn of the animals. **6** There will be loud crying throughout all of Egypt, like nothing that has ever happened before or will ever happen again. **7** But not even a dog will bark at the Israelites, whether at the people or their animals, so that you will know that Jehovah treats the Egyptians and the Israelites differently.’ **8** All your officials will come down to me and bow before me, saying, ‘Leave, you and all the people who follow you.’ After that, I will leave.” Then Moses left Pharaoh, very angry.
+
+**9** Jehovah then said to Moses: “Pharaoh will not listen to you, so that my wonders may be multiplied in the land of Egypt.” **10** Moses and Aaron performed all these wonders in front of Pharaoh, but Jehovah let Pharaoh’s heart remain stubborn, so he did not let the Israelites leave his land.

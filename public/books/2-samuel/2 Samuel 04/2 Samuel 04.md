@@ -1,0 +1,11 @@
+# **2 Samuel 04**
+
+**1** When Saul's son Ish-bosheth heard that Abner had died in Hebron, he lost his courage, and all the Israelites were troubled.
+
+**2** There were two men who were leaders of raiding bands under Saul's son. One was named Baanah, and the other was Rechab. They were sons of Rimmon the Beerothite, from the tribe of Benjamin. (Beeroth was also counted as part of Benjamin. **3** The people of Beeroth had run away to Gittaim, and they still live there today as foreigners.)
+
+**4** Now Saul's son Jonathan had a son whose feet were crippled. He was five years old when the news about Saul and Jonathan came from Jezreel. His nurse picked him up and ran away, but as she was running in a panic, he fell and became crippled. His name was Mephibosheth.
+
+**5** Rechab and Baanah, the sons of Rimmon the Beerothite, went to Ish-bosheth's house during the hottest part of the day, while he was resting. **6** They went into the house pretending they were getting wheat, and they stabbed him in the stomach. Then Rechab and his brother Baanah got away. **7** When they had gone into the house, he was lying on his bed in his bedroom. They struck him, killed him, and cut off his head. Then they took his head and walked all night on the road through the Arabah. **8** They brought the head of Ish-bosheth to David at Hebron and said to the king, "Here is the head of Ish-bosheth, the son of Saul, your enemy who wanted to kill you. Today Jehovah has given you, my lord the king, revenge against Saul and his family."
+
+**9** But David answered Rechab and his brother Baanah, the sons of Rimmon the Beerothite, "As surely as Jehovah lives, the one who has saved me out of every trouble, **10** when someone told me, 'Look, Saul is dead,' and thought he was bringing me good news, I grabbed him and killed him in Ziklag. That is the reward I gave him for his news! **11** How much more should I punish wicked men who have killed an innocent man in his own house, on his own bed! Should I not make you pay for his blood and remove you from the earth?" **12** So David ordered his young men to kill them. They cut off their hands and feet and hung their bodies by the pool in Hebron. But they took the head of Ish-bosheth and buried it in Abner's tomb in Hebron.

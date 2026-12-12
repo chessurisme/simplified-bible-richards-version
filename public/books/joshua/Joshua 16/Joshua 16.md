@@ -1,0 +1,7 @@
+# **Joshua 16**
+
+**1** The land given by lot to the descendants of Joseph went from the Jordan at Jericho to the waters east of Jericho, through the wilderness, up from Jericho into the mountain region of Bethel. **2** It went from Bethel (which belonged to Luz) and continued to the border of the Archites at Ataroth, **3** then went down westward to the border of the Japhletites, as far as the border of Lower Beth-horon and Gezer, and ended at the sea.
+
+**4** So Joseph's descendants, Manasseh and Ephraim, received their land. **5** The border of the descendants of Ephraim, family by family, was as follows: their eastern border was Ataroth-addar, as far as Upper Beth-horon, **6** and the border went on to the sea. Micmethath was on the north side. The border curved east to Taanath-shiloh, and passed on the east side to Janoah. **7** Then it went down from Janoah to Ataroth and Naarah, reached Jericho, and continued to the Jordan. **8** From Tappuah the border went west to the Wadi of Kanah, and ended at the sea. This was the inheritance of the tribe of Ephraim, family by family. **9** The descendants of Ephraim also had some cities set apart for them inside the land belonging to Manasseh, with all their small villages.
+
+**10** But they did not drive out the Canaanites living in Gezer. The Canaanites still live among the people of Ephraim today, but they have been made to do forced labor.

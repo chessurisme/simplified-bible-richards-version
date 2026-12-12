@@ -1,0 +1,15 @@
+# **Genesis 22**
+
+**1** After this, God tested Abraham. He said to him: “Abraham!” Abraham replied: “Here I am!” **2** God said: “Take your son, your only son, whom you love so much, Isaac, and go to the land of Moriah. Offer him there as a burnt offering on a mountain that I will show you.”
+
+**3** Early the next morning, Abraham got up, saddled his donkey, and took two of his servants with him, along with his son Isaac. He cut wood for the burnt offering, then set out for the place God had told him about. **4** On the third day, Abraham looked up and saw the place in the distance. **5** Abraham said to his servants: “Stay here with the donkey. The boy and I will go over there to worship, and then we will come back to you.”
+
+**6** Abraham put the wood for the burnt offering on his son Isaac to carry. He himself carried the fire and the knife, and the two of them walked on together. **7** Then Isaac said to his father Abraham: “My father!” Abraham answered: “Yes, my son!” Isaac said: “Here is the fire and the wood, but where is the sheep for the burnt offering?” **8** Abraham answered: “God himself will provide the sheep for the burnt offering, my son.” And the two of them walked on together.
+
+**9** Finally they reached the place God had told him about. Abraham built an altar there and placed the wood on it. He tied up his son Isaac and laid him on the altar, on top of the wood. **10** Then Abraham reached out his hand and picked up the knife to kill his son. **11** But Jehovah’s angel called out to him from heaven: “Abraham, Abraham!” Abraham answered: “Here I am!” **12** The angel said: “Do not hurt the boy. Do not do anything to him. Now I know that you fear God, because you did not keep back your son, your only son, from me.” **13** Abraham looked up and saw a ram caught by its horns in a bush nearby. So Abraham took the ram and offered it as a burnt offering in place of his son. **14** Abraham named that place Jehovah-jireh. That is why people still say today: “On the mountain of Jehovah, it will be provided.”
+
+**15** Then Jehovah’s angel called to Abraham a second time from heaven, **16** saying: “‘I swear by myself,’ declares Jehovah, ‘that because you have done this and did not keep back your son, your only son, **17** I will surely bless you and give you very many children, as many as the stars in the sky and the sand on the seashore. Your children will take over the cities of their enemies. **18** And through your children, all the nations of the earth will be blessed, because you obeyed my voice.’”
+
+**19** After that, Abraham went back to his servants, and they returned together to Beersheba. Abraham continued to live in Beersheba.
+
+**20** After this, Abraham was told: “Milcah has also had sons for your brother Nahor: **21** Uz, his firstborn, Buz his brother, Kemuel the father of Aram, **22** Chesed, Hazo, Pildash, Jidlaph, and Bethuel.” **23** Bethuel became the father of Rebekah. Milcah gave birth to these eight sons for Nahor, Abraham’s brother. **24** His concubine, named Reumah, also had sons: Tebah, Gaham, Tahash, and Maacah.

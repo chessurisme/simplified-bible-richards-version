@@ -1,0 +1,35 @@
+# **Judges 20**
+
+**1** So all the Israelites came out — from Dan all the way to Beersheba, and from the land of Gilead — and the whole community gathered together as one before Jehovah at Mizpah. **2** The leaders of the people and all the tribes of Israel took their places in the assembly of God's people — 400,000 foot soldiers with swords.
+
+**3** The Benjaminites heard that the men of Israel had gone up to Mizpah.
+
+Then the men of Israel asked: "Tell us, how did this terrible thing happen?" **4** The Levite man, the husband of the woman who was killed, answered: "My concubine and I came to Gibeah in the territory of Benjamin to spend the night. **5** The men of Gibeah attacked me. They surrounded the house at night, planning to kill me, but instead they raped my concubine, and she died. **6** So I took her body, cut it into pieces, and sent the pieces to every part of Israel's territory, because they had done something shameful and disgraceful in Israel. **7** Now, all you people of Israel, give your advice and decide what to do."
+
+**8** Then all the people stood up together and said: "None of us will go home to our tents; not one of us will return to his house. **9** Here is what we will do to Gibeah: we will attack it, chosen by lot. **10** We will take 10 men out of every 100 from all the tribes of Israel, 100 out of every 1,000, and 1,000 out of every 10,000, to gather supplies for the army. This way, they can take action against Gibeah in Benjamin for the disgraceful thing they did in Israel." **11** So all the men of Israel gathered together against the city, united as one.
+
+**12** Then the tribes of Israel sent men to all the people of the tribe of Benjamin, saying: "What is this terrible thing that happened among you? **13** Hand over the wicked men from Gibeah, so we can put them to death and remove this evil from Israel." But the Benjaminites refused to listen to their fellow Israelites.
+
+**14** Instead, the Benjaminites gathered together from their cities to Gibeah to go to war against the men of Israel. **15** That day, the Benjaminites gathered 26,000 armed men from their cities, in addition to the 700 chosen men of Gibeah. **16** Among this army were 700 chosen men who were left-handed. Every one of them could sling a stone with great accuracy and never miss.
+
+**17** The men of Israel, not counting Benjamin, gathered 400,000 armed men, and every one of them was an experienced fighter. **18** They got up and went to Bethel to ask God for guidance. The people of Israel asked: "Who among us should go first into battle against the Benjaminites?" Jehovah answered: "Judah will go first."
+
+**19** The next morning, the Israelites got up and camped near Gibeah.
+
+**20** The men of Israel went out to fight against Benjamin, lining up for battle at Gibeah. **21** The Benjaminites came out from Gibeah and killed 22,000 men of Israel that day. **22** But the army of Israel stayed brave and lined up for battle again, in the same place as the first day. **23** The Israelites went up and cried before Jehovah until evening, asking Jehovah: "Should we go into battle again against our brothers, the people of Benjamin?" Jehovah said: "Go up against them."
+
+**24** So the Israelites came close to the Benjaminites on the second day. **25** Benjamin came out from Gibeah again to meet them on the second day and killed another 18,000 Israelites, all of them armed with swords. **26** Then all the men of Israel went up to Bethel. They cried and sat before Jehovah, fasted until evening, and offered burnt offerings and peace offerings before Jehovah. **27** Then the men of Israel asked Jehovah for guidance, because the ark of the covenant of the true God was there at that time. **28** Phinehas the son of Eleazar, the son of Aaron, was serving in front of it in those days. They asked: "Should we go out to fight our brothers, the men of Benjamin, again, or should we stop?" Jehovah answered: "Go up, because tomorrow I will hand them over to you." **29** So Israel set men in hiding all around Gibeah.
+
+**30** The Israelites went up against the Benjaminites on the third day and lined up against Gibeah just as they had before. **31** When the Benjaminites came out to meet the army, they were drawn away from the city. Just like before, they began attacking and killing some of the men on the roads — one road leading to Bethel, the other to Gibeah — killing about 30 men of Israel in the open field. **32** So the Benjaminites said: "We are defeating them again, just like before." But the Israelites said: "Let's retreat and draw them away from the city onto the roads." **33** So all the men of Israel got up from where they were and lined up at Baal-tamar, while the Israelites who were hiding rushed out from near Gibeah. **34** So 10,000 chosen men from all of Israel came in front of Gibeah, and the fighting was fierce. But the Benjaminites did not realize that disaster was about to strike them.
+
+**35** Jehovah defeated Benjamin in front of Israel, and that day the Israelites killed 25,100 men of Benjamin, all of them armed with swords.
+
+**36** The Benjaminites thought the men of Israel were being defeated when they retreated, but Israel was retreating because they trusted the men hiding near Gibeah. **37** Those hidden men moved quickly and rushed toward Gibeah. Then they spread out and killed everyone in the whole city with the sword.
+
+**38** The men of Israel had arranged a signal with the men hiding near the city — a cloud of smoke would rise up from the city.
+
+**39** When the Israelites turned around during the battle, the men of Benjamin had begun attacking and killing about 30 men of Israel, and they said: "We are clearly beating them again, just like in the first battle." **40** But then the smoke signal began rising from the city like a pillar of smoke. When the men of Benjamin turned to look, they saw the whole city going up in flames toward the sky. **41** Then the men of Israel turned back around, and the men of Benjamin panicked, because they saw that disaster had come upon them. **42** So they ran from the men of Israel toward the wilderness, but the battle followed them. The men coming out of the cities joined in and struck them down too. **43** They surrounded the Benjaminites and chased them without stopping, crushing them just east of Gibeah. **44** In the end, 18,000 men of Benjamin fell, all of them strong warriors.
+
+**45** The rest of the men of Benjamin turned and ran into the wilderness toward the rock of Rimmon. The Israelites killed 5,000 of them on the roads, and kept chasing them as far as Gidom, killing 2,000 more. **46** In total, 25,000 men of Benjamin died that day, all of them armed with swords and strong warriors. **47** But 600 men escaped into the wilderness to the rock of Rimmon, and they stayed there for four months.
+
+**48** Then the men of Israel turned back against the rest of the Benjaminites and killed everyone left in the cities, including the animals — everyone and everything that remained. They also set fire to every city in their path.

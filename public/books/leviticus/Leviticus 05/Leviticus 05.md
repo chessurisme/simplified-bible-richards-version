@@ -1,0 +1,17 @@
+# **Leviticus 05**
+
+**1** "'If someone sins because he heard a public call to give witness, and he saw or knew about something, but does not tell about it — he must answer for his wrong.
+
+**2** "'Or if a person touches something unclean — like the dead body of an unclean wild animal, an unclean farm animal, or an unclean crawling creature — he becomes unclean and guilty, even if he doesn't realize it. **3** Or if someone touches human uncleanness without knowing it — anything unclean that could make him unclean — and later finds out, he becomes guilty.
+
+**4** "'Or if someone makes a careless promise about doing something — good or bad, whatever it may be — without thinking about it, and later realizes he made a careless promise, he becomes guilty.
+
+**5** "'If a person becomes guilty of one of these things, he must admit how he sinned. **6** He must also bring his guilt offering to Jehovah for the sin he committed — a female animal from the flock, either a female lamb or a young female goat, as a sin offering. Then the priest will make things right for him for his sin.
+
+**7** "'But if he cannot afford a sheep, he must bring two turtledoves or two young pigeons to Jehovah as his guilt offering for the sin — one for a sin offering and one for a burnt offering. **8** He will bring them to the priest, who will first offer the one for the sin offering. The priest will pull its head from the front of its neck, without pulling it completely off. **9** He will sprinkle some of the sin offering's blood on the side of the altar. The rest of the blood will be drained out at the bottom of the altar. This is a sin offering. **10** He will handle the other bird as a burnt offering, following the usual steps. This is how the priest will make things right for him for the sin he committed, and he will be forgiven.
+
+**11** "'But if he cannot afford two turtledoves or two young pigeons, he must bring a tenth of an ephah of fine flour as his offering for his sin. He should not put oil on it or add frankincense, because it is a sin offering. **12** He will bring it to the priest, and the priest will take a handful from it as a special reminder portion and burn it on the altar, along with Jehovah's other offerings made by fire. This is a sin offering. **13** This is how the priest will make things right for him for whichever of these sins he committed, and he will be forgiven. What is left of the offering belongs to the priest, just like the grain offering.'"
+
+**14** Jehovah spoke to Moses again, saying: **15** "If someone acts unfaithfully by sinning without meaning to against Jehovah's holy things, he must bring Jehovah a healthy ram from the flock as a guilt offering. Its value in silver shekels is set by the standard shekel used at the holy place. **16** He must pay back for the wrong he did against the holy place, and add one-fifth more to its value. He will give this to the priest, so the priest can make things right for him with the ram of the guilt offering, and he will be forgiven.
+
+**17** "If someone sins by doing something Jehovah has commanded should not be done, even without knowing it, he is still guilty and must answer for his wrong. **18** He must bring a healthy ram from the flock to the priest, based on its estimated value, as a guilt offering. Then the priest will make things right for him for the mistake he made without knowing it, and he will be forgiven. **19** This is a guilt offering. He is truly guilty of sinning against Jehovah."

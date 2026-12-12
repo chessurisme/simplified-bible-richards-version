@@ -1,0 +1,19 @@
+# **Exodus 26**
+
+**1** "Make the tabernacle with ten curtains of fine twisted linen, blue thread, purple wool, and scarlet material, with cherub designs woven into them. **2** Each curtain should be about 42 feet long and 6 feet wide. All the curtains should be the same size. **3** Join five curtains together in one set, and join the other five together in another set. **4** Make loops of blue thread along the edge of the last curtain in each set, where the two sets will join. **5** Make 50 loops on the edge of one curtain and 50 loops on the edge of the other, so the loops line up with each other. **6** Make 50 gold clasps to join the curtains together with the loops, so the tabernacle becomes one connected unit.
+
+**7** "Also make curtains of goat hair for a tent to cover the tabernacle — make 11 of them. **8** Each curtain should be about 45 feet long and 6 feet wide. All 11 should be the same size. **9** Join five of the curtains together, and join the other six together, folding the sixth curtain double at the front of the tent. **10** Make 50 loops on the edge of the last curtain in each set, where they join. **11** Make 50 copper clasps and put them through the loops to join the tent together into one unit. **12** The extra length of curtain that is left over will hang down over the back of the tabernacle. **13** The extra material hanging on each side will cover the tabernacle by about a foot and a half on each side.
+
+**14** "Also make a covering for the tent out of ram skins dyed red, and over that, a covering of sealskins.
+
+**15** "Make upright frames for the tabernacle out of acacia wood. **16** Each frame should be about 15 feet high and 2.25 feet wide. **17** Each frame should have two pegs connecting it to the next frame. Make all the frames of the tabernacle this way. **18** Make 20 frames for the south side of the tabernacle.
+
+**19** "Make 40 silver bases to go under the 20 frames — two bases under each frame, one for each peg. **20** For the north side of the tabernacle, make another 20 frames **21** and their 40 silver bases — two bases under each frame. **22** For the back of the tabernacle, facing west, make six frames. **23** Make two more frames for the two back corners of the tabernacle. **24** These corner frames should be doubled from bottom to top, joined at the first ring — this applies to both corner frames. **25** So there will be eight frames in total at the back, with 16 silver bases — two bases under each frame.
+
+**26** "Make crossbars of acacia wood — five for the frames on one side of the tabernacle, **27** five for the frames on the other side, and five for the frames at the back, facing west. **28** The middle crossbar should run through the center of the frames, from one end to the other.
+
+**29** "Cover the frames with gold, and make gold rings on them to hold the crossbars, and cover the crossbars with gold too. **30** Set up the tabernacle exactly according to the plan you were shown on the mountain.
+
+**31** "Make a curtain of blue thread, purple wool, scarlet material, and fine twisted linen, with cherubs woven into it. **32** Hang it on four acacia pillars covered with gold, with gold hooks, standing on four silver bases. **33** Hang the curtain under the clasps, and place the ark of the Testimony behind it. The curtain will separate the Holy place from the Most Holy place. **34** Put the cover on the ark of the Testimony in the Most Holy place.
+
+**35** "Place the table outside the curtain, and put the lampstand across from the table on the south side of the tabernacle. Put the table on the north side. **36** Make a screen for the entrance of the tent out of blue thread, purple wool, scarlet material, and finely woven linen. **37** Make five acacia pillars for the screen and cover them with gold, with gold hooks, and cast five copper bases for them.

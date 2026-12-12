@@ -1,0 +1,25 @@
+# **Exodus 32**
+
+**1** The people saw that Moses was taking a long time coming down from the mountain. So they gathered around Aaron and said, "Get up, make us a god who will lead us, because we don't know what has happened to this Moses, the man who brought us out of Egypt." **2** Aaron said to them, "Take the gold earrings off your wives, sons, and daughters, and bring them to me." **3** So all the people took off their gold earrings and brought them to Aaron. **4** He took the gold from them, shaped it with a tool, and made it into a statue of a calf. Then they said, "This is your god, Israel, who brought you out of Egypt!"
+
+**5** When Aaron saw this, he built an altar in front of it, and announced, "Tomorrow there will be a festival to Jehovah." **6** So they got up early the next day and offered burnt offerings and peace offerings. Then the people sat down to eat and drink, and got up to celebrate wildly.
+
+**7** Jehovah said to Moses, "Go down, because your people, whom you brought out of Egypt, have ruined themselves. **8** They have quickly turned away from what I commanded them. They have made a statue of a calf, and they are bowing down to it, sacrificing to it, and saying, 'This is your god, Israel, who brought you out of Egypt.'" **9** Jehovah continued, "I have seen that this is a stubborn people. **10** Now leave me alone, so my anger can destroy them. Then I will make a great nation from you instead."
+
+**11** But Moses pleaded with Jehovah his God, saying, "Jehovah, why should your anger burn against your people, whom you brought out of Egypt with great power and a mighty hand? **12** Why should the Egyptians say, 'He led them out with evil plans — to kill them in the mountains and wipe them off the face of the earth'? Turn away from your burning anger, and change your mind about bringing this disaster on your people. **13** Remember your servants Abraham, Isaac, and Israel, to whom you made a promise, swearing by yourself: 'I will make your descendants as many as the stars in the sky, and I will give your descendants all this land I promised, so they can have it forever.'"
+
+**14** So Jehovah changed his mind about the disaster he had planned to bring on his people.
+
+**15** Moses turned and went down the mountain, carrying the two tablets of the Testimony. They were written on both sides, front and back. **16** The tablets were made by God, and the writing was God's own writing, carved into the tablets. **17** When Joshua heard the noise of the people shouting, he said to Moses, "There is the sound of battle in the camp." **18** But Moses said:
+
+"It is not the sound of singing for victory,
+
+and it is not the sound of crying over defeat;
+
+I hear the sound of another kind of singing."
+
+**19** As Moses got close to the camp and saw the calf and the dancing, his anger blazed. He threw the tablets down and smashed them at the foot of the mountain. **20** He took the calf they had made, burned it in fire, ground it into powder, scattered it on the water, and made the Israelites drink it. **21** Moses said to Aaron, "What did these people do to you, that you led them into such a terrible sin?" **22** Aaron answered, "Don't be angry, my lord. You know how these people are prone to do evil. **23** They said to me, 'Make us a god to lead us, because we don't know what happened to this Moses, the man who brought us out of Egypt.' **24** So I told them, 'Whoever has gold, take it off and give it to me.' I threw it into the fire, and out came this calf."
+
+**25** Moses saw that the people were out of control — Aaron had let them run wild, making them a disgrace in front of their enemies. **26** Moses stood at the entrance of the camp and said, "Whoever is on Jehovah's side, come to me!" And all the Levites gathered around him. **27** He told them, "This is what Jehovah, the God of Israel, says: 'Each of you must strap on his sword, go through the whole camp from one end to the other, and kill his brother, his friend, and his neighbor.'" **28** The Levites did as Moses said, and about 3,000 men died that day. **29** Then Moses said, "Today you have set yourselves apart for Jehovah, since each of you turned against your own son and brother. Today he will give you a blessing."
+
+**30** The next day, Moses said to the people, "You have committed a terrible sin. Now I will go up to Jehovah — maybe I can make up for your sin." **31** So Moses went back to Jehovah and said, "This people has committed such a terrible sin! They made themselves a god of gold! **32** But now, please forgive their sin. If you won't, then please erase me from the book you have written." **33** But Jehovah said to Moses, "Whoever has sinned against me, I will erase from my book. **34** Now go, lead the people to the place I told you about. Look, my angel will go ahead of you. But on the day I settle accounts, I will punish them for their sin." **35** Then Jehovah sent a plague on the people, because of what they did with the calf that Aaron made.

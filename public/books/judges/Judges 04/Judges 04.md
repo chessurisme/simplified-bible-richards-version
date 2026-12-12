@@ -1,0 +1,19 @@
+# **Judges 04**
+
+**1** After Ehud died, the Israelites again did things that Jehovah said were bad. **2** So Jehovah let King Jabin of Canaan rule over them. Jabin ruled from Hazor. His army commander was Sisera, who lived in Harosheth of the nations. **3** The Israelites cried out to Jehovah for help, because Jabin had 900 war chariots with iron blades, and he treated the Israelites very cruelly for 20 years.
+
+**4** At that time, Deborah was a prophetess and the wife of Lappidoth. She was judging Israel. **5** She used to sit under a palm tree, called Deborah's palm tree, between Ramah and Bethel in the hill country of Ephraim. The Israelites went there to have her settle their cases. **6** She sent for Barak, the son of Abinoam, from Kedesh-naphtali, and said to him: "Jehovah the God of Israel has given you a command. He says, 'Go and march to Mount Tabor. Take 10,000 men from the tribes of Naphtali and Zebulun with you. **7** I will bring Sisera, the commander of Jabin's army, together with his chariots and his soldiers, to the Kishon stream. I will hand him over to you.'"
+
+**8** Barak answered her: "If you come with me, I will go. But if you do not come with me, I will not go." **9** She said: "Yes, I will go with you. But because of the way you are doing this, the honor will not be yours. Jehovah will hand Sisera over to a woman instead." So Deborah got up and went with Barak to Kedesh. **10** Barak called the men of Zebulun and Naphtali together at Kedesh, and 10,000 men followed him. Deborah also went up with him.
+
+**11** (By the way, Heber the Kenite had left the other Kenites, who were descendants of Hobab, the father-in-law of Moses. Heber had set up his tent near the big tree in Zaanannim, close to Kedesh.)
+
+**12** Sisera was told that Barak the son of Abinoam had gone up to Mount Tabor. **13** So Sisera gathered all his chariots — 900 chariots with iron blades — and all his soldiers, and brought them from Harosheth of the nations to the Kishon stream. **14** Then Deborah said to Barak: "Get up! Today is the day Jehovah will hand Sisera over to you. Jehovah himself is going ahead of you!" So Barak went down from Mount Tabor with his 10,000 men following him. **15** Then Jehovah threw Sisera, his chariots, and his whole army into panic and confusion in front of Barak and his soldiers. Sisera got down from his chariot and ran away on foot. **16** Barak chased the chariots and the army all the way to Harosheth of the nations. Sisera's whole army was killed; not one man was left.
+
+**17** But Sisera ran on foot to the tent of Jael, the wife of Heber the Kenite. He did this because there was peace between King Jabin of Hazor and Heber's family. **18** Jael went out to meet Sisera and said, "Come in, my lord, come in here. Don't be afraid." So he went into her tent, and she covered him with a blanket. **19** He said to her, "Please give me a little water to drink. I am thirsty." So she opened a bottle made of skin that had milk in it, gave him a drink, and covered him again. **20** He told her, "Stand at the entrance of the tent. If anyone comes and asks you, 'Is there a man in there?' say, 'No!'"
+
+**21** But Jael, Heber's wife, took a tent peg and a hammer. While Sisera was sleeping deeply because he was so tired, she quietly went up to him and drove the peg through his head, into the ground, and he died.
+
+**22** Barak came by, still chasing Sisera. Jael went out to meet him and said, "Come, I will show you the man you are looking for." He went in with her and saw Sisera lying dead, with the tent peg through his head.
+
+**23** So on that day, God defeated King Jabin of Canaan in front of the Israelites. **24** The Israelites kept growing stronger and stronger against King Jabin of Canaan, until at last they destroyed him completely.

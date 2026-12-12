@@ -1,0 +1,15 @@
+# **Leviticus 21**
+
+**1** Jehovah spoke to Moses again: "Talk to the priests, Aaron's sons, and tell them: 'None of you should make yourself unclean because of a dead person among your people. **2** But he may do this for a close relative — his mother, father, son, daughter, or brother — **3** and he may make himself unclean for his sister if she is a virgin who is close to him and has not yet married. **4** He must not make himself unclean for a woman who belongs to a husband among his people.
+
+**5** "'The priests must not shave their heads bald, trim off the edges of their beards, or cut their bodies. **6** They must be holy to their God, and they must not dishonor the name of their God, because they offer Jehovah's food offerings made by fire. They must be holy. **7** They must not marry a prostitute, a woman who has been made unclean, or a divorced woman, because the priest is holy to his God. **8** You must treat him as holy, because he offers the food of your God. He must be holy to you, because I, Jehovah, who makes you holy, am holy.
+
+**9** "'If a priest's daughter dishonors herself by becoming a prostitute, she brings shame on her father. She must be burned with fire.
+
+**10** "'The high priest, chosen from among his brothers, who has had anointing oil poured on his head and has been made priest to wear the priestly clothes, must not leave his hair uncombed or tear his clothes. **11** He must not go near a dead body — he must not make himself unclean even for his father or mother. **12** He must not leave the sanctuary or dishonor his God's sanctuary, because the sign of his dedication, his God's anointing oil, is on him. I am Jehovah.
+
+**13** "'He must marry a woman who is a virgin. **14** He must not marry a widow, a divorced woman, a woman who has been made unclean, or a prostitute. He must marry a virgin from his own people. **15** He must not bring shame on his children among his people, because I am Jehovah, who makes him holy.'"
+
+**16** Jehovah spoke to Moses again, saying: **17** "Tell Aaron: 'None of your descendants, in any future generation, who has a physical flaw may come forward to offer the food of his God. **18** If any man has a flaw, he must not come forward — a man who is blind, lame, has a disfigured face, or has one limb too long, **19** a man with a broken foot or broken hand, **20** a man who is hunchbacked or a dwarf, or a man with an eye problem, a skin disease, ringworm, or damaged testicles. **21** None of the descendants of Aaron the priest who has a flaw may come forward to offer Jehovah's offerings made by fire. Because he has a flaw, he must not come forward to offer the food of his God. **22** He may still eat the food of his God, from both the most holy things and the holy things. **23** But he must not go near the curtain or approach the altar, because he has a flaw. He must not dishonor my sanctuary, because I am Jehovah, who makes them holy.'"
+
+**24** So Moses spoke to Aaron, his sons, and all the people of Israel.

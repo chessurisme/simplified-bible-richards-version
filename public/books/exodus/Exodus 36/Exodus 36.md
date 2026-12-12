@@ -1,0 +1,19 @@
+# **Exodus 36**
+
+**1** "Bezalel will work together with Oholiab and every skilled man to whom Jehovah has given wisdom and understanding, to do all the work of the holy service, just as Jehovah has commanded."
+
+**2** Moses called Bezalel, Oholiab, and every skilled man whose heart Jehovah had filled with wisdom — everyone who felt moved to volunteer for the work. **3** They took from Moses all the contributions the Israelites had brought for the holy work. But the people kept bringing more freewill offerings, morning after morning. **4** After the skilled workers started the holy work, they kept coming to Moses, one after another, **5** telling him, "The people are bringing much more than what is needed for the work Jehovah commanded." **6** So Moses gave the order to announce throughout the camp: "Men and women, stop bringing any more goods for the holy contribution." So the people were stopped from bringing more. **7** What they had already brought was enough for all the work — and more than enough.
+
+**8** So all the skilled workers made the tabernacle out of ten curtains of fine twisted linen, blue thread, purple wool, and scarlet material, with cherubs woven into them. **9** Each curtain was about 42 feet long and 6 feet wide — all the same size. **10** He joined five curtains together, and joined the other five together. **11** He made loops of blue thread along the edge of the last curtain in each set, where they would join. **12** He made 50 loops on one curtain and 50 loops on the other, lined up opposite each other. **13** Then he made 50 gold clasps and joined the curtains together, so the tabernacle became one connected unit.
+
+**14** He also made curtains of goat hair for the tent over the tabernacle — 11 of them. **15** Each curtain was about 45 feet long and 6 feet wide — all the same size. **16** He joined five curtains together, and joined the other six together. **17** He made 50 loops along the edge of the last curtain in each set. **18** He made 50 copper clasps to join the tent together as one unit.
+
+**19** He made a covering for the tent out of ram skins dyed red, and another covering of sealskins to go over that.
+
+**20** Then he made upright frames for the tabernacle out of acacia wood. **21** Each frame was about 15 feet high and 2.25 feet wide. **22** Each frame had two pegs connecting it to the next one. That is how he made all the frames of the tabernacle. **23** He made 20 frames for the south side of the tabernacle. **24** He made 40 silver bases to go under the 20 frames — two bases under each frame, one for each peg. **25** For the north side, he made 20 more frames **26** and their 40 silver bases — two bases under each frame.
+
+**27** For the back of the tabernacle, facing west, he made six frames. **28** He made two more frames for the two back corners. **29** These corner frames were doubled from bottom to top, joined at the first ring — both of them made this way. **30** So there were eight frames in total at the back, with 16 silver bases — two under each frame.
+
+**31** Then he made crossbars of acacia wood — five for the frames on one side, **32** five for the frames on the other side, and five for the frames at the back, facing west. **33** He made the middle crossbar run through the center of the frames, from one end to the other. **34** He covered the frames with gold, made gold rings to hold the crossbars, and covered the crossbars with gold too.
+
+**35** Then he made a curtain of blue thread, purple wool, scarlet material, and fine twisted linen, with cherubs woven into it. **36** He made four acacia pillars for it, covered them with gold, added gold hooks, and cast four silver bases for them. **37** Next he made a screen for the entrance of the tent out of blue thread, purple wool, scarlet material, and finely woven linen, **38** along with its five pillars and hooks. He covered their tops and bands with gold, but their five bases were made of copper.

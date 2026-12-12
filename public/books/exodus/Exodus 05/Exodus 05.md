@@ -1,0 +1,15 @@
+# Exodus 05
+
+**1** After that, Moses and Aaron went to Pharaoh and said, "This is what Jehovah, the God of Israel, says: 'Let my people go, so they can hold a festival for me in the wilderness.'" **2** But Pharaoh said, "Who is Jehovah, that I should obey him and let Israel go? I don't know Jehovah at all, and I will not let Israel go." **3** But they said, "The God of the Hebrews has spoken to us. Please let us go on a three-day journey into the wilderness to offer a sacrifice to Jehovah our God. If we don't, he might strike us with disease or the sword." **4** The king of Egypt answered them, "Moses and Aaron, why are you taking the people away from their work? Get back to your labor!" 
+
+**5** Pharaoh also said, "Look how many people there are in the land, and you want them to stop working!"
+
+**6** That same day, Pharaoh gave this order to the slave-drivers and the Israelite foremen who worked under them: **7** "Stop giving the people straw for making bricks. Let them go find their own straw. **8** But still make them produce the same number of 
+
+bricks as before. Don't lower the amount, because they are lazy. That's why they are crying out, 'We want to go and offer a sacrifice to our God!' **9** Give them harder work to keep them busy, so they won't listen to lies."
+
+**10** So the slave-drivers and foremen went out and told the people, "Here is what Pharaoh says: 'I will not give you any more straw. **11** Go and find your own straw wherever you can, but your work will not be reduced at all.'" **12** So the people spread out through all of Egypt to gather dry stalks to use as straw. **13** The slave-drivers kept pushing them, saying, "You must finish your full amount of work every day, just like when you had straw." **14** The Israelite foremen, who had been placed in charge by Pharaoh's slave-drivers, were beaten. The slave-drivers asked them, "Why haven't you made the same number of bricks as before, yesterday or today?"
+
+**15** So the Israelite foremen went to Pharaoh and complained, "Why are you treating us, your servants, this way? **16** We are given no straw, yet we are told, 'Make bricks!' We are beaten, but it is your own people who are at fault." **17** But Pharaoh said, "You are lazy, lazy! That's why you say, 'We want to go and offer a sacrifice to Jehovah.' **18** Now go, get back to work! You will get no straw, but you must still make your full amount of bricks."
+
+**19** The Israelite foremen realized they were in serious trouble because of the order: "You must not reduce your daily amount of bricks at all." **20** After leaving Pharaoh, they met Moses and Aaron, who were waiting for them. **21** They said to Moses and Aaron, "May Jehovah see what you have done and judge you for it! You have made Pharaoh and his officials hate us, and you have given them a reason to kill us." **22** Then Moses turned to Jehovah and said, "Jehovah, why have you brought trouble on this people? Why did you send me? **23** Ever since I went to Pharaoh to speak in your name, he has treated this people even worse, and you still have not saved your people."

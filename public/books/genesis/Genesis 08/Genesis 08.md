@@ -1,0 +1,13 @@
+# **Genesis 08**
+
+**1** But Jehovah remembered Noah and all the wild and tame animals with him in the ark. So Jehovah made a wind blow over the earth, and the water began to go down. **2** The underground springs and the openings in the sky stopped, so the rain stopped falling. **3** Then the water slowly went down more and more. After 150 days, the water had gone down a lot. **4** On the 17th day of the seventh month, the ark landed on the mountains of Ararat. **5** The water kept going down until the tenth month. On the first day of the tenth month, the tops of the mountains could be seen.
+
+**6** After 40 more days, Noah opened the window he had made in the ark. **7** He sent out a raven, and it kept flying back and forth until the water had dried up from the earth.
+
+**8** Then Noah sent out a dove to see if the water had gone down from the ground. **9** But the dove could not find any dry place to land, so it flew back to Noah in the ark, because water still covered the whole earth. Noah reached out his hand and brought the dove back inside. **10** He waited seven more days, then sent the dove out from the ark again. **11** When the dove came back to him in the evening, it had a fresh olive leaf in its beak! So Noah knew the water had gone down from the earth. **12** He waited seven more days and sent the dove out again, but this time it did not come back.
+
+**13** In Noah's 601st year, on the first day of the first month, the water had dried up from the earth. Noah took off the covering of the ark and saw that the ground was drying. **14** By the 27th day of the second month, the earth was completely dry.
+
+**15** Then Jehovah said to Noah: **16** "Come out of the ark—you, your wife, your sons, and your sons' wives. **17** Bring out with you every kind of living creature—the birds, the animals, and everything that crawls on the earth—so they can have many babies and fill the earth."
+
+**18** So Noah came out, along with his sons, his wife, and his sons' wives. **19** Every living creature, everything that crawls and everything that flies, came out of the ark in groups, family by family. **20** Then Noah built an altar to Jehovah. He took some of every clean animal and clean bird and offered burnt offerings on the altar. **21** Jehovah smelled the pleasing smell, and he said in his heart: "I will never again curse the ground because of man, even though man's heart is inclined toward bad things from the time he is young. And I will never again destroy every living thing as I have just done. **22** As long as the earth continues, planting time and harvest, cold and heat, summer and winter, and day and night will never stop."

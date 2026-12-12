@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Simplified Bible</title>
+    <meta name="description" content="A simple, quiet Bible reader." />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="public/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="public/icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="public/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Bible" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <script>
+      // Set the theme before the page paints, so there is no white flash in dark mode.
+      (function () {
+        var t = 'system';
+        try { t = JSON.parse(localStorage.getItem('theme')) || 'system'; } catch (e) {}
+        var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script>
+    <link rel="stylesheet" href="src/styles.css" />
+    <link rel="preload" href="public/fonts/MiSans/MiSansLatin-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="public/fonts/Monomakh/Monomakh-Regular.ttf" as="font" type="font/ttf" crossorigin />
+  </head>
+  <body>
+    <span id="top"></span>
+    <nav class="topbar">
+      <a class="icon-btn" id="back-btn" href="#/" aria-label="Go back" title="Go back" hidden><i data-icon="arrow-left"></i></a>
+      <span class="top-title" id="top-title">Bible</span>
+      <span class="top-tools" id="top-tools"></span>
+      <a class="icon-btn" href="#/" aria-label="All books" title="All books"><i data-icon="house"></i></a>
+    </nav>
+    <main id="app" class="wrap"></main>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>

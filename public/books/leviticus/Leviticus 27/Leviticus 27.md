@@ -1,0 +1,23 @@
+# **Leviticus 27**
+
+**1** Jehovah spoke to Moses again, saying: **2** "Speak to the people of Israel and tell them: 'If a man makes a special vow to give the value of a person to Jehovah, **3** the value of a male between 20 and 60 years old will be 50 silver shekels, based on the standard shekel used at the holy place. **4** But if it's a female, the value will be 30 shekels. **5** If the person is between 5 and 20 years old, the value of a male will be 20 shekels, and 10 shekels for a female. **6** If the person is between one month and five years old, the value of a male will be five silver shekels, and three silver shekels for a female.
+
+**7** "'If the person is 60 years old or older, the value will be 15 shekels for a male and 10 shekels for a female. **8** But if the person is too poor to pay this amount, he must stand in front of the priest, and the priest will set a value for him, based on what the person making the vow can afford.
+
+**9** "'If the vow involves an animal that could be offered to Jehovah, whatever is given to Jehovah becomes something holy. **10** He may not replace it or trade it — a good one for a bad one, or a bad one for a good one. But if he does trade one animal for another, both the original animal and the one traded for it become holy. **11** If it is an unclean animal that cannot be offered to Jehovah, he must bring the animal to stand in front of the priest. **12** The priest will set its value, deciding whether it is good or bad. Whatever value the priest sets will stand. **13** But if the man ever wants to buy it back, he must pay the set value plus one-fifth more.
+
+**14** "'If a man makes his house holy to Jehovah, the priest will set its value, whether it is good or bad. Whatever value the priest sets, that is what it will cost. **15** But if the man who made his house holy wants to buy it back, he must pay the set value plus one-fifth more, and it will become his again.
+
+**16** "'If a man makes part of his own field holy to Jehovah, its value will be based on how much seed is needed to plant it — a homer of barley seed will be valued at 50 silver shekels. **17** If he makes his field holy starting from the Jubilee year, the full value stands. **18** If he makes his field holy after the Jubilee year, the priest will figure out the price based on the years remaining until the next Jubilee, and the value will be lowered accordingly. **19** But if the man who made it holy wants to buy the field back, he must pay the set value plus one-fifth more, and it will stay his. **20** But if he does not buy the field back, and it is sold to someone else, it can no longer be bought back. **21** When the field is released in the Jubilee, it will become holy to Jehovah, like a field completely given to him. It will become the property of the priests.
+
+**22** "'If a man makes holy to Jehovah a field he bought, which was not originally part of his family's land, **23** the priest will figure out its value up until the Jubilee year, and the man must pay that value on that same day. It is something holy to Jehovah. **24** In the Jubilee year, the field will go back to the person he bought it from — the original owner of the land.
+
+**25** "'Every value must be based on the standard shekel of the holy place. The shekel equals 20 gerahs.
+
+**26** "'However, no one may make holy the firstborn of an animal, since it already belongs to Jehovah as the firstborn. Whether it's a bull or a sheep, it already belongs to Jehovah. **27** If it is one of the unclean animals, and someone buys it back at its set value, he must add one-fifth more to the price. If it is not bought back, it will be sold at its set value.
+
+**28** "'But nothing a man completely and permanently gives to Jehovah — whether people, animals, or land he owns — may be sold or bought back. Anything given this way is something very holy to Jehovah. **29** Also, no person who has been sentenced and set apart for death may be bought back. He must be put to death.
+
+**30** "'A tenth of everything from the land — whether crops from the field or fruit from the trees — belongs to Jehovah. It is something holy to Jehovah. **31** If a man ever wants to buy back any part of his tenth, he must add one-fifth more to its value. **32** As for a tenth of the herd and flock — every tenth animal that passes under the shepherd's staff — it becomes something holy to Jehovah. **33** He must not check whether it is good or bad, and he must not trade it for another. If he ever tries to trade it, both the original animal and the one traded for it become holy. It cannot be bought back.'"
+
+**34** These are the commandments that Jehovah gave to Moses for the people of Israel on Mount Sinai.

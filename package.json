@@ -1,0 +1,25 @@
+{
+  "name": "simplified-bible-richards-version",
+  "version": "1.0.0",
+  "description": "Simplified english Bible.",
+  "keywords": [
+    "bible",
+    "simplified",
+    "book"
+  ],
+  "license": "MIT",
+  "author": "Chessurisme",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node scripts/build-sw.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "lucide": "^1.91.0"
+  },
+  "devDependencies": {
+    "workbox-build": "^7.4.1"
+  }
+}
