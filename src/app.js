@@ -255,8 +255,9 @@ function booksPage() {
         </div>`
       : '';
   render(`
-    <header class="hero">
+    <header class="hero hero-home">
       <h1>Simplified Bible</h1>
+      <p class="edition">Richard’s Version</p>
     </header>
     ${resume}
     ${sections}
