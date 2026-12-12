@@ -31,6 +31,7 @@ import {
   User,
   Circle,
   RotateCw,
+  Vibrate,
 } from 'lucide';
 
 const ICONS = {
@@ -63,6 +64,7 @@ const ICONS = {
   'user': User,
   'circle': Circle,
   'rotate-cw': RotateCw,
+  'vibrate': Vibrate,
 };
 
 // Turn every <i data-icon="name"></i> inside `root` into an SVG icon.

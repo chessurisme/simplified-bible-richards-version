@@ -812,7 +812,10 @@ a.tile[data-group]:hover { background: color-mix(in srgb, var(--tint) 60%, #fff)
 }
 
 
-/* Refresh button: the arrow turns while it works */
-.dock-btn.spin .icon { animation: spin 610ms var(--ease) infinite; }
+/* Refresh row in the More menu: the arrow turns while it works */
+button.more-row { width: 100%; border: 0; background: transparent; color: inherit; font: inherit; font-size: var(--text-sm); font-weight: 500; text-align: left; cursor: pointer; }
+button.more-row:hover { background: var(--surface); }
+.spin .icon { animation: spin 610ms var(--ease) infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .dock-btn.spin .icon { animation: none; opacity: .5; } }
+@media (prefers-reduced-motion: reduce) { .spin .icon { animation: none; opacity: .5; } }
+
