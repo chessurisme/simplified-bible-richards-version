@@ -1,0 +1,11 @@
+# **James 04**
+
+**1** What causes the fights and arguments among you? Don't they come from the sinful desires that fight inside you? **2** You want something, but you do not get it. You are ready to kill and to covet, but you still cannot obtain it. You fight and go to war. You do not have what you want because you do not ask for it. **3** And when you do ask, you do not receive it, because you ask for the wrong reason — you want to spend it on your own sinful desires.
+
+**4** You unfaithful people, don't you know that being a friend of the world makes you an enemy of God? So anyone who wants to be a friend of the world makes himself an enemy of God. **5** Or do you think Scripture means nothing when it says, "The spirit living in us keeps longing with envy"? **6** But the undeserved kindness God gives is even greater. That is why it says, "God opposes the proud, but he gives undeserved kindness to the humble."
+
+**7** So then, submit yourselves to God. Stand against the Devil, and he will run away from you. **8** Come close to God, and he will come close to you. Clean your hands, you sinners, and purify your hearts, you people who cannot decide. **9** Feel sad, mourn, and cry. Let your laughter turn into mourning, and your joy into sadness. **10** Humble yourselves before Jehovah, and he will lift you up.
+
+**11** Stop speaking against one another, brothers. Whoever speaks against a brother, or judges his brother, is speaking against the law and judging the law. If you judge the law, you are not obeying it — you are acting like a judge over it. **12** There is only one Lawgiver and Judge — the one who can save and destroy. So who are you to judge your neighbor?
+
+**13** Now listen, you who say, "Today or tomorrow we will go to this city, stay there a year, do business, and make a profit," **14** but you do not even know what your life will be like tomorrow. You are like a mist that appears for a little while and then disappears. **15** Instead, you should say, "If Jehovah wills it, we will live and do this or that." **16** But now you are proud and boast about your plans. All such boasting is wrong. **17** So if someone knows what is right to do, but does not do it, it is a sin for him.

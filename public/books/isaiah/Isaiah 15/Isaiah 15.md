@@ -1,0 +1,7 @@
+# **Isaiah 15**
+
+**1** A message against Moab:
+
+Ar of Moab has been destroyed in one night, and it has been silenced. Kir of Moab has been destroyed in one night, and it has been silenced. **2** Moab has gone up to the House and to Dibon, to the high places, to weep. Moab cries out in sorrow over Nebo and over Medeba. Every head is shaved bald, and every beard is cut off. **3** In its streets they have put on sackcloth. On their roofs and in their public squares, they all cry out in sorrow. They go down weeping. **4** Heshbon and Elealeh cry out, and their voice is heard as far as Jahaz. That is why the armed men of Moab keep shouting. Moab is trembling.
+
+**5** My heart cries out over Moab. Its people who ran away have fled as far as Zoar and Eglath-shelishiyah. They weep as they go up the ascent of Luhith. On the way to Horonaim, they cry out over the disaster. **6** The waters of Nimrim are dry and empty. The green grass has dried up. The grass is gone, and nothing green is left. **7** That is why they are carrying away what is left of their stored goods and their riches. They are crossing the valley of poplars. **8** The cry for help echoes all through the land of Moab. The crying reaches to Eglaim, and it reaches to Beer-elim. **9** The waters of Dimon are full of blood, and I have even more in store for Dimon: a lion for those of Moab who escape, and for those who stay in the land.

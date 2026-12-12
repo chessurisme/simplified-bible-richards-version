@@ -1,0 +1,25 @@
+# Mark 15
+
+**1** Very early in the morning, the chief priests, elders, and scribes—the whole Sanhedrin—met together and made a decision. They tied Jesus up, led him away, and handed him over to Pilate. 
+
+**2** Pilate asked him, "Are you the King of the Jews?" Jesus answered, "You say so." **3** The chief priests were accusing him of many things. **4** Pilate questioned him again, saying, "Aren't you going to answer? Look how many charges they are bringing against you." **5** But Jesus did not answer anymore, and this amazed Pilate.
+
+**6** Now at every festival, Pilate used to release one prisoner that the crowd asked for. **7** At that time, a man named Barabbas was in prison. He was with rebels who had committed murder during an uprising. **8** The crowd came and asked Pilate to do what he usually did for them. **9** He answered, "Do you want me to release the King of the Jews to you?" 
+
+**10** Pilate knew that the chief priests had handed Jesus over to him because they were jealous. **11** But the chief priests stirred up the crowd to ask for Barabbas to be released instead. **12** Pilate asked them again, "Then what should I do with the one you call the King of the Jews?" 
+
+**13** They shouted back, "Nail him to the stake!" **14** Pilate asked, "Why? What has he done wrong?" But they shouted even louder, "Nail him to the stake!" **15** So Pilate, wanting to please the crowd, released Barabbas to them. He had Jesus whipped and handed him over to be nailed to the stake.
+
+**16** The soldiers led Jesus into the courtyard of the governor's palace and called together the whole group of soldiers. **17** They dressed him in a purple robe, twisted together a crown of thorns, and put it on his head. **18** They began shouting to him, "Hail, King of the Jews!" **19** They kept hitting him on the head with a stick, spitting on him, and kneeling down as if bowing to him, mocking him. **20** After they finished mocking him, they took off the purple robe and put his own clothes back on him. Then they led him out to nail him to the stake. **21** They forced a man named Simon of Cyrene, who was passing by on his way from the countryside, to carry Jesus' torture stake. He was the father of Alexander and Rufus.
+
+**22** They brought Jesus to a place called Golgotha, which means "Skull Place." 
+
+**23** There they offered him wine mixed with a bitter drug, but he refused to drink it. **24** They nailed him to the stake and divided up his clothes among themselves by casting lots to see who would get what. **25** It was nine in the morning when they nailed him to the stake. **26** A sign was placed above him with the charge against him written on it: "The King of the Jews." **27** They also nailed two robbers to stakes beside him, one on his right and one on his left. **29** People walking by insulted him. They shook their heads and said, "Ha! You said you could destroy the temple and build it again in three days— **30** save yourself! Come down from the stake!" **31** In the same way, the chief priests and scribes made fun of him among themselves, saying, "He saved others, but he can't save himself! **32** Let the Christ, the King of Israel, come down from the stake now, so we can see it and believe!" Even the men being executed beside him insulted him.
+
+**33** At noon, darkness came over the whole land and lasted until three in the afternoon. **34** At three o'clock, Jesus cried out loudly, "Eli, Eli, lama sabachthani?" which means, "My God, my God, why have you abandoned me?" 
+
+**35** Some of the people standing nearby heard this and said, "Listen, he's calling for Elijah." **36** Someone ran and soaked a sponge in sour wine, put it on a stick, and offered it to him to drink, saying, "Wait, let's see if Elijah comes to take him down." **37** Then Jesus gave a loud cry and died. **38** At that moment, the curtain in the temple was torn in two, from top to bottom. **39** When the army officer standing there facing Jesus saw how he died, he said, "This man really was the Son of God!"
+
+**40** Some women were also watching from a distance. Among them were Mary Magdalene, Mary the mother of James the Less and Joses, and Salome. **41** These women had followed Jesus and taken care of him when he was in Galilee. Many other women who had come with him to Jerusalem were there too.
+
+**42** It was already getting late in the afternoon, and it was Preparation Day, the day before the Sabbath. **43** So Joseph of Arimathea, a respected member of the Council who was also waiting for the Kingdom of God, gathered his courage and went to Pilate to ask for Jesus' body. **44** Pilate was surprised that Jesus was already dead, so he called the army officer and asked if it was true. **45** After the officer confirmed it, Pilate allowed Joseph to take the body. **46** Joseph bought a fine linen cloth, took Jesus down, wrapped him in the linen, and laid him in a tomb that had been cut out of rock. Then he rolled a stone in front of the entrance of the tomb. **47** Mary Magdalene and Mary the mother of Joses watched to see where he was laid.

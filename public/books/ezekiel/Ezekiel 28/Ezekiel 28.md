@@ -1,0 +1,21 @@
+# Ezekiel 28
+
+**1** Jehovah spoke to me again. He said: **2** "Son of man, tell the ruler of Tyre, 'This is what the Sovereign Lord Jehovah says:
+
+"You have become very proud. You keep saying, 'I am a god. I sit on a god's throne in the middle of the sea.' But you are only a man, not a god. Yet in your heart you think you are a god. **3** Look! You think you are wiser than Daniel. You think no secret is hidden from you. **4** By your wisdom and understanding, you have made yourself rich. You keep piling up gold and silver in your storehouses. **5** You are very good at trading, and this has made you very rich. Now your heart has become proud because of your riches."'
+
+**6** "'So this is what the Sovereign Lord Jehovah says: "You think in your heart that you are a god. **7** So I am bringing foreigners against you. They are the cruelest of all the nations. They will pull out their swords against your beautiful wisdom, and they will spoil your glory. **8** They will bring you down to the grave. You will die a violent death in the middle of the sea. **9** Will you still say, 'I am a god,' to the one who is killing you? In the hands of those who are spoiling you, you will be just a man, not a god."'
+
+**10** "'You will die by the hand of foreigners, like those who are not circumcised. I have said it myself,' says the Sovereign Lord Jehovah."
+
+**11** Jehovah spoke to me again. He said: **12** "Son of man, sing a sad song about the king of Tyre. Tell him, 'This is what the Sovereign Lord Jehovah says:
+
+"You were a perfect example of what is complete. You were full of wisdom and perfect in beauty. **13** You were in Eden, the garden of God. You were covered with every kind of precious stone: ruby, topaz, and jasper; chrysolite, onyx, and jade; sapphire, turquoise, and emerald. The holders and settings for them were made of gold. They were made ready on the day you were created. **14** I made you the anointed cherub who covers. You were on the holy mountain of God, and you walked among stones of fire. **15** You did nothing wrong from the day you were created, until wrongdoing was found in you. **16** Because of all your trading, you became full of violence, and you began to sin. So I will throw you out from God's mountain as something unclean. I will destroy you, O covering cherub, away from the stones of fire. **17** Your heart became proud because of your beauty. You ruined your wisdom because of your own great glory. I will throw you down to the earth. I will make you a sight for kings to stare at. **18** Because of your great guilt and your dishonest trading, you have made your holy places unclean. I will make a fire start inside you, and it will burn you up. I will turn you into ashes on the earth, in front of all who are looking at you. **19** All those among the peoples who knew you will stare at you in shock. Your end will come suddenly and will be terrible. You will be gone forever."'"
+
+**20** Jehovah spoke to me again. He said: **21** "Son of man, turn your face toward Sidon, and speak a message against her. **22** You should say, 'This is what the Sovereign Lord Jehovah says:
+
+"I am against you, O Sidon. I will be honored in your midst. People will have to know that I am Jehovah when I carry out judgment on her and when I show myself holy in her. **23** I will send a deadly sickness into her, and blood will run in her streets. Those who are killed will fall inside her when the sword comes against her from every side. Then they will have to know that I am Jehovah.
+
+**24** "'"Then the house of Israel will no longer have around them sharp briars and painful thorns, those who treat them with scorn. And people will have to know that I am the Sovereign Lord Jehovah."'
+
+**25** "'This is what the Sovereign Lord Jehovah says: "I will gather the house of Israel again from the peoples where they were scattered. Then I will show myself holy among them in the sight of the nations. They will live on their own land, which I gave to my servant Jacob. **26** They will live on it safely. They will build houses and plant vineyards. They will live safely when I carry out judgment on all those around them who treat them with scorn. And they will have to know that I am Jehovah their God."'"

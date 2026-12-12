@@ -1,0 +1,14 @@
+# John 02
+
+
+**1** On the third day, there was a wedding party in Cana, a town in Galilee. The mother of Jesus was there. **2** Jesus and his disciples were also invited to the wedding.
+
+**3** When the wine ran out, Jesus' mother said to him, "They have no more wine." **4** Jesus said to her, "Woman, why are you bringing this to me? My time has not come yet." **5** His mother said to the servants, "Do whatever he tells you to do." **6** There were six stone water jars nearby, used for the Jewish washing customs. Each jar could hold about 75 to 115 liters. **7** Jesus told the servants, "Fill the jars with water." So they filled them all the way to the top. **8** Then he said, "Now take some out and bring it to the man in charge of the feast." So they did. **9** The man in charge tasted the water that had now become wine. He did not know where it came from, but the servants who had poured the water knew. So he called the bridegroom over **10** and said to him, "Everyone else serves the good wine first, and then the cheaper wine after the guests have had a lot to drink. But you saved the best wine for now!" **11** This was the first sign Jesus performed, and it happened in Cana of Galilee. Through it, he showed his glory, and his disciples believed in him.
+
+**12** After this, Jesus went to Capernaum together with his mother, his brothers, and his disciples. They stayed there only a few days.
+
+**13** The Jewish Passover was coming soon, so Jesus went up to Jerusalem. **14** In the temple, he found people selling cattle, sheep, and doves, and money changers sitting at their tables. **15** So Jesus made a whip out of ropes and drove all of them out of the temple, along with their sheep and cattle. He poured out the coins of the money changers and turned over their tables. **16** He told the people selling doves, "Take these things out of here! Stop turning my Father's house into a place for making money!" **17** His disciples remembered that it is written, "Deep concern for your house will devour me."
+
+**18** So the Jews asked him, "What sign can you show us to prove you have the right to do these things?" **19** Jesus answered, "Destroy this temple, and I will raise it up again in three days." **20** The Jews said, "It took 46 years to build this temple, and you will raise it up in three days?" **21** But Jesus was actually talking about his own body as the "temple." **22** So after he was raised from the dead, his disciples remembered that he had said this. Then they believed the Scriptures and the words Jesus had spoken.
+
+**23** While Jesus was in Jerusalem during the Passover festival, many people saw the signs he performed and believed in him. **24** But Jesus did not trust himself to them, because he knew what all people were really like. **25** He did not need anyone to tell him about people, because he already knew what was inside each person's heart.

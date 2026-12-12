@@ -1,0 +1,29 @@
+# Mark 09
+
+**1** Jesus also said, "Truly I tell you, some of you standing here will not die until you see the Kingdom of God come with power." **2** Six days later, Jesus took Peter, James, and John and led them up a high mountain, just the four of them. Jesus was transformed in front of them. **3** His clothes became shining white—whiter than anyone on earth could bleach them. **4** Elijah and Moses appeared and were talking with Jesus. **5** Peter said to Jesus, "Rabbi, it's good that we are here! Let's put up three shelters—one for you, one for Moses, and one for Elijah." **6** Peter didn't know what to say, because he and the others were very afraid. **7** Then a cloud came and covered them, and a voice came from the cloud: "This is my Son, whom I love. Listen to him!" 
+
+**8** Suddenly, they looked around and saw no one else with them—only Jesus.
+
+**9** As they came down the mountain, Jesus strictly told them not to tell anyone what they had seen until after the Son of man had risen from the dead. **10** They kept this to themselves, but they discussed among themselves what "rising from the dead" meant. **11** They asked him, "Why do the scribes say that Elijah must come first?" **12** Jesus answered, "Elijah does come first and sets everything in order. But why is it written that the Son of man must suffer greatly and be treated with contempt? **13** I tell you, Elijah has already come, and people did to him whatever they wanted, just as it was written about him."
+
+**14** When they came back to the other disciples, they saw a large crowd around them, and scribes were arguing with them. **15** As soon as the crowd saw Jesus, they were amazed and ran to greet him. **16** He asked them, "What are you arguing about?" **17** Someone in the crowd answered, "Teacher, I brought my son to you. He has a spirit that keeps him from speaking. **18** Whenever it takes hold of him, it throws him to the ground. He foams at the mouth, grinds his teeth, and becomes stiff. I asked your disciples to drive it out, but they could not." **19** Jesus replied, "You people have no faith! How long must I stay with you? How long must I put up with you? Bring the boy to me." **20** So they brought the boy to him. As soon as the spirit saw Jesus, it threw the boy into convulsions. He fell to the ground and rolled around, foaming at the mouth. **21** Jesus asked the father, "How long has this been happening to him?" He said, "Since he was a child. **22** The spirit has often tried to kill him by throwing him into fire or water. But if you can do anything, please have pity on us and help us." **23** Jesus said to him, "'If you can'? Everything is possible for the one who believes." **24** Right away, the boy's father cried out, "I do believe! Help me overcome my lack of faith!"
+
+**25** Jesus saw that a crowd was quickly gathering, so he ordered the unclean spirit, "You spirit that keeps this boy from hearing and speaking, I command you—come out of him and never enter him again!" **26** The spirit screamed, threw the boy into convulsions, and came out. The boy looked like he was dead, so much that many people said, "He's dead!" 
+
+**27** But Jesus took his hand and lifted him up, and the boy stood up. **28** After Jesus went into a house, his disciples privately asked him, "Why couldn't we drive it out?" **29** He told them, "This kind can only be driven out through prayer."
+
+**30** They left that place and traveled through Galilee, but Jesus did not want anyone to know where they were. **31** He was teaching his disciples, telling them, "The Son of man will be handed over to men, and they will kill him. But three days after being killed, he will rise again." 
+
+**32** But they did not understand what he meant, and they were afraid to ask him about it.
+
+**33** They came to Capernaum. Once inside the house, Jesus asked them, "What were you arguing about on the road?" **34** They said nothing, because on the road they had been arguing about who among them was the greatest. **35** Jesus sat down, called the twelve apostles, and said, "If anyone wants to be first, he must be last of all and the servant of all." **36** Then he took a small child, stood the child among them, put his arms around the child, and said, **37** "Whoever welcomes a little child like this one in my name welcomes me. And whoever welcomes me welcomes not only me but also the One who sent me."
+
+**38** John said to Jesus, "Teacher, we saw someone driving out demons using your name, and we tried to stop him, because he wasn't one of us." **39** Jesus said, "Don't stop him. No one who does a powerful work in my name will quickly turn around and say something bad about me. 
+
+**40** Whoever is not against us is for us. 
+
+**41** Truly I tell you, whoever gives you a cup of water because you belong to Christ will certainly be rewarded. **42** But if anyone causes one of these little ones who believe in me to stumble, it would be better for him to have a heavy millstone hung around his neck and be thrown into the sea.
+
+**43** "If your hand causes you to stumble, cut it off. It is better to enter life missing a hand than to keep both hands and go into Gehenna, into the fire that never goes out. **44 **— **45** And if your foot causes you to stumble, cut it off. It is better to enter life missing a foot than to keep both feet and be thrown into Gehenna. **47** And if your eye causes you to stumble, get rid of it. It is better to enter the Kingdom of God with one eye than to keep both eyes and be thrown into Gehenna, **48** where the maggots never die and the fire is never put out.
+
+**49** "Everyone will be tested with fire, like salt. **50** Salt is good, but if it loses its saltiness, how can you make it salty again? Keep salt in yourselves, and live in peace with one another."

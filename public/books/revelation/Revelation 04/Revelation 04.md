@@ -1,0 +1,9 @@
+# **Revelation 04**
+
+**1** After this I looked, and there was an open door in heaven. The first voice I heard speaking with me sounded like a trumpet, saying, "Come up here, and I will show you the things that must happen." **2** Right away I came under the power of the spirit, and I saw a throne set up in heaven, with someone sitting on it. **3** The one sitting there looked like a jasper stone and a sardius stone, and all around the throne was a rainbow that looked like an emerald.
+
+**4** Around the throne were 24 other thrones, and sitting on these thrones were 24 elders dressed in white clothes, with golden crowns on their heads. **5** From the throne came lightning, voices, and thunder. In front of the throne burned seven lamps of fire, which represent the seven spirits of God. **6** In front of the throne was something that looked like a glassy sea, like crystal.
+
+In the middle of the throne and around it were four living creatures, covered with eyes in front and behind. **7** The first living creature looked like a lion, the second looked like a young bull, the third had a face like a man's, and the fourth looked like a flying eagle. **8** Each of the four living creatures had six wings, and they were covered with eyes all around and underneath. Day and night, without stopping, they say, "Holy, holy, holy is Jehovah God, the Almighty, who was, who is, and who is coming."
+
+**9** Whenever the living creatures give glory, honor, and thanks to the One sitting on the throne, the One who lives forever and ever, **10** the 24 elders fall down before the One sitting on the throne and worship the One who lives forever and ever. They lay their crowns down before the throne, saying, **11** "You are worthy, Jehovah our God, to receive the glory, the honor, and the power, because you created all things, and because of your will they came into existence and were created."

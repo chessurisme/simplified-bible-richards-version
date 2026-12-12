@@ -1,0 +1,13 @@
+# **1 John 05**
+
+**1** Everyone who believes that Jesus is the Christ has been born from God, and everyone who loves the Father also loves the one born from him. **2** This is how we know that we love God's children — when we love God and obey his commands. **3** Because loving God means this — that we obey his commands. And his commands are not a heavy burden, **4** because everyone born from God defeats the world. And this is the victory that has defeated the world — our faith.
+
+**5** Who can defeat the world? Only the one who believes that Jesus is the Son of God. **6** This is the one who came by water and blood — Jesus Christ. He did not come only with water, but with water and with blood. And the spirit gives witness of this, because the spirit is the truth. **7** There are three witnesses: **8** the spirit, the water, and the blood, and these three agree with one another.
+
+**9** If we accept human testimony, God's testimony is even greater, because this is the testimony God has given about his Son. **10** Whoever believes in the Son of God has this testimony within himself. Whoever does not believe God has made him out to be a liar, because he has not believed the testimony God gave about his Son. **11** And this is the testimony — God gave us everlasting life, and this life is found in his Son. **12** Whoever has the Son has this life. Whoever does not have the Son of God does not have this life.
+
+**13** I am writing these things to you who believe in the name of the Son of God, so that you may know that you have everlasting life. **14** This is the confidence we have when we come to him — that whenever we ask for anything according to his will, he hears us. **15** And if we know he hears us whenever we ask, we know that we already have what we asked him for.
+
+**16** If anyone sees his brother committing a sin that does not lead to death, he should pray, and God will give life to that person — that is, to anyone not committing a sin that leads to death. There is a sin that does lead to death, and I am not saying he should pray about that kind of sin. **17** All wrongdoing is sin, but there is a sin that does not lead to death.
+
+**18** We know that no one born from God keeps sinning, because the one born from God protects him, and the wicked one cannot touch him. **19** We know that we belong to God, but the whole world is under the control of the wicked one. **20** We also know that the Son of God has come, and he has given us understanding, so that we may know the one who is true. And we are united with the one who is true, through his Son Jesus Christ. This is the true God and everlasting life. **21** Little children, keep yourselves away from idols.

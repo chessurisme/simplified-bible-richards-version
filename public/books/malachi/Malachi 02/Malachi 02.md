@@ -1,0 +1,15 @@
+# Malachi 02
+
+**1** “And now, priests, this order is for you. **2** If you refuse to listen and refuse to take it seriously, and don’t honor my name,” says Jehovah of armies, “I will send a curse on you, and I will turn your blessings into curses. Yes, I have already turned them into curses, because you are not taking this seriously.”
+
+**3** “Watch! I will ruin your crops because of you, and I will throw the waste from your festival sacrifices onto your faces, and you will be thrown out along with it. **4** Then you will know that I gave you this order so that my agreement with Levi could continue,” says Jehovah of armies.
+
+**5** “My agreement with Levi was one of life and peace, which I gave him, along with a deep respect for me. He respected me and stood in awe of my name. **6** True teaching was in his mouth, and nothing wrong was found on his lips. He walked with me peacefully and honestly, and he helped many people turn away from wrongdoing. **7** A priest’s lips should protect true knowledge, and people should be able to get true teaching from him, because he is Jehovah’s messenger.
+
+**8** But you priests have turned away from the right path. You have caused many people to stumble by your teaching. You have ruined the agreement with Levi,” says Jehovah of armies. **9** “So I will make you look worthless and low in front of everyone, because you did not keep my ways but instead played favorites when applying the law.”
+
+**10** “Don’t we all have the same father? Didn’t one God create us all? So why do we betray each other, breaking the agreement our ancestors made? **11** Judah has betrayed that agreement. Something disgusting has happened in Israel and Jerusalem — Judah has disrespected what is holy to Jehovah, which he loves, by marrying a woman who worships a foreign god. **12** Jehovah will remove from Jacob’s family anyone who does this, no matter who he is, even if he brings a gift offering to Jehovah of armies.”
+
+**13** “Here is another thing you do: you cover Jehovah’s altar with tears, crying, and sighing, so he no longer pays attention to your gift or looks at it with favor. **14** You ask, ‘Why not?’ It’s because Jehovah has been a witness between you and the wife you married when you were young — you have betrayed her, even though she is your partner and your wife by agreement. **15** But there was one man who did not do this, because he still had some of God’s spirit left in him. And what was he looking for? Children who belong to God. So watch yourselves closely, and do not betray the wife you married when you were young. **16** For I hate divorce,” says Jehovah, the God of Israel, “and I hate when a person covers himself with cruelty like a garment,” says Jehovah of armies. “So watch yourselves closely, and do not betray your wife.
+
+**17** “You have made Jehovah tired with your words. But you ask, ‘How have we made him tired?’ By saying, ‘Everyone who does wrong is good in Jehovah’s eyes, and he is happy with them,’ or by asking, ‘Where is the God of justice?’”

@@ -1,0 +1,15 @@
+**Nehemiah 06**
+
+**1** Sanballat, Tobiah, Geshem the Arabian, and the rest of our enemies were told that I had built the wall and that there were no gaps left in it. (Up to that time I had not yet put the doors in the gates.) **2** Right away Sanballat and Geshem sent this message to me: "Come, let us set a time to meet together in the villages of the Valley Plain of Ono." But they were planning to harm me. **3** So I sent messengers to them, saying: "I am doing a great work, and I cannot come down. Why should the work stop while I leave it to come to you?" **4** They sent me the same message four times, and each time I gave them the same answer.
+
+**5** Then Sanballat sent his helper to me a fifth time with the same message. This time he had an open letter in his hand. **6** It said: "It has been heard among the nations, and Geshem is also saying it, that you and the Jews are planning to rebel. That is why you are building the wall. And according to these reports, you are going to become their king. **7** You have also chosen prophets to announce about you all through Jerusalem: 'There is a king in Judah!' Now these things will be told to the king. So come, let us talk about this together."
+
+**8** But I sent him this answer: "None of the things you are saying have happened. You are making them up out of your own mind." **9** They were all trying to scare us. They were saying: "Their hands will get weak in the work, and it will not be finished." So now, I pray, make my hands strong.
+
+**10** Then I went to the house of Shemaiah the son of Delaiah the son of Mehetabel, who was shut in at his house. He said: "Let us set a time to meet at the house of the true God, inside the temple. Let us close the doors of the temple, because they are coming to kill you. They are coming to kill you at night." **11** But I said: "Should a man like me run away? Could a man like me go into the temple and stay alive? I will not go in!" **12** Then I understood that God had not sent him. Tobiah and Sanballat had paid him to speak this prophecy against me. **13** He had been paid to scare me and make me sin. Then they would have a reason to spoil my good name and insult me.
+
+**14** Please remember, O my God, Tobiah and Sanballat and these things they did. Remember also Noadiah the prophetess and the rest of the prophets who kept trying to scare me.
+
+**15** So the wall was finished on the 25th day of Elul, in 52 days.
+
+**16** As soon as all our enemies heard about it, and all the nations around us saw it, they felt very ashamed. They understood that this work had been done with the help of our God. **17** In those days the nobles of Judah were sending many letters to Tobiah, and Tobiah would answer them. **18** Many in Judah had promised to be loyal to him, because he was the son-in-law of Shecaniah the son of Arah. His son Jehohanan had also married the daughter of Meshullam the son of Berechiah. **19** They would also keep telling me good things about him. Then they would report to him what I said. And Tobiah would send letters to scare me.

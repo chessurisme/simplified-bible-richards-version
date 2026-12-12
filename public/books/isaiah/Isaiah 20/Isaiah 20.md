@@ -1,0 +1,5 @@
+# **Isaiah 20**
+
+**1** In the year that King Sargon of Assyria sent the Tartan to Ashdod, he fought against Ashdod and took it. **2** At that time, Jehovah spoke through Isaiah the son of Amoz. He said: "Go, take the sackcloth off your waist, and take your sandals off your feet." Isaiah did this. He walked around with no outer clothes and with bare feet.
+
+**3** Then Jehovah said: "My servant Isaiah has walked around with no outer clothes and with bare feet for three years. This is a sign and a warning about Egypt and Ethiopia. **4** In the same way, the king of Assyria will lead away the prisoners of Egypt and the people of Ethiopia who are taken far from home. They will be young and old, with no clothes and bare feet, and with their bottoms showing. This will be the shame of Egypt. **5** They will be full of fear and will be ashamed because of Ethiopia, their hope, and Egypt, their pride. **6** On that day, the people who live on this coast will say: 'Look at what happened to our hope! We ran to it for help and rescue from the king of Assyria. Now how will we escape?'"

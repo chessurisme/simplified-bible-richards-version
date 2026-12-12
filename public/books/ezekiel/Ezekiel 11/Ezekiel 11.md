@@ -1,0 +1,19 @@
+# Ezekiel 11
+
+**1** A spirit lifted me up and brought me to the eastern gate of the house of Jehovah, the gate that faces east. At the entrance of the gate I saw 25 men. Among them were Jaazaniah the son of Azzur and Pelatiah the son of Benaiah, who were leaders of the people. **2** Then Jehovah said to me: "Son of man, these are the men who are making evil plans and giving wicked advice in this city. **3** They are saying, 'Is it not the time to build houses? The city is the cooking pot, and we are the meat.'
+
+**4** "So speak a message against them. Speak it, son of man."
+
+**5** Then the spirit of Jehovah came on me, and he said to me: "Say, 'This is what Jehovah says: "What you have said is right, people of Israel, and I know what you are thinking. **6** You have caused many people to die in this city, and you have filled her streets with dead bodies."'" **7** "So this is what the Sovereign Lord Jehovah says: 'The dead bodies that you have thrown around the city are the meat, and the city is the cooking pot. But you yourselves will be taken out of it.'"
+
+**8** "'You have been afraid of a sword, and I will bring a sword against you,' says the Sovereign Lord Jehovah. **9** 'I will bring you out of the city and hand you over to foreigners, and I will carry out judgment on you. **10** You will fall by the sword. I will judge you at the border of Israel, and you will have to know that I am Jehovah. **11** The city will not be a cooking pot for you, and you will not be the meat inside it. I will judge you at the border of Israel, **12** and you will have to know that I am Jehovah. You did not follow my rules or do what I judged to be right. Instead, you acted like the nations around you.'"
+
+**13** As soon as I spoke the message, Pelatiah the son of Benaiah died. I fell with my face to the ground and cried out loudly: "Oh no, Sovereign Lord Jehovah! Are you going to completely destroy the people of Israel who are left?"
+
+**14** The word of Jehovah came to me again. He said: **15** "Son of man, the people of Jerusalem have spoken about your brothers, the relatives who have the right to buy back property, and about all the people of Israel. They have said, 'Stay far away from Jehovah. The land belongs to us. It has been given to us as our own.' **16** So say, 'This is what the Sovereign Lord Jehovah says: "I have sent them far away among the nations, and I have scattered them among the lands. But for a short time I will be a holy place for them in the lands where they have gone."'
+
+**17** "So say, 'This is what the Sovereign Lord Jehovah says: "I will gather you from the peoples. I will bring you together from the lands where you were scattered, and I will give you the land of Israel. **18** They will go back there and take away all its disgusting things and hated practices. **19** I will give them one united heart, and I will put a new spirit in them. I will take the heart of stone out of their bodies and give them a heart of flesh. **20** Then they will follow my laws, keep my judgments, and obey them. They will be my people, and I will be their God."'
+
+**21** "'"But there are some whose hearts are set on continuing in their disgusting things and hated practices. I will bring the results of their ways down on their own heads," says the Sovereign Lord Jehovah.'"
+
+**22** Then the cherubs lifted up their wings, and the wheels were close beside them. The glory of the God of Israel was above them. **23** The glory of Jehovah rose up from the city and stopped over the mountain to the east of the city. **24** Then a spirit lifted me up in a vision by the spirit of God. It brought me to the people who were taken away as prisoners in Chaldea. Then the vision that I had seen left me. **25** And I began to tell the people who were taken away as prisoners all the things that Jehovah had shown me.

@@ -1,0 +1,9 @@
+# Hebrews 01
+
+**1** Long ago, God spoke to our forefathers many times and in many ways through the prophets. **2** But now, in these last days, he has spoken to us through a Son. God appointed him to receive all things, and through him God made the systems of things. **3** The Son is the reflection of God's glory and shows exactly what God is like. He holds all things together by the word of his power. After he made a way to cleanse us from our sins, he sat down at the right hand of the Majesty in heaven. **4** So he has become greater than the angels, because he has received a name that is much better than theirs.
+
+**5** For example, God never said to any angel, "You are my son; today I have become your father." And God never said to an angel, "I will become his father, and he will become my son." **6** But when God brings his Firstborn Son into the inhabited earth again, he says, "Let all of God's angels do obeisance to him."
+
+**7** About the angels, God says, "He makes his angels spirits, and his servants a flame of fire." **8** But about the Son, he says, "God is your throne forever and ever, and the scepter of your Kingdom is a scepter of uprightness. **9** You loved righteousness, and you hated lawlessness. That is why God, your God, anointed you with the oil of joy more than your companions." **10** And he also says, "At the beginning, Lord, you laid the foundations of the earth, and the heavens are the work of your hands. **11** They will come to an end, but you will remain. They will all wear out like a piece of clothing. **12** You will roll them up like a coat, like a piece of clothing, and they will be changed. But you stay the same, and your years will never end."
+
+**13** God never said to any angel, "Sit at my right hand until I put your enemies under your feet like a footstool." **14** Are not all the angels spirits who serve God? They are sent out to help those who will receive salvation.

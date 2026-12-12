@@ -1,0 +1,17 @@
+# **2 Kings 01**
+
+**1** After Ahab died, Moab turned against Israel and rebelled.
+
+**2** Then Ahaziah fell down through the grating in his upper room in Samaria and was hurt. So he sent messengers and told them: "Go, ask Baal-zebub the god of Ekron if I will get well from this injury." **3** But the angel of Jehovah said to Elijah the Tishbite: "Get up, go to meet the messengers of the king of Samaria, and say to them, 'Are you going to ask Baal-zebub the god of Ekron because there is no God in Israel? **4** So this is what Jehovah says: "You will not get up from the bed you are lying on, for you will surely die."'" Then Elijah left.
+
+**5** When the messengers came back to the king, he quickly asked them: "Why have you come back?" **6** They answered him: "A man came up to meet us. He said to us, 'Go back to the king who sent you and tell him, "This is what Jehovah says: 'Are you sending people to ask Baal-zebub the god of Ekron because there is no God in Israel? So you will not get up from the bed you are lying on, for you will surely die.'"'" **7** Then he asked them: "What did the man look like, the one who came up to meet you and spoke these words to you?" **8** They said to him: "He was a man wearing a garment of hair, with a leather belt around his waist." At once he said: "That was Elijah the Tishbite."
+
+**9** Then the king sent to Elijah a chief of 50 men with his 50 men. The chief went up to Elijah, who was sitting on top of the mountain. He said to him: "Man of the true God, the king says, 'Come down.'" **10** But Elijah answered the chief of the 50: "If I am a man of God, let fire come down from the heavens and burn up you and your 50 men." And fire came down from the heavens and burned up the chief and his 50 men.
+
+**11** So the king sent another chief of 50 men to Elijah, with his 50 men. He went and said to Elijah: "Man of the true God, this is what the king says, 'Come down quickly.'" **12** But Elijah answered them: "If I am a man of the true God, let fire come down from the heavens and burn up you and your 50 men." And fire of God came down from the heavens and burned up the chief and his 50 men.
+
+**13** Then the king sent a third chief of 50 men with his 50 men. But the third chief of 50 went up and got down on his knees in front of Elijah. He begged for mercy and said to him: "Man of the true God, please, let my life and the lives of these 50 servants of yours be precious in your eyes. **14** Fire has already come down from the heavens and burned up the first two chiefs of 50 and their groups of 50. But now, please let my life be precious in your eyes."
+
+**15** Then the angel of Jehovah told Elijah: "Go down with him. Do not be afraid of him." So Elijah got up and went down with him to the king. **16** Elijah then said to the king: "This is what Jehovah says: 'You sent messengers to ask Baal-zebub the god of Ekron. Did you do this because there is no God in Israel? Why did you not ask for his word? So you will not get up from the bed you are lying on, for you will surely die.'" **17** So Ahaziah died, just as Jehovah's word that Elijah had spoken said. Because Ahaziah did not have a son, Jehoram became king in his place. This was in the second year of Jehoram the son of Jehoshaphat, the king of Judah.
+
+**18** As for the rest of the history of Ahaziah, and what he did, is it not written in the book of the history of the times of the kings of Israel?

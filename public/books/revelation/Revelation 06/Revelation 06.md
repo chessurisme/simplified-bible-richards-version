@@ -1,0 +1,13 @@
+# **Revelation 06**
+
+**1** I watched as the Lamb opened one of the seven seals. I heard one of the four living creatures say with a voice like thunder, "Come!" **2** I looked, and there was a white horse. The one riding it had a bow, and a crown was given to him. He rode out as a conqueror, ready to win even more.
+
+**3** When he opened the second seal, I heard the second living creature say, "Come!" **4** Another horse came out, a fiery red one. Its rider was given the power to take peace away from the earth, so that people would kill one another. He was given a large sword.
+
+**5** When he opened the third seal, I heard the third living creature say, "Come!" I looked, and there was a black horse. Its rider held a pair of scales in his hand. **6** I heard what sounded like a voice among the four living creatures say, "A quart of wheat for a day's wages, and three quarts of barley for a day's wages, but do not damage the olive oil and the wine."
+
+**7** When he opened the fourth seal, I heard the voice of the fourth living creature say, "Come!" **8** I looked, and there was a pale horse. Its rider was named Death, and the Grave followed closely behind him. They were given authority over a fourth of the earth, to kill by sword, by famine, by deadly plague, and by wild animals.
+
+**9** When he opened the fifth seal, I saw under the altar the souls of those who had been killed because of God's word and because of the witness they gave. **10** They cried out loudly, "Sovereign Lord, holy and true, how much longer will you wait before you judge and take revenge for our blood against those living on the earth?" **11** Each of them was given a white robe, and they were told to rest a little longer, until the full number of their fellow slaves and brothers, who were about to be killed just as they had been, was complete.
+
+**12** I watched as he opened the sixth seal, and a great earthquake happened. The sun turned black like rough black cloth, and the whole moon turned red like blood. **13** The stars of heaven fell to the earth, like unripe figs falling from a fig tree shaken by a strong wind. **14** The sky disappeared like a scroll being rolled up, and every mountain and island was moved from its place. **15** Then the kings of the earth, the important officials, the military commanders, the rich, the powerful, every slave, and every free person hid in caves and among the rocks of the mountains. **16** They kept saying to the mountains and the rocks, "Fall on us and hide us from the face of the One sitting on the throne and from the anger of the Lamb, **17** because the great day of their anger has come, and who can withstand it?"

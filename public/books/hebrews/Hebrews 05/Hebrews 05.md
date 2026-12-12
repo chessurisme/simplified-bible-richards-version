@@ -1,0 +1,9 @@
+# Hebrews 05
+
+**1** Every high priest is chosen from among men and is appointed to work on their behalf in matters relating to God. His job is to offer gifts and sacrifices for sins. **2** He is able to deal gently with people who do not know better or who make mistakes, because he himself is also weak. **3** Because of his own weakness, he must offer sacrifices for his own sins too, just as he does for the people's sins.
+
+**4** No man takes this honor for himself. He receives it only when God calls him, just as God called Aaron. **5** In the same way, the Christ did not give himself glory by becoming a high priest. Instead, God gave him glory by saying to him, "You are my son; today I have become your father." **6** God also says in another place, "You are a priest forever, in the manner of Melchizedek."
+
+**7** While Christ lived on earth, he prayed and made requests to God, with loud crying and tears, to the One who could save him from death. God heard him favorably because of his deep respect for God. **8** Even though he was a son, he learned obedience through the things he suffered. **9** After he was made perfect, he became the source of everlasting salvation for all those who obey him, **10** because God appointed him as a high priest in the manner of Melchizedek.
+
+**11** We have much to say about this, and it is hard to explain, because you have become slow to understand. **12** By now you should be teachers, but instead you still need someone to teach you the basic truths of God's word all over again. You have gone back to needing milk instead of solid food. **13** Anyone who still feeds only on milk does not understand the teaching about righteousness, because he is still like a young child. **14** But solid food is for mature people — those who, through practice, have trained their minds to tell the difference between right and wrong.

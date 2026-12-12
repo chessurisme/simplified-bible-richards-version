@@ -1,0 +1,11 @@
+# **James 03**
+
+**1** My brothers, not many of you should become teachers, because you know that teachers will be judged more strictly. **2** We all make mistakes many times. If someone never makes a mistake in what he says, he is a perfect man, able to control his whole body too. **3** When we put a bit in a horse's mouth to make it obey us, we control its whole body. **4** Think about ships too: even though they are large and pushed by strong winds, they are steered by a very small rudder, wherever the person steering wants to go.
+
+**5** In the same way, the tongue is a small part of the body, but it can boast about great things. Think about how a small fire can set a huge forest on fire! **6** The tongue is like a fire too. It represents a world of wrongdoing among the parts of our body. It can pollute the whole body and set a person's entire life on fire, and this fire comes from Gehenna. **7** People have tamed, and can tame, every kind of wild animal, bird, reptile, and sea creature. **8** But no human can tame the tongue. It refuses to be controlled, it does harm, and it is full of deadly poison. **9** We use it to praise Jehovah the Father, but we also use it to curse people, who were made to be like God. **10** Praise and cursing come out of the same mouth.
+
+My brothers, this should not happen. **11** Can a spring pour out fresh water and bitter water from the same opening? **12** My brothers, can a fig tree produce olives, or a grapevine produce figs? In the same way, salt water cannot produce fresh water.
+
+**13** Who among you is wise and has understanding? Let him show it through good conduct and actions done with the gentleness that comes from wisdom. **14** But if you have bitter jealousy and selfish rivalry in your hearts, do not boast about it or lie against the truth. **15** This kind of wisdom does not come from above. It is earthly, unspiritual, and demonic. **16** Wherever there is jealousy and selfish rivalry, there will also be disorder and every kind of evil.
+
+**17** But the wisdom from above is first of all pure. It is also peaceable, reasonable, willing to obey, full of mercy and good results, fair, and sincere. **18** The fruit of righteousness is planted in peaceful conditions by those who work for peace.
