@@ -13,7 +13,8 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "build": "node scripts/build-sw.mjs",
+    "build": "node scripts/build.mjs",
+    "build:sw": "node scripts/build-sw.mjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {

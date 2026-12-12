@@ -1,5 +1,5 @@
 // Builds sw.js (the offline helper) with Workbox.
-// Run with:  npm run build
+// Run with:  npm run build:sw   (npm run build also runs it)
 // Run it again after you add fonts, icons, or new Lucide icons.
 // (New Bible books do NOT need a rebuild: chapters are saved as you read.)
 import { generateSW } from 'workbox-build';
