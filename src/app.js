@@ -36,6 +36,7 @@ let focusMode = store.get('focusMode', false);
 let bookmark = store.get('bookmark', null); // { book, ch, v }
 let lastRead = store.get('lastRead', null); // { book, ch } — the last chapter you opened
 let theme = store.get('theme', 'system'); // 'system' | 'light' | 'dark'
+let haptics = store.get('haptics', true); // a small buzz when you tap a button
 
 // ---------- dark mode ----------
 const darkQuery = matchMedia('(prefers-color-scheme: dark)');
@@ -57,8 +58,8 @@ const esc = (s) =>
 const inline = (s) => esc(s).replace(/\*(?!\*)([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
 
 // The floating bar at the bottom changes with the page:
-//   browsing → Home, Search
-//   reading  → Home, Focus mode, More (theme, text size)
+//   browsing → Home, Search, More (theme, haptics, refresh, bookmark)
+//   reading  → Home, Focus mode, More (theme, text size, haptics, refresh, bookmark)
 //   focus    → just a back chevron (leaves focus mode)
 let dockTab = 'home';
 function paintDock() {
@@ -71,7 +72,7 @@ function paintDock() {
       <button class="dock-btn" data-focus-on aria-label="Focus mode" title="Focus mode">${icon('circle')}</button>
       ${moreMenuHtml()}`;
   } else {
-    tools.innerHTML = `${link('home', '#/', 'house', 'Home')}${link('search', '#/search', 'search', 'Search')}`;
+    tools.innerHTML = `${link('home', '#/', 'house', 'Home')}${link('search', '#/search', 'search', 'Search')}${moreMenuHtml()}`;
   }
   drawIcons(tools);
 }
@@ -254,8 +255,9 @@ function booksPage() {
         </div>`
       : '';
   render(`
-    <header class="hero">
+    <header class="hero hero-home">
       <h1>Simplified Bible</h1>
+      <p class="edition">Richard’s Version</p>
     </header>
     ${resume}
     ${sections}
@@ -372,7 +374,7 @@ function moreMenuHtml() {
     `<button data-theme-set="${value}" aria-pressed="${theme === value}" aria-label="${label}" title="${label}">${icon(ic, 16)}</button>`;
   return `
     <div class="more">
-      <button class="dock-btn" id="more-btn" aria-label="More: theme and text size" title="More" aria-haspopup="true" aria-expanded="false">${icon('ellipsis')}</button>
+      <button class="dock-btn" id="more-btn" aria-label="More options" title="More" aria-haspopup="true" aria-expanded="false">${icon('ellipsis')}</button>
       <div class="more-panel" id="more-panel" hidden>
         <div class="more-row">
           <span class="lbl">${icon(theme === 'dark' ? 'moon' : theme === 'light' ? 'sun' : 'monitor', 18)}<span>Theme</span></span>
@@ -380,14 +382,26 @@ function moreMenuHtml() {
             ${themeBtn('system', 'monitor', 'Match my device')}${themeBtn('light', 'sun', 'Light')}${themeBtn('dark', 'moon', 'Dark')}
           </span>
         </div>
-        <div class="more-row">
+        ${
+          dockTab === 'read'
+            ? `<div class="more-row">
           <span class="lbl">${icon('a-arrow-up', 18)}<span>Text size</span></span>
           <span class="stepper">
             <button class="icon-btn sm" data-size-step="-1" aria-label="Smaller text">${icon('minus', 16)}</button>
             <output id="size-out">${SIZES[sizeIndex]}</output>
             <button class="icon-btn sm" data-size-step="1" aria-label="Bigger text">${icon('plus', 16)}</button>
           </span>
-        </div>
+        </div>`
+            : ''
+        }
+        <label class="more-row">
+          <span class="lbl">${icon('vibrate', 18)}<span>Haptics</span></span>
+          <input type="checkbox" class="switch" role="switch" data-haptics${haptics ? ' checked' : ''} />
+        </label>
+        <div class="more-sep"></div>
+        <button class="more-row link" data-refresh>
+          <span class="lbl">${icon('rotate-cw', 18)}<span>Refresh</span></span>
+        </button>
         ${
           bookmark
             ? `<div class="more-sep"></div>
@@ -428,9 +442,16 @@ tools.addEventListener('click', (e) => {
     stepSize(Number(step.dataset.sizeStep));
     return;
   }
+  if (e.target.closest('[data-refresh]')) return refreshApp(e.target.closest('[data-refresh]'));
+  if (e.target.closest('[data-haptics]')) {
+    haptics = e.target.closest('[data-haptics]').checked;
+    store.set('haptics', haptics);
+    if (haptics) buzz();
+    return;
+  }
   if (e.target.closest('[data-focus-on]')) return setFocus(true);
   if (e.target.closest('[data-focus-off]')) return setFocus(false);
-  if (e.target.closest('.more-row.link')) setMenu(false);
+  if (e.target.closest('a.more-row.link')) setMenu(false);
 });
 
 // Focus mode on (circle) / off (chevron): redraw the chapter you are on.
@@ -442,7 +463,7 @@ function setFocus(on) {
 
 // close the menu when you click away or press Escape
 document.addEventListener('click', (e) => {
-  if (!e.target.closest('.more')) setMenu(false);
+  if (e.isTrusted && !e.target.closest('.more')) setMenu(false);
 });
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') setMenu(false);
@@ -1016,6 +1037,48 @@ const updateSW = registerSW({
     toast('Ready to read offline.');
   },
 });
+
+// ---------- haptics ----------
+// A tiny buzz when you tap a button or tile.
+// Android: navigator.vibrate. iPhone (iOS 18+): tapping a hidden switch makes the phone tick.
+let tick;
+function buzz() {
+  if (navigator.vibrate) return navigator.vibrate(8);
+  if (!tick) {
+    tick = document.createElement('label');
+    tick.setAttribute('aria-hidden', 'true');
+    tick.style.cssText = 'position:fixed;width:0;height:0;overflow:hidden;opacity:0;pointer-events:none';
+    tick.innerHTML = '<input type="checkbox" switch tabindex="-1">';
+    document.body.append(tick);
+  }
+  tick.click();
+}
+document.addEventListener(
+  'click',
+  (e) => {
+    if (!haptics || !e.isTrusted || e.target.closest('[data-haptics]')) return;
+    if (e.target.closest('button, a[href], .tile, [role="button"]')) buzz();
+  },
+  true,
+);
+
+// Refresh button: get the newest version (new books too), then reload the page.
+async function refreshApp(btn) {
+  btn.classList.add('spin');
+  try {
+    const reg = await navigator.serviceWorker?.getRegistration();
+    if (reg) {
+      await reg.update();
+      const nw = reg.installing;
+      if (nw) await new Promise((ok) => {
+        nw.addEventListener('statechange', () => nw.state !== 'installing' && ok());
+        setTimeout(ok, 8000);
+      });
+      if (reg.waiting) return updateSW(true); // switch to the new version, then reload
+    }
+  } catch {}
+  location.reload();
+}
 
 // ---------- router ----------
 async function route() {

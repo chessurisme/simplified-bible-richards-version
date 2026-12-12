@@ -244,6 +244,16 @@ h1, h2 {
 }
 .hero { margin-bottom: var(--space-6); }
 .hero h1 { font-size: var(--text-4xl); line-height: 1; margin: 0 0 var(--space-4); }
+/* home title: centered, with a small "Richard’s Version" under it */
+.hero-home { text-align: center; }
+.hero-home h1 { margin-bottom: var(--space-2); }
+.edition {
+  margin: 0 0 var(--space-4);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 .sub, .note, .kicker, .group-title {
   display: flex;
   align-items: center;
@@ -254,7 +264,11 @@ h1, h2 {
 
 .group + .group { margin-top: var(--space-7); }
 .group-title {
-  font-size: var(--text-xl);
+  font-family: var(--sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   line-height: 1.2;
   margin: 0 0 var(--space-4);
 }
@@ -405,7 +419,6 @@ h1, h2 {
   .grid { grid-template-columns: repeat(5, 1fr); }
   .tile { font-size: var(--text-base); }
   .hero h1, .read-head h1 { font-size: var(--text-2xl); }
-  .group-title { font-size: var(--text-lg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -810,4 +823,12 @@ a.tile[data-group]:hover { background: color-mix(in srgb, var(--tint) 60%, #fff)
   background: color-mix(in srgb, var(--tint) 11%, var(--bg));
   border-color: color-mix(in srgb, var(--tint) 18%, var(--edge));
 }
+
+
+/* Refresh row in the More menu: the arrow turns while it works */
+button.more-row { width: 100%; border: 0; background: transparent; color: inherit; font: inherit; font-size: var(--text-sm); font-weight: 500; text-align: left; cursor: pointer; }
+button.more-row:hover { background: var(--surface); }
+.spin .icon { animation: spin 610ms var(--ease) infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spin .icon { animation: none; opacity: .5; } }
 
