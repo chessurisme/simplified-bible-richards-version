@@ -1,0 +1,3 @@
+# server.js is only for running the app on your own computer (npm start).
+# Vercel should not treat it as a server, so leave it out.
+server.js
