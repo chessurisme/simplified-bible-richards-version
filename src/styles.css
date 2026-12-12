@@ -725,7 +725,6 @@ body:not(.reading) .progress-line { display: none; }
   opacity: 0;
   pointer-events: none;
 }
-.dock-you { position: relative; display: flex; }
 .dock-btn {
   display: grid;
   place-items: center;
