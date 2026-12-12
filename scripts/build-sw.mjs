@@ -3,13 +3,6 @@
 // Run it again after you add fonts, icons, or new Lucide icons.
 // (New Bible books do NOT need a rebuild: chapters are saved as you read.)
 import { generateSW } from 'workbox-build';
-import { readFileSync } from 'node:fs';
-
-// Only the Lucide icon files the app really uses (not all 4,000+).
-const iconFiles = [...readFileSync('src/icons.js', 'utf8').matchAll(/from '\.\.\/(node_modules\/lucide\/[^']+)'/g)].map(
-  (m) => m[1],
-);
-const lucideBase = ['node_modules/lucide/dist/esm/defaultAttributes.mjs'];
 
 const { count, size, warnings } = await generateSW({
   globDirectory: '.',
@@ -20,8 +13,6 @@ const { count, size, warnings } = await generateSW({
     'public/fonts/MiSans/MiSansLatin-{Regular,Medium,Semibold}.woff2',
     'public/fonts/Monomakh/*.ttf',
     'manifest.webmanifest',
-    ...iconFiles,
-    ...lucideBase,
   ],
   globIgnores: ['**/*.map'],
   // Wait for the reader to say "refresh" before a new version takes over.

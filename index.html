@@ -11,6 +11,7 @@
     <link rel="icon" href="public/icons/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="public/icons/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="public/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Bible" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -35,7 +36,9 @@
       <span class="top-tools" id="top-tools"></span>
       <a class="icon-btn" href="#/" aria-label="All books" title="All books"><i data-icon="house"></i></a>
     </nav>
-    <main id="app" class="wrap"></main>
+    <main id="app" class="wrap">
+      <noscript>Please turn on JavaScript to read the Simplified Bible.</noscript>
+    </main>
     <script type="module" src="src/app.js"></script>
   </body>
 </html>
