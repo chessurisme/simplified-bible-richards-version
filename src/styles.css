@@ -413,10 +413,11 @@ h1, h2 {
 }
 
 /* ---------- More menu (…) ---------- */
-.more { position: relative; }
+/* the menu opens in the middle, above the bottom bar */
 .more-panel {
   position: absolute;
-  right: 0;
+  left: 50%;
+  margin-left: calc(267px / -2);
   bottom: calc(100% + var(--space-4));
   z-index: 20;
   width: 267px;
@@ -725,7 +726,6 @@ body:not(.reading) .progress-line { display: none; }
   opacity: 0;
   pointer-events: none;
 }
-.dock-you { position: relative; display: flex; }
 .dock-btn {
   display: grid;
   place-items: center;
@@ -784,3 +784,30 @@ a.kicker { margin: 0 0 var(--space-2); }
 .search-box input::-webkit-search-cancel-button { display: none; }
 .search-box:focus-within { box-shadow: var(--card-ring), 0 0 0 4px var(--mark); }
 #results .note { margin-top: 0; }
+
+/* ---------- pastel colors for each kind of book ---------- */
+[data-group='law'] { --tint: #fbdde2; }
+[data-group='history'] { --tint: #fbecc4; }
+[data-group='poetry'] { --tint: #d9f0dc; }
+[data-group='prophets'] { --tint: #dbe7fa; }
+[data-group='gospels'] { --tint: #e9ddf8; }
+[data-group='acts'] { --tint: #fde0cb; }
+[data-group='letters'] { --tint: #d5efed; }
+[data-group='revelation'] { --tint: #f5dcea; }
+.tile[data-group] {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--tint) 45%, #fff), var(--tint));
+}
+a.tile[data-group]:hover { background: color-mix(in srgb, var(--tint) 60%, #fff); }
+.tile.off[data-group] {
+  background: color-mix(in srgb, var(--tint) 30%, var(--bg));
+  border-color: color-mix(in srgb, var(--tint) 70%, var(--edge));
+}
+:root[data-theme='dark'] .tile[data-group] {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--tint) 34%, #1e1e1e), color-mix(in srgb, var(--tint) 24%, #191919));
+}
+:root[data-theme='dark'] a.tile[data-group]:hover { background: color-mix(in srgb, var(--tint) 30%, #262626); }
+:root[data-theme='dark'] .tile.off[data-group] {
+  background: color-mix(in srgb, var(--tint) 11%, var(--bg));
+  border-color: color-mix(in srgb, var(--tint) 18%, var(--edge));
+}
+

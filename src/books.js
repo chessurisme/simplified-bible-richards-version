@@ -48,6 +48,24 @@ export const SECTIONS = [
 
 export const BOOKS = SECTIONS.flatMap((s) => s.books);
 
+// Kinds of books. Each kind gets its own pastel color on the tiles (see styles.css).
+// `from` is the first book of the kind; it runs until the next kind starts.
+export const GROUPS = [
+  { id: 'law', name: 'Pentateuch', from: 'genesis' },
+  { id: 'history', name: 'Historical Books', from: 'joshua' },
+  { id: 'poetry', name: 'Poetic Books', from: 'job' },
+  { id: 'prophets', name: 'Prophetic Books', from: 'isaiah' },
+  { id: 'gospels', name: '4 Gospels', from: 'matthew' },
+  { id: 'acts', name: 'Acts of Apostles', from: 'acts' },
+  { id: 'letters', name: 'Letters', from: 'romans' },
+  { id: 'revelation', name: 'Revelation', from: 'revelation' },
+];
+let g = -1;
+for (const bk of BOOKS) {
+  if (GROUPS[g + 1]?.from === bk.id) g++;
+  bk.group = GROUPS[g].id;
+}
+
 export const findBook = (id) => BOOKS.find((bk) => bk.id === id);
 
 export function chapterPath(book, n) {

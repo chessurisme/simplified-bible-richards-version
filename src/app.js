@@ -11,7 +11,7 @@ import { registerSW } from 'virtual:pwa-register'; // Workbox, via vite-plugin-p
 //   #/genesis/1/read/5      chapter text, jump to verse 5
 
 const app = document.getElementById('app');
-const tools = document.getElementById('top-tools');
+const tools = document.getElementById('dock'); // the floating bar at the bottom
 
 const available = new Set(bookList); // book ids that have files
 const cache = new Map(); // "genesis/1" -> parsed chapter
@@ -36,7 +36,6 @@ let focusMode = store.get('focusMode', false);
 let bookmark = store.get('bookmark', null); // { book, ch, v }
 let lastRead = store.get('lastRead', null); // { book, ch } — the last chapter you opened
 let theme = store.get('theme', 'system'); // 'system' | 'light' | 'dark'
-let menuReading = false; // is the … menu showing reading options?
 
 // ---------- dark mode ----------
 const darkQuery = matchMedia('(prefers-color-scheme: dark)');
@@ -57,13 +56,28 @@ const esc = (s) =>
 
 const inline = (s) => esc(s).replace(/\*(?!\*)([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
 
-// The floating bar at the bottom: Home, Search, You (settings).
-function setTop(title, tab, toolsHtml = '') {
-  document.querySelectorAll('.dock-btn[data-tab]').forEach((a) =>
-    a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'),
-  );
-  tools.innerHTML = toolsHtml;
+// The floating bar at the bottom changes with the page:
+//   browsing → Home, Search
+//   reading  → Home, Focus mode, More (theme, text size)
+//   focus    → just a back chevron (leaves focus mode)
+let dockTab = 'home';
+function paintDock() {
+  const link = (tab, href, ic, label) =>
+    `<a class="dock-btn" href="${href}" aria-label="${label}" title="${label}"${dockTab === tab ? ' aria-current="page"' : ''}>${icon(ic)}</a>`;
+  if (dockTab === 'read' && focusMode) {
+    tools.innerHTML = `<button class="dock-btn" data-focus-off aria-label="Leave focus mode" title="Leave focus mode">${icon('chevron-left')}</button>`;
+  } else if (dockTab === 'read') {
+    tools.innerHTML = `${link('home', '#/', 'house', 'Home')}
+      <button class="dock-btn" data-focus-on aria-label="Focus mode" title="Focus mode">${icon('circle')}</button>
+      ${moreMenuHtml()}`;
+  } else {
+    tools.innerHTML = `${link('home', '#/', 'house', 'Home')}${link('search', '#/search', 'search', 'Search')}`;
+  }
   drawIcons(tools);
+}
+function setTop(title, tab) {
+  dockTab = tab;
+  paintDock();
   document.title = title === 'Bible' ? 'Simplified Bible' : `${title} · Simplified Bible`;
 }
 
@@ -206,7 +220,7 @@ function flashVerse(root, v) {
 
 // ---------- pages ----------
 function booksPage() {
-  setTop('Bible', 'home', moreMenuHtml(false));
+  setTop('Bible', 'home');
   const sections = SECTIONS.map(
     (s) => `
       <section class="group">
@@ -215,8 +229,8 @@ function booksPage() {
           ${s.books
             .map((b) =>
               available.has(b.id)
-                ? `<a class="tile${lastRead?.book === b.id ? ' last' : ''}" href="#/${b.id}" title="${b.name}">${b.abbr}<span class="sr-only"> ${b.name}</span></a>`
-                : `<span class="tile off" title="${b.name} (not added yet)">${b.abbr}<span class="sr-only"> ${b.name}, not added yet</span></span>`,
+                ? `<a class="tile${lastRead?.book === b.id ? ' last' : ''}" data-group="${b.group}" href="#/${b.id}" title="${b.name}">${b.abbr}<span class="sr-only"> ${b.name}</span></a>`
+                : `<span class="tile off" data-group="${b.group}" title="${b.name} (not added yet)">${b.abbr}<span class="sr-only"> ${b.name}, not added yet</span></span>`,
             )
             .join('')}
         </div>
@@ -250,7 +264,7 @@ function booksPage() {
 }
 
 function chaptersPage(book) {
-  setTop(book.name, 'home', moreMenuHtml(false));
+  setTop(book.name, 'home');
   const tiles = Array.from(
     { length: book.chapters },
     (_, i) =>
@@ -266,7 +280,7 @@ function chaptersPage(book) {
 }
 
 async function versesPage(book, n) {
-  setTop(`${book.name} ${n}`, 'home', moreMenuHtml(false));
+  setTop(`${book.name} ${n}`, 'home');
   render(LOADING);
   let ch;
   try {
@@ -320,14 +334,14 @@ function searchResults(raw) {
   const tiles = books
     .map((b) =>
       available.has(b.id)
-        ? `<a class="tile" href="#/${b.id}" title="${b.name}">${b.abbr}<span class="sr-only"> ${b.name}</span></a>`
-        : `<span class="tile off" title="${b.name} (not added yet)">${b.abbr}<span class="sr-only"> ${b.name}, not added yet</span></span>`,
+        ? `<a class="tile" data-group="${b.group}" href="#/${b.id}" title="${b.name}">${b.abbr}<span class="sr-only"> ${b.name}</span></a>`
+        : `<span class="tile off" data-group="${b.group}" title="${b.name} (not added yet)">${b.abbr}<span class="sr-only"> ${b.name}, not added yet</span></span>`,
     )
     .join('');
   return `${go}<div class="grid">${tiles}</div>`;
 }
 function searchPage(q = '') {
-  setTop('Search', 'search', moreMenuHtml(false));
+  setTop('Search', 'search');
   render(`
     <header class="hero"><h1>Search</h1></header>
     <form class="search-box" role="search">
@@ -353,13 +367,12 @@ function searchPage(q = '') {
 }
 
 // ---------- the "More" menu (…) ----------
-function moreMenuHtml(reading = menuReading) {
-  menuReading = reading;
+function moreMenuHtml() {
   const themeBtn = (value, ic, label) =>
     `<button data-theme-set="${value}" aria-pressed="${theme === value}" aria-label="${label}" title="${label}">${icon(ic, 16)}</button>`;
   return `
     <div class="more">
-      <button class="dock-btn" id="more-btn" aria-label="You: settings and bookmark" title="You" aria-haspopup="true" aria-expanded="false">${icon('user')}</button>
+      <button class="dock-btn" id="more-btn" aria-label="More: theme and text size" title="More" aria-haspopup="true" aria-expanded="false">${icon('ellipsis')}</button>
       <div class="more-panel" id="more-panel" hidden>
         <div class="more-row">
           <span class="lbl">${icon(theme === 'dark' ? 'moon' : theme === 'light' ? 'sun' : 'monitor', 18)}<span>Theme</span></span>
@@ -367,9 +380,7 @@ function moreMenuHtml(reading = menuReading) {
             ${themeBtn('system', 'monitor', 'Match my device')}${themeBtn('light', 'sun', 'Light')}${themeBtn('dark', 'moon', 'Dark')}
           </span>
         </div>
-        ${
-          reading
-            ? `<div class="more-row">
+        <div class="more-row">
           <span class="lbl">${icon('a-arrow-up', 18)}<span>Text size</span></span>
           <span class="stepper">
             <button class="icon-btn sm" data-size-step="-1" aria-label="Smaller text">${icon('minus', 16)}</button>
@@ -377,17 +388,6 @@ function moreMenuHtml(reading = menuReading) {
             <button class="icon-btn sm" data-size-step="1" aria-label="Bigger text">${icon('plus', 16)}</button>
           </span>
         </div>
-        <label class="more-row">
-          <span class="lbl">${icon('focus', 18)}<span>Focus mode</span></span>
-          <input type="checkbox" class="switch" id="focus-switch" ${focusMode ? 'checked' : ''} />
-        </label>
-        <p class="more-hint">${
-          focusMode
-            ? 'One long read. Chapters keep coming as you scroll.'
-            : 'Turn on for one long read with no verse numbers.'
-        }</p>`
-            : ''
-        }
         ${
           bookmark
             ? `<div class="more-sep"></div>
@@ -419,8 +419,7 @@ tools.addEventListener('click', (e) => {
     theme = pick.dataset.themeSet;
     store.set('theme', theme);
     applyTheme();
-    tools.innerHTML = moreMenuHtml();
-    drawIcons(tools);
+    paintDock();
     setMenu(true);
     return;
   }
@@ -429,15 +428,17 @@ tools.addEventListener('click', (e) => {
     stepSize(Number(step.dataset.sizeStep));
     return;
   }
+  if (e.target.closest('[data-focus-on]')) return setFocus(true);
+  if (e.target.closest('[data-focus-off]')) return setFocus(false);
   if (e.target.closest('.more-row.link')) setMenu(false);
 });
 
-tools.addEventListener('change', (e) => {
-  if (e.target.id !== 'focus-switch') return;
-  focusMode = e.target.checked;
-  store.set('focusMode', focusMode);
-  route(); // redraw the chapter in the new mode
-});
+// Focus mode on (circle) / off (chevron): redraw the chapter you are on.
+function setFocus(on) {
+  focusMode = on;
+  store.set('focusMode', on);
+  route();
+}
 
 // close the menu when you click away or press Escape
 document.addEventListener('click', (e) => {
@@ -453,8 +454,7 @@ function setBookmark(bm) {
   bookmark = bm;
   if (bm) store.set('bookmark', bm);
   else localStorage.removeItem('bookmark');
-  tools.innerHTML = moreMenuHtml(); // so "Go to bookmark" is up to date
-  drawIcons(tools);
+  paintDock(); // so "Go to bookmark" is up to date
   app.querySelectorAll('.chap').forEach(paintBookmark);
 }
 
@@ -472,7 +472,7 @@ function paintBookmark(section) {
 
 // ---------- reading ----------
 async function readPage(book, n, verse) {
-  setTop(`${book.name} ${n}`, null, moreMenuHtml(true));
+  setTop(`${book.name} ${n}`, 'read');
   render(LOADING);
   let ch;
   try {
@@ -1037,5 +1037,5 @@ async function route() {
 }
 
 window.addEventListener('hashchange', route);
-drawIcons(document.querySelector('.dock'));
+
 route();
