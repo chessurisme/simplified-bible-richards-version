@@ -1,5 +1,7 @@
 import { SECTIONS, BOOKS, findBook, chapterPath } from './books.js';
 import { drawIcons, icon } from './icons.js';
+import bookList from 'virtual:books'; // made by vite.config.js from public/books/
+import { registerSW } from 'virtual:pwa-register'; // Workbox, via vite-plugin-pwa
 
 // Pages (in the address bar after #):
 //   #/                      book tiles
@@ -13,7 +15,7 @@ const topTitle = document.getElementById('top-title');
 const backBtn = document.getElementById('back-btn');
 const tools = document.getElementById('top-tools');
 
-const available = new Set(); // book ids that have files
+const available = new Set(bookList); // book ids that have files
 const cache = new Map(); // "genesis/1" -> parsed chapter
 let cleanup = null; // stops listeners from the last page
 
@@ -101,27 +103,6 @@ function toast(text, action) {
 
 const bookmarkLabel = (bm) => `${findBook(bm.book)?.name ?? bm.book} ${bm.ch}:${bm.v}`;
 const bookmarkHref = (bm) => `#/${bm.book}/${bm.ch}/read/${bm.v}`;
-
-// ---------- find which books have files ----------
-async function checkBooks() {
-  if (!navigator.onLine) {
-    store.get('books', []).forEach((id) => available.add(id));
-    if (available.size) return;
-  }
-  let online = false;
-  await Promise.all(
-    BOOKS.map(async (book) => {
-      try {
-        const res = await fetch(chapterPath(book, 1), { method: 'HEAD' });
-        online = true;
-        if (res.ok) available.add(book.id);
-      } catch {}
-    }),
-  );
-  // Offline? Use the list from last time.
-  if (online) store.set('books', [...available]);
-  else store.get('books', []).forEach((id) => available.add(id));
-}
 
 // The chapter after this one: same book, or chapter 1 of the next added book.
 function nextChapter(book, n) {
@@ -832,53 +813,17 @@ document.addEventListener('keydown', (e) => {
   if (pg && !pg.classList.contains('up')) location.hash = pg.getAttribute('href');
 });
 
-// ---------- install + offline (Workbox service worker) ----------
-async function setupOffline() {
-  if (!('serviceWorker' in navigator)) return;
-  let reloading = false;
-  navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (reloading) return;
-    reloading = true;
-    location.reload();
-  });
-  try {
-    const reg = await navigator.serviceWorker.register('sw.js');
-    const offerUpdate = (worker) =>
-      toast('A new version is ready.', {
-        label: 'Refresh',
-        stay: true,
-        onClick: () => worker.postMessage({ type: 'SKIP_WAITING' }),
-      });
-    if (reg.waiting && navigator.serviceWorker.controller) offerUpdate(reg.waiting);
-    reg.addEventListener('updatefound', () => {
-      const worker = reg.installing;
-      worker?.addEventListener('statechange', () => {
-        if (worker.state === 'installed' && navigator.serviceWorker.controller) offerUpdate(worker);
-      });
-    });
-    await navigator.serviceWorker.ready;
-    saveBooksForOffline();
-  } catch (err) {
-    console.warn('Offline mode is off:', err);
-  }
-}
-
-// Quietly save every chapter once, so the whole Bible works offline.
-// Runs again only when a new book is added.
-async function saveBooksForOffline() {
-  const list = [...available].sort().join(',');
-  if (!list || store.get('savedOffline', '') === list) return;
-  const urls = BOOKS.filter((b) => available.has(b.id)).flatMap((b) =>
-    Array.from({ length: b.chapters }, (_, i) => chapterPath(b, i + 1)),
-  );
-  let failed = 0;
-  for (let i = 0; i < urls.length; i += 8) {
-    await new Promise((r) => (window.requestIdleCallback || setTimeout)(r));
-    const res = await Promise.all(urls.slice(i, i + 8).map((u) => fetch(u).then(() => true, () => false)));
-    failed += res.filter((ok) => !ok).length;
-  }
-  if (!failed) store.set('savedOffline', list);
-}
+// ---------- install + offline (Workbox, through vite-plugin-pwa) ----------
+// Every chapter is saved when the app is installed, so it all works offline.
+// When a new version is online, ask before switching (so nothing jumps while reading).
+const updateSW = registerSW({
+  onNeedRefresh() {
+    toast('A new version is ready.', { label: 'Refresh', stay: true, onClick: () => updateSW(true) });
+  },
+  onOfflineReady() {
+    toast('Ready to read offline.');
+  },
+});
 
 // ---------- router ----------
 async function route() {
@@ -897,8 +842,4 @@ async function route() {
 
 window.addEventListener('hashchange', route);
 drawIcons(document.querySelector('.topbar'));
-app.innerHTML = LOADING;
-checkBooks().then(() => {
-  route();
-  setupOffline();
-});
+route();

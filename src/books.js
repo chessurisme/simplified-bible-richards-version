@@ -1,6 +1,6 @@
 // All 66 books. `abbr` is the short name shown on the tile.
 // `chapters` is how many chapters the book has.
-// A book only opens if its files are in public/books/<id>/.
+// A book only opens if its files are in public/books/<id>/ (checked when Vite builds).
 // File names look like: public/books/genesis/Genesis 01/Genesis 01.md
 // (Psalms uses 3 digits: "Psalms 001").
 
@@ -53,5 +53,5 @@ export const findBook = (id) => BOOKS.find((bk) => bk.id === id);
 export function chapterPath(book, n) {
   const digits = book.chapters > 99 ? 3 : 2;
   const label = `${book.name} ${String(n).padStart(digits, '0')}`;
-  return `public/books/${book.id}/${label}/${label}.md`;
+  return `${import.meta.env.BASE_URL}books/${book.id}/${label}/${label}.md`;
 }

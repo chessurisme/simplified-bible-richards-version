@@ -10,17 +10,19 @@
   "license": "MIT",
   "author": "Chessurisme",
   "type": "module",
-  "main": "server.js",
+  "private": true,
   "scripts": {
-    "start": "node server.js",
-    "build": "node scripts/build.mjs",
-    "build:sw": "node scripts/build-sw.mjs",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
     "lucide": "^1.91.0"
   },
   "devDependencies": {
-    "workbox-build": "^7.4.1"
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0",
+    "workbox-build": "^7.4.1",
+    "workbox-window": "^7.4.1"
   }
 }

@@ -7,10 +7,9 @@
     <meta name="description" content="A simple, quiet Bible reader." />
     <meta name="theme-color" content="#ffffff" />
     <meta name="color-scheme" content="light dark" />
-    <link rel="manifest" href="manifest.webmanifest" />
-    <link rel="icon" href="public/icons/favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="public/icons/favicon-32.png" sizes="32x32" type="image/png" />
-    <link rel="apple-touch-icon" href="public/icons/apple-touch-icon.png" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Bible" />
@@ -24,9 +23,9 @@
         document.documentElement.dataset.theme = dark ? 'dark' : 'light';
       })();
     </script>
-    <link rel="stylesheet" href="src/styles.css" />
-    <link rel="preload" href="public/fonts/MiSans/MiSansLatin-Regular.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="public/fonts/Monomakh/Monomakh-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="preload" href="/fonts/MiSans/MiSansLatin-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Monomakh/Monomakh-Regular.ttf" as="font" type="font/ttf" crossorigin />
   </head>
   <body>
     <span id="top"></span>
@@ -39,6 +38,6 @@
     <main id="app" class="wrap">
       <noscript>Please turn on JavaScript to read the Simplified Bible.</noscript>
     </main>
-    <script type="module" src="src/app.js"></script>
+    <script type="module" src="/src/app.js"></script>
   </body>
 </html>
