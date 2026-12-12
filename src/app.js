@@ -36,6 +36,7 @@ const store = {
 };
 let focusMode = store.get('focusMode', false);
 let bookmark = store.get('bookmark', null); // { book, ch, v }
+let lastRead = store.get('lastRead', null); // { book, ch } — the last chapter you opened
 let theme = store.get('theme', 'system'); // 'system' | 'light' | 'dark'
 let menuReading = false; // is the … menu showing reading options?
 
@@ -99,6 +100,18 @@ function toast(text, action) {
   el.hidden = false;
   clearTimeout(toastTimer);
   if (!action?.stay) toastTimer = setTimeout(() => (el.hidden = true), 1800);
+}
+
+function rememberRead(bookId, ch) {
+  lastRead = { book: bookId, ch: Number(ch) };
+  store.set('lastRead', lastRead);
+}
+
+// Load a chapter early (when the browser is free) so the next tap feels instant.
+const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 200));
+function prefetch(book, n) {
+  if (!book || n < 1 || n > book.chapters) return;
+  idle(() => loadChapter(book, n).catch(() => {}));
 }
 
 const bookmarkLabel = (bm) => `${findBook(bm.book)?.name ?? bm.book} ${bm.ch}:${bm.v}`;
@@ -203,16 +216,29 @@ function booksPage() {
           ${s.books
             .map((b) =>
               available.has(b.id)
-                ? `<a class="tile" href="#/${b.id}" title="${b.name}" aria-label="${b.name}">${b.abbr}</a>`
-                : `<span class="tile off" title="${b.name} (not added yet)" aria-label="${b.name}, not added yet">${b.abbr}</span>`,
+                ? `<a class="tile${lastRead?.book === b.id ? ' last' : ''}" href="#/${b.id}" title="${b.name}">${b.abbr}<span class="sr-only"> ${b.name}</span></a>`
+                : `<span class="tile off" title="${b.name} (not added yet)">${b.abbr}<span class="sr-only"> ${b.name}, not added yet</span></span>`,
             )
             .join('')}
         </div>
       </section>`,
   ).join('');
+  const last = lastRead && available.has(lastRead.book) ? lastRead : null;
+  const mark = bookmark && available.has(bookmark.book) ? bookmark : null;
   const resume =
-    bookmark && available.has(bookmark.book)
-      ? `<a class="wide-btn resume" href="${bookmarkHref(bookmark)}">${icon('bookmark-check')}<span>Continue reading · ${bookmarkLabel(bookmark)}</span></a>`
+    last || mark
+      ? `<div class="resume-row${last && mark ? '' : ' single'}">
+          ${
+            last
+              ? `<a class="wide-btn resume" href="#/${last.book}/${last.ch}/read">${icon('book-open-text')}<span>Continue · ${findBook(last.book).name} ${last.ch}</span></a>`
+              : ''
+          }
+          ${
+            mark
+              ? `<a class="wide-btn resume quiet" href="${bookmarkHref(mark)}">${icon('bookmark-check')}<span>${bookmarkLabel(mark)}</span></a>`
+              : ''
+          }
+        </div>`
       : '';
   render(`
     <header class="hero">
@@ -228,7 +254,8 @@ function chaptersPage(book) {
   setTop(book.name, '#/', moreMenuHtml(false));
   const tiles = Array.from(
     { length: book.chapters },
-    (_, i) => `<a class="tile num" href="#/${book.id}/${i + 1}">${i + 1}</a>`,
+    (_, i) =>
+      `<a class="tile num${lastRead?.book === book.id && lastRead.ch === i + 1 ? ' last' : ''}" href="#/${book.id}/${i + 1}">${i + 1}</a>`,
   ).join('');
   render(`
     <header class="hero">
@@ -334,10 +361,7 @@ tools.addEventListener('click', (e) => {
   }
   const step = e.target.closest('[data-size-step]');
   if (step) {
-    sizeIndex = Math.min(SIZES.length - 1, Math.max(0, sizeIndex + Number(step.dataset.sizeStep)));
-    store.set('textSize', sizeIndex);
-    applySize();
-    document.getElementById('size-out').textContent = SIZES[sizeIndex];
+    stepSize(Number(step.dataset.sizeStep));
     return;
   }
   if (e.target.closest('.more-row.link')) setMenu(false);
@@ -391,6 +415,8 @@ async function readPage(book, n, verse) {
   } catch {
     return missingPage(book, n);
   }
+  rememberRead(book.id, n);
+  document.body.classList.add('reading');
   return focusMode ? focusRead(book, n, ch, verse) : normalRead(book, n, ch, verse);
 }
 
@@ -413,6 +439,32 @@ function normalRead(book, n, ch, verse) {
 
   if (verse) flashVerse(app, verse);
   else window.scrollTo({ top: 0 });
+  prefetch(book, n + 1);
+  prefetch(book, n - 1);
+
+  // Swipe left / right on a phone to go to the next / last chapter.
+  let start = null;
+  const onStart = (e) => {
+    const t = e.touches[0];
+    start = e.touches.length === 1 ? { x: t.clientX, y: t.clientY, at: Date.now() } : null;
+  };
+  const onEnd = (e) => {
+    if (!start || !getSelection().isCollapsed) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    const quick = Date.now() - start.at < 600;
+    start = null;
+    if (!quick || Math.abs(dx) < 89 || Math.abs(dy) > 55) return;
+    const go = dx < 0 ? next : prev;
+    if (go) location.hash = go;
+  };
+  app.addEventListener('touchstart', onStart, { passive: true });
+  app.addEventListener('touchend', onEnd, { passive: true });
+  cleanup = () => {
+    app.removeEventListener('touchstart', onStart);
+    app.removeEventListener('touchend', onEnd);
+  };
 }
 
 // Focus mode: one long scroll, no verse numbers, no arrows.
@@ -427,6 +479,9 @@ function focusRead(book, n, ch, verse) {
   const sentinel = document.getElementById('sentinel');
   let last = { book, n };
   let busy = false;
+  const chaps = [...long.querySelectorAll('.chap')]; // kept up to date, so scrolling stays light
+  const after = nextChapter(book, n);
+  if (after) prefetch(after.book, after.n);
 
   long.querySelectorAll('.chap').forEach(paintHighlights);
   if (verse) flashVerse(long, verse);
@@ -443,7 +498,10 @@ function focusRead(book, n, ch, verse) {
         long.insertAdjacentHTML('beforeend', chapterHtml(nxt.book, nxt.n, c));
         drawIcons(long);
         paintHighlights(long.lastElementChild);
+        chaps.push(long.lastElementChild);
         last = nxt;
+        const later = nextChapter(nxt.book, nxt.n);
+        if (later) prefetch(later.book, later.n);
         ok = true;
       } catch {}
     }
@@ -481,7 +539,13 @@ function focusRead(book, n, ch, verse) {
       }
       lastY = y;
 
-      const current = [...long.querySelectorAll('.chap')].filter((c) => c.getBoundingClientRect().top < 144).pop();
+      let current = null;
+      for (let i = chaps.length - 1; i >= 0; i--) {
+        if (chaps[i].getBoundingClientRect().top < 144) {
+          current = chaps[i];
+          break;
+        }
+      }
       if (!current) return;
       const key = `${current.dataset.book}/${current.dataset.ch}`;
       if (key === shown) return;
@@ -491,6 +555,7 @@ function focusRead(book, n, ch, verse) {
       document.title = `${b.name} ${current.dataset.ch} · Simplified Bible`;
       backBtn.href = `#/${b.id}/${current.dataset.ch}`;
       history.replaceState(null, '', `#/${b.id}/${current.dataset.ch}/read`);
+      rememberRead(b.id, current.dataset.ch);
     });
   };
   addEventListener('scroll', onScroll, { passive: true });
@@ -538,6 +603,7 @@ document.body.append(bar);
 drawIcons(bar);
 
 let current = null; // { section, s, e, active, fromMark }
+const coarse = matchMedia('(pointer: coarse)').matches; // touch screen?
 
 // all text pieces in a chapter, skipping verse numbers
 function textNodes(textEl) {
@@ -659,7 +725,9 @@ function showBar(rect) {
   const w = bar.offsetWidth;
   const h = bar.offsetHeight;
   const left = Math.min(innerWidth - w - 8, Math.max(8, rect.left + rect.width / 2 - w / 2));
-  let top = rect.top - h - 8;
+  // On phones the system's own copy menu sits above the words, so put ours below.
+  const below = coarse && rect.bottom + h + 13 < innerHeight - 21;
+  let top = below ? rect.bottom + 13 : rect.top - h - 8;
   if (top < 63) top = rect.bottom + 8; // not enough room above: show below
   bar.style.left = `${left}px`;
   bar.style.top = `${top}px`;
@@ -804,6 +872,58 @@ app.addEventListener('click', (e) => {
   }
 });
 
+// ---------- no zooming ----------
+// The app has its own text size (… menu), so page zoom is turned off.
+// Ctrl/⌘ + wheel or + / − change the reading text size instead.
+function stepSize(step) {
+  sizeIndex = Math.min(SIZES.length - 1, Math.max(0, sizeIndex + step));
+  store.set('textSize', sizeIndex);
+  applySize();
+  const out = document.getElementById('size-out');
+  if (out) out.textContent = SIZES[sizeIndex];
+}
+addEventListener(
+  'wheel',
+  (e) => {
+    if (!e.ctrlKey && !e.metaKey) return;
+    e.preventDefault();
+    if (document.body.classList.contains('reading')) stepSize(e.deltaY < 0 ? 1 : -1);
+  },
+  { passive: false },
+);
+document.addEventListener('keydown', (e) => {
+  if (!(e.ctrlKey || e.metaKey)) return;
+  const step = { '=': 1, '+': 1, '-': -1, _: -1, 0: 0 }[e.key];
+  if (step === undefined) return;
+  e.preventDefault();
+  if (step && document.body.classList.contains('reading')) stepSize(step);
+});
+// iPhone / iPad pinch
+['gesturestart', 'gesturechange'].forEach((type) => document.addEventListener(type, (e) => e.preventDefault()));
+
+// ---------- reading progress line ----------
+const progress = document.createElement('div');
+progress.className = 'progress-line';
+progress.setAttribute('aria-hidden', 'true');
+document.body.append(progress);
+let progTick = false;
+addEventListener(
+  'scroll',
+  () => {
+    if (progTick || !document.body.classList.contains('reading')) return;
+    progTick = true;
+    requestAnimationFrame(() => {
+      progTick = false;
+      const max = document.documentElement.scrollHeight - innerHeight;
+      progress.style.transform = `scaleX(${max > 0 ? Math.min(1, scrollY / max) : 0})`;
+    });
+  },
+  { passive: true },
+);
+
+// Tap the title in the top bar to jump to the top.
+topTitle.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
 // Arrow keys: ← → go to the last / next chapter (normal reading mode).
 document.addEventListener('keydown', (e) => {
   if (focusMode || e.altKey || e.ctrlKey || e.metaKey || e.target.closest('input, textarea')) return;
@@ -830,6 +950,8 @@ async function route() {
   hideBar();
   if (cleanup) cleanup();
   cleanup = null;
+  document.body.classList.remove('reading');
+  progress.style.transform = 'scaleX(0)';
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
   const [bookId, chap, mode, verse] = parts;
   const book = bookId && findBook(bookId);

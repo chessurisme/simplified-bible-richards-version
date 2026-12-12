@@ -62,7 +62,7 @@ export default defineConfig({
         globPatterns: [
           '**/*.{html,js,css,svg,png,md}',
           'fonts/MiSans/MiSansLatin-{Regular,Medium,Semibold}.woff2',
-          'fonts/Monomakh/*.ttf',
+          'fonts/Monomakh/*.woff2',
         ],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         cleanupOutdatedCaches: true,

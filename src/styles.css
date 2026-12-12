@@ -22,7 +22,8 @@
 }
 @font-face {
   font-family: 'Monomakh';
-  src: url('/fonts/Monomakh/Monomakh-Regular.ttf') format('truetype');
+  /* small web version (Latin letters only): 23 KB instead of 228 KB */
+  src: url('/fonts/Monomakh/Monomakh-Regular.woff2') format('woff2');
   font-weight: 400;
   font-display: swap;
 }
@@ -38,7 +39,7 @@
   --surface: #f7f7f7;
   --ink: #141414;
   --muted: #767676;
-  --faint: #c2c2c2;
+  --faint: #a6a6a6;
   --edge: #e2e2e2;
   --light: #f4f4f4; /* the lighter top/left edge of a bevel */
   --mark: #f0f0f0;
@@ -135,6 +136,18 @@
 body { transition: background-color var(--response) var(--ease), color var(--response) var(--ease); }
 
 * { box-sizing: border-box; }
+html {
+  /* no double-tap zoom, no pull-to-refresh bounce: feels like an app */
+  touch-action: manipulation;
+  overscroll-behavior: none;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+a, button, label, .tile, .topbar, .pager, .hl-bar, .more-panel, .toast {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  user-select: none;
+}
 body {
   margin: 0;
   background: var(--bg);
@@ -642,3 +655,73 @@ mark.pink { background: var(--hl-pink); }
 /* safe space for phones with a notch when installed */
 .topbar { padding-top: env(safe-area-inset-top); height: calc(var(--control-lg) + env(safe-area-inset-top)); }
 .wrap { padding-bottom: calc(var(--space-8) + env(safe-area-inset-bottom)); }
+
+/* ---------- speed ---------- */
+/* In a long read, the browser skips drawing chapters that are off screen. */
+.focus .chap {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 3000px;
+}
+
+/* ---------- reading progress line ---------- */
+.progress-line {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: calc(var(--control-lg) + env(safe-area-inset-top));
+  z-index: 11;
+  height: 2px;
+  background: var(--ink);
+  opacity: 0.55;
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+  transition: top var(--response) var(--ease);
+}
+body:not(.reading) .progress-line { display: none; }
+.focus-on.bar-hidden .progress-line { top: env(safe-area-inset-top); }
+
+/* the title in the top bar scrolls to the top when tapped */
+.top-title { cursor: pointer; }
+
+/* ---------- home: continue + bookmark (golden split 1.618 : 1) ---------- */
+.resume-row {
+  display: grid;
+  grid-template-columns: 1.618fr 1fr;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+.resume-row.single { grid-template-columns: 1fr; }
+.resume-row .wide-btn.resume { margin-bottom: 0; min-width: 0; }
+.resume-row .wide-btn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wide-btn.quiet { color: var(--muted); font-weight: 400; }
+@media (max-width: 440px) {
+  .resume-row { grid-template-columns: 1fr; }
+}
+
+/* the book / chapter you read last gets a small dot */
+.tile.last { position: relative; }
+.tile.last::after {
+  content: '';
+  position: absolute;
+  bottom: 13%;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  margin-left: -2.5px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+/* keep floating things clear of the phone's home bar */
+.toast { bottom: calc(var(--space-5) + env(safe-area-inset-bottom)); }
+
+/* text only screen readers hear */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
