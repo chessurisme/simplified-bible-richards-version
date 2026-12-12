@@ -57,21 +57,22 @@ const esc = (s) =>
 const inline = (s) => esc(s).replace(/\*(?!\*)([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
 
 // The floating bar at the bottom changes with the page:
-//   browsing → Home, Search
-//   reading  → Home, Focus mode, More (theme, text size)
+//   browsing → Home, Refresh, Search
+//   reading  → Home, Refresh, Focus mode, More (theme, text size)
 //   focus    → just a back chevron (leaves focus mode)
 let dockTab = 'home';
 function paintDock() {
+  const refresh = `<button class="dock-btn" data-refresh aria-label="Refresh" title="Refresh">${icon('rotate-cw')}</button>`;
   const link = (tab, href, ic, label) =>
     `<a class="dock-btn" href="${href}" aria-label="${label}" title="${label}"${dockTab === tab ? ' aria-current="page"' : ''}>${icon(ic)}</a>`;
   if (dockTab === 'read' && focusMode) {
     tools.innerHTML = `<button class="dock-btn" data-focus-off aria-label="Leave focus mode" title="Leave focus mode">${icon('chevron-left')}</button>`;
   } else if (dockTab === 'read') {
-    tools.innerHTML = `${link('home', '#/', 'house', 'Home')}
+    tools.innerHTML = `${link('home', '#/', 'house', 'Home')}${refresh}
       <button class="dock-btn" data-focus-on aria-label="Focus mode" title="Focus mode">${icon('circle')}</button>
       ${moreMenuHtml()}`;
   } else {
-    tools.innerHTML = `${link('home', '#/', 'house', 'Home')}${link('search', '#/search', 'search', 'Search')}`;
+    tools.innerHTML = `${link('home', '#/', 'house', 'Home')}${refresh}${link('search', '#/search', 'search', 'Search')}`;
   }
   drawIcons(tools);
 }
@@ -428,6 +429,7 @@ tools.addEventListener('click', (e) => {
     stepSize(Number(step.dataset.sizeStep));
     return;
   }
+  if (e.target.closest('[data-refresh]')) return refreshApp(e.target.closest('[data-refresh]'));
   if (e.target.closest('[data-focus-on]')) return setFocus(true);
   if (e.target.closest('[data-focus-off]')) return setFocus(false);
   if (e.target.closest('.more-row.link')) setMenu(false);
@@ -1016,6 +1018,24 @@ const updateSW = registerSW({
     toast('Ready to read offline.');
   },
 });
+
+// Refresh button: get the newest version (new books too), then reload the page.
+async function refreshApp(btn) {
+  btn.classList.add('spin');
+  try {
+    const reg = await navigator.serviceWorker?.getRegistration();
+    if (reg) {
+      await reg.update();
+      const nw = reg.installing;
+      if (nw) await new Promise((ok) => {
+        nw.addEventListener('statechange', () => nw.state !== 'installing' && ok());
+        setTimeout(ok, 8000);
+      });
+      if (reg.waiting) return updateSW(true); // switch to the new version, then reload
+    }
+  } catch {}
+  location.reload();
+}
 
 // ---------- router ----------
 async function route() {

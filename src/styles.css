@@ -811,3 +811,8 @@ a.tile[data-group]:hover { background: color-mix(in srgb, var(--tint) 60%, #fff)
   border-color: color-mix(in srgb, var(--tint) 18%, var(--edge));
 }
 
+
+/* Refresh button: the arrow turns while it works */
+.dock-btn.spin .icon { animation: spin 610ms var(--ease) infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .dock-btn.spin .icon { animation: none; opacity: .5; } }
