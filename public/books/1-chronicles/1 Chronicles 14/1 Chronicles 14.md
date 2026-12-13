@@ -1,0 +1,9 @@
+# **1 Chronicles 14**
+
+**1** King Hiram of Tyre sent messengers to David. He also sent cedar logs, stonemasons, and woodworkers to build a house for him. **2** David knew that Jehovah had made him strong as king over Israel. His kingdom had become very great for the sake of Jehovah's people Israel.
+
+**3** David married more wives in Jerusalem, and he had more sons and daughters. **4** These are the names of the children born to him in Jerusalem: Shammua, Shobab, Nathan, Solomon, **5** Ibhar, Elishua, Elpelet, **6** Nogah, Nepheg, Japhia, **7** Elishama, Beeliada, and Eliphelet.
+
+**8** The Philistines heard that David had been made king over all Israel. So all the Philistines went up to look for David. When David heard about it, he went out to meet them. **9** The Philistines came and kept raiding in the Valley of Rephaim. **10** David asked God, "Should I go up against the Philistines? Will you give them into my hand?" Jehovah said to him, "Go up, and I will surely give them into your hand." **11** So David went up to Baal-perazim and defeated them there. Then David said, "The true God has broken through my enemies by my hand, like water that breaks through a wall." That is why that place was named Baal-perazim. **12** The Philistines left their gods there. When David gave the order, the gods were burned in the fire.
+
+**13** Later, the Philistines raided the valley again. **14** David asked God again. But the true God said to him, "Do not go straight up after them. Go around behind them and attack them in front of the baca bushes. **15** When you hear the sound of marching in the tops of the baca bushes, begin your attack. This is because the true God will have gone out in front of you to defeat the army of the Philistines." **16** David did just as the true God had told him, and they defeated the Philistine army from Gibeon to Gezer. **17** David became famous in all the lands, and Jehovah made all the nations afraid of him.
