@@ -33,7 +33,7 @@ const store = {
   },
 };
 let focusMode = store.get('focusMode', false);
-let bookmark = store.get('bookmark', null); // { book, ch, v }
+let bookmark = store.get('bookmark', null); // { book, ch, v } for a verse, { book, ch } for a whole chapter
 let lastRead = store.get('lastRead', null); // { book, ch } — the last chapter you opened
 let theme = store.get('theme', 'system'); // 'system' | 'light' | 'dark'
 let haptics = store.get('haptics', true); // a small buzz when you tap a button
@@ -128,8 +128,9 @@ function prefetch(book, n) {
   idle(() => loadChapter(book, n).catch(() => {}));
 }
 
-const bookmarkLabel = (bm) => `${findBook(bm.book)?.name ?? bm.book} ${bm.ch}:${bm.v}`;
-const bookmarkHref = (bm) => `#/${bm.book}/${bm.ch}/read/${bm.v}`;
+const bookmarkLabel = (bm) => `${findBook(bm.book)?.name ?? bm.book} ${bm.ch}${bm.v ? `:${bm.v}` : ''}`;
+const bookmarkHref = (bm) => `#/${bm.book}/${bm.ch}/read${bm.v ? `/${bm.v}` : ''}`;
+const isChapterMark = (bookId, n) => !!bookmark && !bookmark.v && bookmark.book === bookId && bookmark.ch === n;
 
 // The chapter after this one: same book, or chapter 1 of the next added book.
 function nextChapter(book, n) {
@@ -156,6 +157,11 @@ function parseChapter(md) {
   let current = 0;
   let maxVerse = 0;
   for (const p of paras) {
+    // Text before verse 1 (like Psalm titles: "A song of David") is a superscription.
+    if (current === 0 && !/\*\*\s*\d+\s*\*\*/.test(p)) {
+      out.push({ parts: [{ verse: 0, text: p.replace(/\s*\n\s*/g, ' '), start: false }], poem: false, sup: true });
+      continue;
+    }
     // split gives: [textBefore, num, text, num, text, ...]
     const bits = p.split(/\*\*\s*(\d+)\s*\*\*/);
     const parts = [];
@@ -187,7 +193,7 @@ function textHtml(ch) {
   return ch.paras
     .map(
       (p) =>
-        `<p class="para${p.poem ? ' poem' : ''}">${p.parts
+        `<p class="para${p.poem ? ' poem' : ''}${p.sup ? ' super' : ''}">${p.parts
           .map(
             (part) =>
               `<span class="v" data-v="${part.verse}">${
@@ -205,9 +211,17 @@ function chapterHtml(book, n, ch) {
       <header class="read-head">
         <a class="kicker" href="#/${book.id}/${n}">${icon('chevron-left', 16)}<span>${book.name}</span></a>
         <h1>Chapter ${n}</h1>
+        ${chapterMarkBtn(book.id, n)}
       </header>
       <div class="text">${textHtml(ch)}</div>
     </section>`;
+}
+
+// Ribbon under the chapter title: bookmark the whole chapter.
+function chapterMarkBtn(bookId, n) {
+  const on = isChapterMark(bookId, n);
+  const label = on ? 'Remove chapter bookmark' : 'Bookmark this chapter';
+  return `<button class="icon-btn sm ch-mark${on ? ' on' : ''}" data-ch-mark aria-pressed="${on}" aria-label="${label}" title="${label}">${icon(on ? 'bookmark-check' : 'bookmark', 18)}</button>`;
 }
 
 // Briefly light up a verse (used when you jump to a verse).
@@ -270,7 +284,7 @@ function chaptersPage(book) {
   const tiles = Array.from(
     { length: book.chapters },
     (_, i) =>
-      `<a class="tile num${lastRead?.book === book.id && lastRead.ch === i + 1 ? ' last' : ''}" href="#/${book.id}/${i + 1}">${i + 1}</a>`,
+      `<a class="tile num${lastRead?.book === book.id && lastRead.ch === i + 1 ? ' last' : ''}${bookmark?.book === book.id && bookmark.ch === i + 1 ? ' marked' : ''}" href="#/${book.id}/${i + 1}">${i + 1}</a>`,
   ).join('');
   render(`
     <header class="hero">
@@ -477,11 +491,32 @@ function setBookmark(bm) {
   else localStorage.removeItem('bookmark');
   paintDock(); // so "Go to bookmark" is up to date
   app.querySelectorAll('.chap').forEach(paintBookmark);
+  app.querySelectorAll('.chap').forEach((sec) => {
+    const btn = sec.querySelector('[data-ch-mark]');
+    if (!btn) return;
+    btn.outerHTML = chapterMarkBtn(sec.dataset.book, Number(sec.dataset.ch));
+    drawIcons(sec.querySelector('.read-head'));
+  });
 }
+
+// Tap the ribbon under a chapter title → bookmark (or un-bookmark) that chapter.
+app.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-ch-mark]');
+  if (!btn) return;
+  const sec = btn.closest('.chap');
+  const spot = { book: sec.dataset.book, ch: Number(sec.dataset.ch) };
+  if (isChapterMark(spot.book, spot.ch)) {
+    setBookmark(null);
+    toast('Bookmark removed');
+  } else {
+    setBookmark(spot);
+    toast(`Bookmarked ${bookmarkLabel(spot)}`);
+  }
+});
 
 function paintBookmark(section) {
   section.querySelectorAll('.bm-flag').forEach((f) => f.remove());
-  if (!bookmark || keyOf(section) !== `${bookmark.book}/${bookmark.ch}`) return;
+  if (!bookmark?.v || keyOf(section) !== `${bookmark.book}/${bookmark.ch}`) return;
   const first = section.querySelector(`.v[data-v="${bookmark.v}"]`);
   if (!first) return;
   first.insertAdjacentHTML(
