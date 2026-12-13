@@ -277,7 +277,6 @@ function booksPage() {
     </header>
     ${resume}
     ${sections}
-    <p class="note">${icon('lock', 14)}<span>Faded tiles are books that are not added yet.</span></p>
   `);
 }
 
