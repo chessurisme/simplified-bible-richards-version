@@ -70,6 +70,9 @@ for (const bk of BOOKS) {
 
 export const findBook = (id) => BOOKS.find((bk) => bk.id === id);
 
+// All chapters of a book in one file (made by vite.config.js from the .md files).
+export const bookPath = (book) => `${import.meta.env.BASE_URL}books/${book.id}.json`;
+
 export function chapterPath(book, n) {
   const digits = book.chapters > 99 ? 3 : 2;
   const label = `${book.file ?? book.name} ${String(n).padStart(digits, '0')}`;
