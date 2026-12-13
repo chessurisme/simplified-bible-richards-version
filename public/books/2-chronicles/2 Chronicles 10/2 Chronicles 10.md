@@ -1,0 +1,15 @@
+# **2 Chronicles 10**
+
+**1** Rehoboam went to Shechem, because all Israel had come to Shechem to make him king. **2** Jeroboam the son of Nebat heard about it. He was still in Egypt, because he had run away from King Solomon. Then Jeroboam came back from Egypt. **3** The people sent for him. Jeroboam and all Israel came to Rehoboam and said: **4** "Your father made our yoke hard. But if you make your father's hard service easier, and you make the heavy yoke that he put on us lighter, we will serve you."
+
+**5** Rehoboam said to them: "Come back to me after three days." So the people went away. **6** Then King Rehoboam asked the older men for advice. These were the men who had served his father Solomon while he was alive. He said: "What advice do you give me about how to answer these people?" **7** They answered him: "If you are kind to these people, and you please them, and you give them a good answer, they will be your servants forever."
+
+**8** But Rehoboam did not accept the advice that the older men gave him. He asked the young men for advice instead. These were the men who had grown up with him and who now served him. **9** He asked them: "What advice do you give about how we should answer these people? They have said to me, 'Make the yoke that your father put on us lighter.'" **10** The young men who had grown up with him said: "This is what you should say to the people who told you, 'Your father made our yoke heavy, but you should make it lighter for us.' You should tell them, 'My little finger is thicker than my father's waist. **11** My father put a heavy yoke on you, but I will make your yoke even heavier. My father punished you with whips, but I will punish you with whips that have sharp points.'"
+
+**12** Jeroboam and all the people came to Rehoboam on the third day, just as the king had said: "Come back to me on the third day." **13** But the king answered them in a harsh way. So King Rehoboam did not accept the advice of the older men. **14** He spoke to them following the advice of the young men. He said: "I will make your yoke heavier, and I will add to it. My father punished you with whips, but I will punish you with whips that have sharp points." **15** So the king did not listen to the people. This turn of events came from the true God, so that the word that Jehovah had spoken through Ahijah the Shilonite to Jeroboam the son of Nebat would come true.
+
+**16** All Israel saw that the king refused to listen to them. So the people answered the king: "What share do we have in David? We have no inheritance in the son of Jesse. Each one of you go to your own gods, O Israel! Now take care of your own house, O David." With that, all Israel went back to their homes.
+
+**17** But Rehoboam kept ruling over the Israelites who lived in the cities of Judah.
+
+**18** Then King Rehoboam sent Hadoram, who was in charge of the men forced to do hard labor. But the Israelites threw stones at him and killed him. King Rehoboam managed to get up into his chariot and run away to Jerusalem. **19** And the Israelites have been rebelling against the house of David until this day.
