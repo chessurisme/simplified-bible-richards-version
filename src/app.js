@@ -68,11 +68,13 @@ function paintDock() {
   if (dockTab === 'read' && focusMode) {
     tools.innerHTML = `<button class="dock-btn" data-focus-off aria-label="Leave focus mode" title="Leave focus mode">${icon('chevron-left')}</button>`;
   } else if (dockTab === 'read') {
-    tools.innerHTML = `${link('home', '#/', 'house', 'Home')}
-      <button class="dock-btn" data-focus-on aria-label="Focus mode" title="Focus mode">${icon('circle')}</button>
+    // Home sits in the middle, with Focus and More on the sides.
+    tools.innerHTML = `<button class="dock-btn" data-focus-on aria-label="Focus mode" title="Focus mode">${icon('circle')}</button>
+      ${link('home', '#/', 'house', 'Home')}
       ${moreMenuHtml()}`;
   } else {
-    tools.innerHTML = `${link('home', '#/', 'house', 'Home')}${link('search', '#/search', 'search', 'Search')}${moreMenuHtml()}`;
+    // Home sits in the middle, with Search and More on the sides.
+    tools.innerHTML = `${link('search', '#/search', 'search', 'Search')}${link('home', '#/', 'house', 'Home')}${moreMenuHtml()}`;
   }
   drawIcons(tools);
 }
