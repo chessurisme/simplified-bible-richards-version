@@ -1,0 +1,15 @@
+# **1 Chronicles 19**
+
+**1** Later, Nahash the king of the Ammonites died, and his son became king in his place. **2** David said, "I will show loyal love to Hanun the son of Nahash, because his father showed loyal love to me." So David sent messengers to comfort Hanun because his father had died. But when David's servants came to the land of the Ammonites to comfort Hanun, **3** the princes of the Ammonites said to Hanun, "Do you think David is honoring your father by sending people to comfort you? No! His servants have come to look around the land carefully, to take over your land, and to spy on it." **4** So Hanun took David's servants and shaved off their beards. He cut their clothes in half, up to their buttocks, and sent them away. **5** David was told about the men. He quickly sent people to meet them, because the men were very ashamed. The king said, "Stay in Jericho until your beards grow back. Then come back."
+
+**6** The Ammonites saw that they had become hated by David. So Hanun and the Ammonites sent 1,000 silver talents to hire chariots and horsemen from Mesopotamia, Aram-maacah, and Zobah. **7** They hired 32,000 chariots, and also the king of Maacah and his people. They came and camped in front of Medeba. The Ammonites also gathered from their cities and came out for the battle.
+
+**8** When David heard about it, he sent Joab and the whole army, including his strongest soldiers. **9** The Ammonites went out and lined up for battle at the entrance of the city. The kings who had come were by themselves in the open field.
+
+**10** Joab saw that the battle lines were against him in front and behind. So he chose some of the best men in Israel and lined them up to meet the Syrians. **11** He put the rest of the men under the command of his brother Abishai, and they lined up to meet the Ammonites. **12** Joab said, "If the Syrians are too strong for me, you must come and save me. But if the Ammonites are too strong for you, I will come and save you. **13** Let us be strong and brave for our people and for the cities of our God. And Jehovah will do what is good in his eyes."
+
+**14** Then Joab and his men moved forward to fight the Syrians, and the Syrians ran away from him. **15** The Ammonites saw that the Syrians had run away. So they also ran away from his brother Abishai and went into the city. After that, Joab came to Jerusalem.
+
+**16** The Syrians saw that Israel had defeated them. So they sent messengers to call the Syrians who lived in the area of the River. Shophach, the chief of the army of Hadadezer, led them.
+
+**17** David was told about it. He quickly gathered all Israel, crossed the Jordan, and came to them. He lined up for battle against them. David lined up to meet the Syrians, and they fought against him. **18** But the Syrians ran away from Israel. David killed 7,000 charioteers and 40,000 foot soldiers of the Syrians, and he put Shophach the chief of the army to death. **19** The servants of Hadadezer saw that Israel had defeated them. So they quickly made peace with David and became his servants. And Syria did not want to help the Ammonites anymore.

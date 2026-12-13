@@ -1,0 +1,27 @@
+# **1 Chronicles 12**
+
+**1** These were the men who came to David at Ziklag. At that time David could not move around freely because of Saul the son of Kish. These men were among the strong soldiers who helped him in battle. **2** They were armed with bows. They could use both the right hand and the left hand to throw stones or to shoot arrows. They were from Saul's brothers, the tribe of Benjamin. **3** The head was Ahiezer, together with Joash. Both were sons of Shemaah the Gibeathite. There were also Jeziel and Pelet, the sons of Azmaveth, Beracah, Jehu the Anathothite, **4** and Ishmaiah the Gibeonite. He was a strong soldier among the thirty and was over the thirty. There were also Jeremiah, Jahaziel, Johanan, Jozabad the Gederathite, **5** Eluzai, Jerimoth, Bealiah, Shemariah, Shephatiah the Hariphite, **6** Elkanah, Isshiah, Azarel, Joezer, and Jashobeam, who were Korahites, **7** and Joelah and Zebadiah, the sons of Jeroham of Gedor.
+
+**8** Some of the Gadites joined David at the stronghold in the wilderness. They were strong soldiers, trained for war. They were ready with the large shield and the spear. Their faces were like the faces of lions, and they were as fast as gazelles on the mountains. **9** Ezer was the head, Obadiah the second, Eliab the third, **10** Mishmannah the fourth, Jeremiah the fifth, **11** Attai the sixth, Eliel the seventh, **12** Johanan the eighth, Elzabad the ninth, **13** Jeremiah the tenth, and Machbannai the eleventh. **14** These were Gadites, heads of the army. The weakest one was equal to 100 men, and the greatest was equal to 1,000. **15** These are the men who crossed the Jordan in the first month, when the river was full and flowing over its banks. They chased away all the people who lived in the valleys, to the east and to the west.
+
+**16** Some men of Benjamin and Judah also came to David at his stronghold. **17** David went out to meet them and said, "If you have come to me in peace to help me, my heart will be joined with you. But if you have come to hand me over to my enemies, when my hands have done nothing wrong, may the God of our forefathers see it and judge you." **18** Then the spirit came on Amasai, the head of the thirty, and he said:
+
+"We are yours, O David, and we are with you, O son of Jesse.
+
+Peace, peace be to you, and peace to the one who helps you,
+
+For your God is helping you."
+
+So David welcomed them and made them heads of his groups of soldiers.
+
+**19** Some men from Manasseh also went over to David when he came with the Philistines to fight against Saul. But David did not help the Philistines. After talking it over, the lords of the Philistines sent him away. They said, "He will go over to his master Saul, and it will cost us our heads." **20** When David went to Ziklag, these men from Manasseh went over to him: Adnah, Jozabad, Jediael, Michael, Jozabad, Elihu, and Zillethai. They were heads of the thousands of Manasseh. **21** They helped David against the band of raiders, because all of them were strong and brave men, and they became chiefs in the army. **22** Day after day, people kept coming to David to help him, until his camp was as great as the camp of God.
+
+**23** This is the number of the heads of the men ready for battle who came to David at Hebron. They came to give him the kingdom of Saul, as Jehovah had said. **24** The men of Judah who carried the large shield and the spear were 6,800, ready for battle. **25** From the Simeonites, the strong and brave soldiers of the army were 7,100.
+
+**26** From the Levites, there were 4,600. **27** Jehoiada was the leader of the sons of Aaron, and with him were 3,700. **28** There was also Zadok, a strong and brave young man, together with 22 chiefs from his father's house.
+
+**29** From the Benjamites, the brothers of Saul, there were 3,000. Most of them had until then kept loyal to the house of Saul. **30** From the Ephraimites, there were 20,800 strong and brave men, famous in their fathers' houses.
+
+**31** From the half tribe of Manasseh, there were 18,000 who were chosen by name to come and make David king. **32** From the tribe of Issachar, whose men understood the times and knew what Israel should do, there were 200 of their heads, and all their brothers were under their orders. **33** From Zebulun, there were 50,000 who could serve in the army. They were ready to line up for battle with all kinds of weapons of war. They all joined David with a whole heart. **34** From Naphtali, there were 1,000 chiefs, and with them were 37,000 men with the large shield and the spear. **35** From the Danites, there were 28,600 ready to line up for battle. **36** From Asher, there were 40,000 who could serve in the army and were ready to line up for battle.
+
+**37** From the other side of the Jordan, there were 120,000 soldiers with all kinds of weapons of war. They came from the Reubenites, the Gadites, and the half tribe of Manasseh. **38** All these were men of war who stood together in battle line. They came to Hebron with a complete heart to make David king over all Israel. All the rest of Israel also agreed together to make David king. **39** They stayed there with David for three days, eating and drinking, because their brothers had prepared food for them. **40** Also, people who lived near them, and even those from as far as Issachar, Zebulun, and Naphtali, brought food on donkeys, camels, mules, and cattle. They brought flour, cakes of pressed figs, raisins, wine, oil, and many cattle and sheep, because there was joy in Israel.
