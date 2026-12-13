@@ -13,4 +13,3 @@
 **16** We did not make known to you the power and coming of our Lord Jesus Christ by following clever made-up stories. No, we ourselves saw his greatness with our own eyes. **17** He received honor and glory from God the Father when the magnificent glory spoke these words to him: "This is my Son, whom I love, and I am fully pleased with him." **18** We ourselves heard these words come from heaven while we were with him on the holy mountain.
 
 **19** So we have the prophetic message, and it is made even more sure. You are doing well to pay attention to it, because it is like a lamp shining in a dark place, until the day dawns and the morning star rises in your hearts. **20** Most importantly, you must understand this: no prophecy in the Scriptures comes from someone's own personal explanation. **21** Prophecy never came simply because a man wanted to write it. Instead, men spoke the message that came from Jehovah, as they were guided by holy spirit.
-

@@ -1,4 +1,4 @@
-**1 Chronicles 21**
+# **1 Chronicles 21**
 
 **1** Then Satan stood up against Israel and pushed David to count the people of Israel. **2** David said to Joab and the chiefs of the people, "Go and count Israel, from Beer-sheba to Dan. Then tell me, so that I may know how many they are." **3** But Joab said, "May Jehovah make his people 100 times more! My lord the king, are they not all servants of my lord already? Why does my lord want to do this? Why should he cause Israel to be guilty?"
 

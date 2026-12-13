@@ -2,7 +2,7 @@
 
 **1** Watch your step whenever you go to the house of the true God. It's better to go and listen than to offer a sacrifice like foolish people do, because they don't even realize they're doing something wrong.
 
-**2** Don't be quick to speak. Don't let your heart say things too fast in front of the true God, because God is in heaven, but you are on earth. That's why your words should be few. **3** A dream comes from too many worries. And a foolish person's chatter comes from too many words. 
+**2** Don't be quick to speak. Don't let your heart say things too fast in front of the true God, because God is in heaven, but you are on earth. That's why your words should be few. **3** A dream comes from too many worries. And a foolish person's chatter comes from too many words.
 
 **4** Whenever you make a promise to God, don't wait to keep it, because he isn't happy with foolish people. Whatever you promise, do it. **5** It's better not to make a promise than to make one and not keep it. **6** Don't let your mouth cause you to sin. Don't tell the angel that it was a mistake. Why make God angry at what you say, so that he has to destroy what you've worked for? **7** Just as too many worries lead to dreams, too many words lead to meaninglessness. Instead, fear the true God.
 

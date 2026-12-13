@@ -1,6 +1,5 @@
 # John 01
 
-
 **1** Before anything existed, the Word already existed. The Word was with God, and the Word was a god. **2** From the very beginning, the Word was with God. **3** God made everything through the Word. Nothing was made without him.
 
 **4** Life came from the Word, and that life gave light to people. **5** This light shines in the dark, and the darkness has never been able to put it out.

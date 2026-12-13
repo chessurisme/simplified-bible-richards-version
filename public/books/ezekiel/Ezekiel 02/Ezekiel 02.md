@@ -1,6 +1,6 @@
 # Ezekiel 02
 
-**1** He then said to me: “Son of man, stand up on your feet so that I can speak with you.” 
+**1** He then said to me: “Son of man, stand up on your feet so that I can speak with you.”
 
 **2** When he spoke to me, spirit came into me and made me stand up on my feet. Then I could hear the One who was speaking to me.
 
@@ -10,6 +10,6 @@
 
 **8** “But you, son of man, listen to what I am telling you. Do not become rebellious like this rebellious house. Open your mouth and eat what I am giving you.”
 
-**9** When I looked, I saw a hand stretched out to me, and in it there was a written scroll. 
+**9** When I looked, I saw a hand stretched out to me, and in it there was a written scroll.
 
 **10** He spread it out in front of me. It had writing on both the front and the back. Songs of sadness, mourning, and crying out in pain were written on it.

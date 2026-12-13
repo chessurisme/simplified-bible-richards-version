@@ -16,9 +16,7 @@
 
 **8** "'You must not make for yourself a carved image or a shape of anything in the sky above, on the earth below, or in the waters under the earth.
 
-**9** You must not bow down to them or serve them, because I, Jehovah your God, want complete loyalty, with no rivals. I punish children for the sins of their parents, down to the third and fourth generation of those who hate me,
-
-**10** but I show loyal love for a thousand generations to those who love me and keep my commandments.
+**9** You must not bow down to them or serve them, because I, Jehovah your God, want complete loyalty, with no rivals. I punish children for the sins of their parents, down to the third and fourth generation of those who hate me, **10** but I show loyal love for a thousand generations to those who love me and keep my commandments.
 
 **11** "'You must not misuse the name of Jehovah your God, because Jehovah will punish anyone who misuses his name.
 

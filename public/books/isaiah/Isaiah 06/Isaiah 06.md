@@ -1,6 +1,6 @@
 # Isaiah 06
 
-**1** In the year King Uzziah died, I saw Jehovah sitting on a high, raised throne, and the bottom of his robe filled the temple. 
+**1** In the year King Uzziah died, I saw Jehovah sitting on a high, raised throne, and the bottom of his robe filled the temple.
 
 **2** Above him stood seraphs, each with six wings. Each one used two wings to cover his face, two wings to cover his feet, and two wings to fly.
 
@@ -22,7 +22,7 @@ and I live among a people with unclean lips;
 
 because my eyes have seen the King, Jehovah of armies himself!"
 
-**6** Then one of the seraphs flew to me, holding a glowing coal that he had taken from the altar with tongs. 
+**6** Then one of the seraphs flew to me, holding a glowing coal that he had taken from the altar with tongs.
 
 **7** He touched my mouth and said:
 

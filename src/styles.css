@@ -858,3 +858,10 @@ button.more-row:hover { background: var(--surface); }
 @keyframes spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .spin .icon { animation: none; opacity: .5; } }
 
+
+/* footnote lines like "*Verse 30: ..." or "(a cubit is about the length of a forearm)" */
+.para.note {
+  font-size: 0.8125em;
+  line-height: var(--phi);
+  color: var(--muted);
+}

@@ -4,9 +4,7 @@
 
 **2** After she leaves his house, she may go and marry another man.
 
-**3** If the second man decides he does not like her and writes her a certificate of divorce, hands it to her, and sends her away from his house—or if the second husband dies—
-
-**4** her first husband, who divorced her, may not marry her again after she has been with another man. That would be disgusting to Jehovah. You must not bring sin onto the land Jehovah your God is giving you as your own.
+**3** If the second man decides he does not like her and writes her a certificate of divorce, hands it to her, and sends her away from his house—or if the second husband dies— **4** her first husband, who divorced her, may not marry her again after she has been with another man. That would be disgusting to Jehovah. You must not bring sin onto the land Jehovah your God is giving you as your own.
 
 **5** "If a man is newly married, he should not go to war or be given any other duties. He should be free from all that for one year, staying home and making his wife happy.
 

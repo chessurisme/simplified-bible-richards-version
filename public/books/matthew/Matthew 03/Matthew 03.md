@@ -6,8 +6,8 @@
 
 **11** "I baptize you with water because you have changed your hearts. But someone more powerful than me is coming after me. I am not even worthy to carry his sandals. He will baptize you with holy spirit and with fire. **12** He is ready to sort out everything, like a farmer separating wheat from the husks. He will gather the good wheat into his storehouse, but he will burn up the husks with a fire that can never be put out."
 
-**13** Then Jesus came from Galilee to the Jordan River to be baptized by John. 
+**13** Then Jesus came from Galilee to the Jordan River to be baptized by John.
 
-**14** But John tried to stop him, saying, "I am the one who needs to be baptized by you. Why are you coming to me?" 
+**14** But John tried to stop him, saying, "I am the one who needs to be baptized by you. Why are you coming to me?"
 
 **15** Jesus answered, "Let it happen this way for now. This is the right way for us to do everything that God wants." So John agreed and baptized him. **16** As soon as Jesus was baptized, he came up out of the water. Then the heavens opened, and he saw God's spirit coming down on him like a dove. **17** And a voice from heaven said, "This is my Son, whom I love. I am very pleased with him."

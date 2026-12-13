@@ -2,13 +2,9 @@
 
 **1** "You must not sacrifice a bull or a sheep to Jehovah your God if it has a flaw or anything wrong with it, because that would be disgusting to Jehovah your God.
 
-**2** "Suppose a man or woman among you, in one of your cities Jehovah your God is giving you, is doing what is evil in Jehovah your God's eyes, breaking his covenant,
+**2** "Suppose a man or woman among you, in one of your cities Jehovah your God is giving you, is doing what is evil in Jehovah your God's eyes, breaking his covenant, **3** by turning away and worshipping other gods, bowing down to them, or to the sun, the moon, or anything in the sky—something I have not commanded.
 
-**3** by turning away and worshipping other gods, bowing down to them, or to the sun, the moon, or anything in the sky—something I have not commanded.
-
-**4** When you hear a report about this, look into it carefully. If it turns out to be true that this disgusting thing has happened in Israel,
-
-**5** you must bring the man or woman who did this evil thing to the city gates, and that man or woman must be stoned to death.
+**4** When you hear a report about this, look into it carefully. If it turns out to be true that this disgusting thing has happened in Israel, **5** you must bring the man or woman who did this evil thing to the city gates, and that man or woman must be stoned to death.
 
 **6** The person must be put to death only on the testimony of two or three witnesses. No one may be put to death on the testimony of just one witness.
 

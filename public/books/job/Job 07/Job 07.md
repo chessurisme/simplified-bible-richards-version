@@ -1,6 +1,6 @@
 # **Job 07**
 
-"**1** Is the life of man on earth not like hard, forced work?
+**1** "Is the life of man on earth not like hard, forced work?
 
 Are his days not like the days of a hired worker?
 

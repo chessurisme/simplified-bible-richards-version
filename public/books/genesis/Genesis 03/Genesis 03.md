@@ -10,7 +10,7 @@
 
 **16** To the woman he said, "I will make your pain in childbirth much greater. You will suffer pain when you give birth to children. You will strongly desire your husband, and he will rule over you."
 
-**17** To Adam he said, "Because you listened to your wife and ate from the tree I told you not to eat from, the ground is now cursed because of you. You will have to work hard and suffer to grow food from it your whole life. **18** It will grow thorns and thistles, and you will have to eat the plants of the field. 
+**17** To Adam he said, "Because you listened to your wife and ate from the tree I told you not to eat from, the ground is now cursed because of you. You will have to work hard and suffer to grow food from it your whole life. **18** It will grow thorns and thistles, and you will have to eat the plants of the field.
 
 **19** You will work hard and sweat to grow your food until you die and return to the ground. You came from dust, and you will become dust again."
 

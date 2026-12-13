@@ -10,9 +10,7 @@
 
 **5** This is what the true God, Jehovah, says. He is the Creator of the heavens, the Great One who stretched them out. He spread out the earth and what grows on it. He gives breath to the people on it and spirit to those who walk on it.
 
-**6** "I, Jehovah, have called you in righteousness. I have taken hold of your hand. I will keep you safe. I will give you as a covenant for the people and as a light for the nations,
-
-**7** to open the blind eyes, to bring the prisoner out of the dungeon, and to bring those who sit in darkness out of the prison.
+**6** "I, Jehovah, have called you in righteousness. I have taken hold of your hand. I will keep you safe. I will give you as a covenant for the people and as a light for the nations, **7** to open the blind eyes, to bring the prisoner out of the dungeon, and to bring those who sit in darkness out of the prison.
 
 **8** I am Jehovah. That is my name. I will not give my glory to anyone else, and I will not give my praise to carved images.
 

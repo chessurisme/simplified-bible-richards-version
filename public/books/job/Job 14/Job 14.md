@@ -1,6 +1,6 @@
 # **Job 14**
 
-"**1** Man, born of a woman,
+**1** "Man, born of a woman,
 
 Lives a short time and is full of trouble.
 

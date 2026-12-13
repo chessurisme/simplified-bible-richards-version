@@ -1,6 +1,5 @@
 # John 13
 
-
 **1** It was almost time for the Passover festival. Jesus knew that his time had come to leave this world and go to the Father. He had always loved his followers, and he loved them fully, right to the end.
 
 **2** During the evening meal, the Devil had already put the idea into the heart of Judas Iscariot, the son of Simon, to betray Jesus. **3** Jesus knew that the Father had given him full authority over everything, and that he had come from God and was going back to God. **4** So he got up from the meal, took off his outer clothes, and wrapped a towel around his waist. **5** Then he poured water into a basin and began washing the feet of his disciples, drying them with the towel he had wrapped around himself.

@@ -1,6 +1,6 @@
 # **Job 13**
 
-"**1** Yes, my eye has seen all of this.
+**1** "Yes, my eye has seen all of this.
 
 My ear has heard it and understood it.
 

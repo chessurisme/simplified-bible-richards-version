@@ -2,7 +2,7 @@
 
 **1** Jehovah said to me, "Take a large tablet and write on it with a normal writing tool: 'Maher-shalal-hash-baz.'" **2** "Let me have faithful witnesses sign it — Uriah the priest and Zechariah the son of Jeberechiah."
 
-**3** Then I had relations with the prophetess, and she became pregnant and later gave birth to a son. Jehovah then said to me, "Name him Maher-shalal-hash-baz. 
+**3** Then I had relations with the prophetess, and she became pregnant and later gave birth to a son. Jehovah then said to me, "Name him Maher-shalal-hash-baz.
 
 **4** Because before the boy knows how to say 'My father!' and 'My mother!' the wealth of Damascus and the goods taken from Samaria will be carried off by the king of Assyria."
 
@@ -84,8 +84,8 @@ Seal up the law among my followers!
 
 **19** If people tell you, "Ask the spirit mediums or fortune-tellers who whisper and mutter," should people not instead ask their own God? Should they ask the dead to help the living? **20** Instead, they should ask the law and the written statement!
 
-If they do not speak according to this word, they have no light. 
+If they do not speak according to this word, they have no light.
 
-**21** Everyone will walk through the land in trouble and hunger. And because they are hungry and angry, they will curse their king and their God as they look up. 
+**21** Everyone will walk through the land in trouble and hunger. And because they are hungry and angry, they will curse their king and their God as they look up.
 
 **22** Then they will look down at the earth and see only trouble and darkness, gloom and hard times, deep darkness with no light.

@@ -1,6 +1,5 @@
 # John 09
 
-
 **1** As Jesus was walking, he saw a man who was blind from birth. **2** His disciples asked him, "Rabbi, why was this man born blind? Did he sin, or did his parents sin?" **3** Jesus answered, "Neither this man nor his parents sinned. He was born blind so that Jehovah's works could be shown through him. **4** We must do the work of the One who sent me while it is still day. Night is coming, when no one can work. **5** As long as I am in the world, I am the light of the world." **6** After saying this, Jesus spat on the ground, mixed the spit with dirt to make a paste, and put the paste on the man's eyes. **7** Then he said, "Go wash in the pool of Siloam" (which means "Sent Forth"). So the man went, washed, and came back able to see.
 
 **8** The man's neighbors and the people who used to see him begging asked, "Isn't this the man who used to sit and beg?" **9** Some said, "Yes, this is him." Others said, "No, but he looks like him." But the man himself kept saying, "I am the one." **10** So they asked him, "Then how were your eyes opened?" **11** He answered, "The man called Jesus made a paste and put it on my eyes. He told me, 'Go to Siloam and wash.' So I went, washed, and I could see." **12** They asked, "Where is this man now?" He said, "I don't know."

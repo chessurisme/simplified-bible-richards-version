@@ -6,7 +6,7 @@
 
 **12** This is why sin entered the world through one man, and death came because of sin. Because of this, death spread to all people, since everyone sinned. **13** Sin was already in the world before the Law was given, but sin is not counted against anyone when there is no law. **14** Still, death ruled like a king from the time of Adam until the time of Moses—even over people who had not sinned in the same way Adam did. Adam is a picture of the one who was to come.
 
-**15** But the free gift is not like the wrongdoing. Because one man's wrongdoing brought death to many, but God's undeserved kindness—and the free gift that comes through the kindness of the one man, Jesus Christ—overflowed to many people even more! **16** Also, the free gift is not like what happened because of the one man who sinned. The judgment that followed one sin brought condemnation, but the free gift that followed many sins brought righteousness. 
+**15** But the free gift is not like the wrongdoing. Because one man's wrongdoing brought death to many, but God's undeserved kindness—and the free gift that comes through the kindness of the one man, Jesus Christ—overflowed to many people even more! **16** Also, the free gift is not like what happened because of the one man who sinned. The judgment that followed one sin brought condemnation, but the free gift that followed many sins brought righteousness.
 
 **17** For if death ruled as king through the wrongdoing of one man, then how much more will those who receive God's overflowing kindness and the free gift of righteousness rule as kings in life through the one man, Jesus Christ!
 

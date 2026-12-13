@@ -1,6 +1,5 @@
 # John 15
 
-
 **1** Jesus said: “I am the true grapevine, and my Father is the farmer who takes care of it. **2** He cuts off every branch joined to me that does not give fruit. And he trims every branch that does give fruit, so it can give even more fruit. **3** You are already clean because of what I have taught you. **4** Stay joined to me, and I will stay joined to you. Just like a branch cannot give fruit by itself unless it stays joined to the vine, you cannot give fruit unless you stay joined to me.
 
 **5** I am the vine; you are the branches. Anyone who stays joined to me, and I stay joined to him, will give a lot of fruit. Without me, you can do nothing at all. **6** If anyone does not stay joined to me, he is thrown away like a branch and dries up. Then people gather those dry branches and burn them in a fire. **7** If you stay joined to me and remember what I taught you, you can ask for whatever you want, and it will happen for you. **8** My Father is honored when you keep giving a lot of fruit and show that you are truly my disciples.

@@ -6,9 +6,7 @@
 
 **3** "But you, come closer, you sons of a woman who practices magic, you children of an adulterer and a prostitute.
 
-**4** Whom are you making fun of? Against whom do you open your mouth wide and stick out your tongue? Are you not the children of sin, the children of lies,
-
-**5** who burn with desire among big trees, under every leafy tree, who kill the children in the valleys, under the cracks in the rocks?
+**4** Whom are you making fun of? Against whom do you open your mouth wide and stick out your tongue? Are you not the children of sin, the children of lies, **5** who burn with desire among big trees, under every leafy tree, who kill the children in the valleys, under the cracks in the rocks?
 
 **6** Your share is with the smooth stones of the valley. Yes, these are what you get. Even to them you pour out drink offerings and give gifts. Should I be happy with these things?
 

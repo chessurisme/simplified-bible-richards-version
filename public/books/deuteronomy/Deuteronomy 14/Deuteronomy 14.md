@@ -48,9 +48,7 @@
 
 **23** You will eat the tenth part of your grain, new wine, oil, and the firstborn of your herds and flocks, in front of Jehovah your God, at the place he chooses for his name to live, so that you will always learn to respect Jehovah your God.
 
-**24** "But if the journey is too long for you, and you cannot carry it to the place Jehovah your God chooses for his name because it is too far away (since Jehovah your God will bless you),
-
-**25** you may then turn it into money. Take the money with you and travel to the place Jehovah your God will choose.
+**24** "But if the journey is too long for you, and you cannot carry it to the place Jehovah your God chooses for his name because it is too far away (since Jehovah your God will bless you), **25** you may then turn it into money. Take the money with you and travel to the place Jehovah your God will choose.
 
 **26** Then spend the money on whatever you want—cattle, sheep, goats, wine, other alcoholic drinks, or anything else you like—and eat there in front of Jehovah your God, and be happy, you and your family.
 

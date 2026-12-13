@@ -30,7 +30,7 @@
 
 **23** "So if you are bringing a gift to the altar and you remember that your brother is upset with you, **24** leave your gift there in front of the altar. Go and make peace with your brother first, and then come back and offer your gift.
 
-**25** "If someone is taking you to court, make peace with him quickly while you are still on the way there. If you don't, he might hand you over to the judge, the judge might hand you over to the officer, and you could be thrown in prison. 
+**25** "If someone is taking you to court, make peace with him quickly while you are still on the way there. If you don't, he might hand you over to the judge, the judge might hand you over to the officer, and you could be thrown in prison.
 
 **26** I tell you the truth, you will not get out until you have paid back every last coin.
 
@@ -42,10 +42,10 @@
 
 **38** "You have heard that it was said, 'Eye for eye, tooth for tooth.' **39** But I tell you, do not fight back against someone who does wrong to you. If someone slaps you on your right cheek, turn and let him slap the other cheek too. **40** If someone wants to sue you and take your shirt, let him have your coat too. **41** If someone in authority forces you to go one mile, go with him two miles instead. **42** Give to the person who asks you for something, and don't turn away from someone who wants to borrow from you.
 
-**43** "You have heard that it was said, 'Love your neighbor and hate your enemy.' 
+**43** "You have heard that it was said, 'Love your neighbor and hate your enemy.'
 
-**44** But I tell you, love your enemies and pray for those who treat you badly. 
+**44** But I tell you, love your enemies and pray for those who treat you badly.
 
-**45** This is how you can show that you are true children of your Father in heaven. He lets the sun rise on both bad and good people, and he sends rain on both those who do right and those who do wrong. 
+**45** This is how you can show that you are true children of your Father in heaven. He lets the sun rise on both bad and good people, and he sends rain on both those who do right and those who do wrong.
 
 **46** If you only love those who love you, what reward do you get for that? Even tax collectors do that. **47** And if you are friendly only to your friends, what are you doing that is so special? Even people who don't know God do that. **48** So then, you must be perfect, just as your heavenly Father is perfect.

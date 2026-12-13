@@ -1,4 +1,4 @@
-import { SECTIONS, BOOKS, findBook, chapterPath } from './books.js';
+import { SECTIONS, BOOKS, findBook, bookPath } from './books.js';
 import { drawIcons, icon } from './icons.js';
 import bookList from 'virtual:books'; // made by vite.config.js from public/books/
 import { registerSW } from 'virtual:pwa-register'; // Workbox, via vite-plugin-pwa
@@ -55,7 +55,13 @@ const LOADING = `<div class="loading" role="status" aria-label="Loading"><i clas
 const esc = (s) =>
   s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
-const inline = (s) => esc(s).replace(/\*(?!\*)([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
+// *word* or _word_ → italic; \* (a footnote star) → *
+const inline = (s) =>
+  esc(s)
+    .replace(/(^|[^\\])\*(?!\*)([^*\\]+)\*/g, '$1<em>$2</em>')
+    .replace(/(^|[^\w])_([^_]+)_(?!\w)/g, '$1<em>$2</em>')
+    .replace(/\\\*/g, '*')
+    .replace(/\n/g, '<br>');
 
 // The floating bar at the bottom changes with the page:
 //   browsing → Home, Search, More (theme, haptics, refresh, bookmark)
@@ -104,7 +110,7 @@ function toast(text, action) {
     document.body.append(el);
   }
   el.textContent = text;
-  if (action) {
+  if (action?.label) {
     const btn = document.createElement('button');
     btn.textContent = action.label;
     btn.onclick = () => {
@@ -158,7 +164,10 @@ function parseChapter(md) {
   const out = [];
   let current = 0;
   let maxVerse = 0;
-  for (const p of paras) {
+  let prevPoem = false;
+  const SHORT = 110; // a poem line is short; a longer paragraph with no number is plain text
+  const numbered = (p) => /^\*\*\s*\d/.test(p);
+  for (const [i, p] of paras.entries()) {
     // Text before verse 1 (like Psalm titles: "A song of David") is a superscription.
     if (current === 0 && !/\*\*\s*\d+\s*\*\*/.test(p)) {
       out.push({ parts: [{ verse: 0, text: p.replace(/\s*\n\s*/g, ' '), start: false }], poem: false, sup: true });
@@ -173,19 +182,51 @@ function parseChapter(md) {
       maxVerse = Math.max(maxVerse, current);
       parts.push({ verse: current, text: (bits[i + 1] || '').trim(), start: true });
     }
-    // A paragraph with line breaks, or one that starts mid-verse, is a poem.
-    const poem = !/^\*\*\s*\d/.test(p) || p.includes('\n');
-    out.push({ parts, poem });
+    // A footnote line like "\*Verse 30: ..." or "_(a cubit is ...)_" is a small note.
+    const note = /^\\\*|^_[^_]+_$/.test(p);
+    // A paragraph that starts mid-verse (no number) is a poem line when it is short
+    // and sits next to other short lines. A long one just goes on with the verse
+    // in a new paragraph (like "He said:" and then the words he said).
+    const prev = paras[i - 1] ?? '';
+    const next = paras[i + 1] ?? '';
+    const poem =
+      p.includes('\n') ||
+      (!note &&
+        !numbered(p) &&
+        p.length <= SHORT &&
+        (prevPoem || prev.length <= SHORT + 20 || (next && next.length <= SHORT + (numbered(next) ? 20 : 0))));
+    prevPoem = poem;
+    out.push({ parts, poem, note });
   }
   return { paras: out, verses: maxVerse };
+}
+
+// Each book is one file (/books/<id>.json) with all its chapters, saved for offline.
+const bookFiles = new Map(); // "genesis" -> Promise<{ "1": md, ... }>
+function loadBook(book) {
+  if (!bookFiles.has(book.id)) {
+    const p = fetch(bookPath(book)).then((res) => {
+      if (!res.ok) throw new Error('missing');
+      return res.json();
+    });
+    p.catch(() => bookFiles.delete(book.id)); // try again next time (e.g. back online)
+    bookFiles.set(book.id, p);
+  }
+  return bookFiles.get(book.id);
 }
 
 async function loadChapter(book, n) {
   const key = `${book.id}/${n}`;
   if (cache.has(key)) return cache.get(key);
-  const res = await fetch(chapterPath(book, n));
-  if (!res.ok) throw new Error('missing');
-  const data = parseChapter(await res.text());
+  let md;
+  try {
+    md = (await loadBook(book))[n];
+  } catch (err) {
+    // No file and no internet: say so, instead of "not added yet".
+    throw new Error(navigator.onLine ? 'missing' : 'offline');
+  }
+  if (md == null) throw new Error('missing');
+  const data = parseChapter(md);
   cache.set(key, data);
   return data;
 }
@@ -195,7 +236,7 @@ function textHtml(ch) {
   return ch.paras
     .map(
       (p) =>
-        `<p class="para${p.poem ? ' poem' : ''}${p.sup ? ' super' : ''}">${p.parts
+        `<p class="para${p.poem ? ' poem' : ''}${p.sup ? ' super' : ''}${p.note ? ' note' : ''}">${p.parts
           .map(
             (part) =>
               `<span class="v" data-v="${part.verse}">${
@@ -302,8 +343,8 @@ async function versesPage(book, n) {
   let ch;
   try {
     ch = await loadChapter(book, n);
-  } catch {
-    return missingPage(book, n);
+  } catch (err) {
+    return missingPage(book, n, err);
   }
   const tiles = Array.from(
     { length: ch.verses },
@@ -488,7 +529,7 @@ document.addEventListener('keydown', (e) => {
 // Set from the highlight bar. A small ribbon shows next to the saved verse.
 function setBookmark(bm) {
   bookmark = bm;
-  if (bm) store.set('bookmark', bm);
+  if (bm) store.set('bookmark', bm), store.set('highlightsUsed', true), keepData();
   else localStorage.removeItem('bookmark');
   paintDock(); // so "Go to bookmark" is up to date
   app.querySelectorAll('.chap').forEach(paintBookmark);
@@ -534,8 +575,8 @@ async function readPage(book, n, verse) {
   let ch;
   try {
     ch = await loadChapter(book, n);
-  } catch {
-    return missingPage(book, n);
+  } catch (err) {
+    return missingPage(book, n, err);
   }
   rememberRead(book.id, n);
   document.body.classList.add('reading');
@@ -675,14 +716,19 @@ function focusRead(book, n, ch, verse) {
   };
 }
 
-function missingPage(book, n) {
+function missingPage(book, n, err) {
+  const offline = err?.message === 'offline';
   render(`
     <header class="hero">
       <h1>${book.name} ${n}</h1>
-      <p class="sub">${icon('lock', 18)}<span>This chapter is not added yet.</span></p>
+      <p class="sub">${icon(offline ? 'wifi-off' : 'lock', 18)}<span>${
+        offline ? 'This book isn’t saved yet. Connect to the internet once to save it.' : 'This chapter is not added yet.'
+      }</span></p>
     </header>
+    ${offline ? `<button class="wide-btn" type="button" data-retry>${icon('rotate-cw')}<span>Try again</span></button>` : ''}
     <a class="wide-btn" href="#/${book.id}">${icon('arrow-left')}<span>Back to chapters</span></a>
   `);
+  app.querySelector('[data-retry]')?.addEventListener('click', route);
 }
 
 // ---------- highlighter ----------
@@ -791,6 +837,7 @@ function setHighlight(section, s, e, color) {
   if (list.length) highlights[key] = list;
   else delete highlights[key];
   store.set('highlights', highlights);
+  if (!store.get('highlightsUsed', false)) store.set('highlightsUsed', true), keepData();
   repaint(section);
 }
 
@@ -1063,16 +1110,83 @@ document.addEventListener('keydown', (e) => {
 });
 
 // ---------- install + offline (Workbox, through vite-plugin-pwa) ----------
-// Every chapter is saved when the app is installed, so it all works offline.
+// Every book is saved when the app is first opened, so it all works offline.
 // When a new version is online, ask before switching (so nothing jumps while reading).
+const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 const updateSW = registerSW({
   onNeedRefresh() {
     toast('A new version is ready.', { label: 'Refresh', stay: true, onClick: () => updateSW(true) });
   },
   onOfflineReady() {
-    toast('Ready to read offline.');
+    savingDone = true;
+    toast('Saved. You can read offline now.');
+    keepData();
+  },
+  onRegisteredSW(_url, reg) {
+    if (!reg) return;
+    watchSaving(reg);
+    // Look for a new version when the app opens again, and once an hour.
+    // (An app on the Home Screen does not check very often on its own.)
+    let lastCheck = Date.now();
+    const check = () => {
+      if (!navigator.onLine || reg.installing || Date.now() - lastCheck < 10 * 60 * 1000) return;
+      lastCheck = Date.now();
+      reg.update().catch(() => {});
+    };
+    setInterval(check, 60 * 60 * 1000);
+    document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && check());
   },
 });
+
+// First visit: show "Saving for offline… 40%" while the books download.
+let savingDone = false;
+async function watchSaving(reg) {
+  if (navigator.serviceWorker.controller || !reg.installing || !window.caches) return; // already saved before
+  const urls = bookList.map((id) => new URL(`books/${id}.json`, location.origin + import.meta.env.BASE_URL).href);
+  let shown = -1;
+  while (!savingDone && reg.installing) {
+    let have = 0;
+    for (const name of await caches.keys()) {
+      if (!name.includes('precache')) continue;
+      const keys = await (await caches.open(name)).keys();
+      const saved = new Set(keys.map((r) => r.url.split('?')[0]));
+      have = urls.filter((u) => saved.has(u)).length;
+    }
+    const pct = Math.round((have / Math.max(urls.length, 1)) * 100);
+    if (pct !== shown && !savingDone) toast(`Saving books for offline… ${pct}%`, { stay: true });
+    shown = pct;
+    await new Promise((ok) => setTimeout(ok, 600));
+  }
+  // Stopped without finishing (e.g. the internet dropped): hide the note; it tries again next visit.
+  const el = document.getElementById('toast');
+  if (!savingDone && el?.textContent.startsWith('Saving books')) el.hidden = true;
+}
+
+// Ask the browser to keep our saved books, highlights and bookmark,
+// even when the phone is low on space. Asked once you use the app for real
+// (opened from the Home Screen, or after a highlight or bookmark).
+let askedKeep = false;
+function keepData() {
+  if (askedKeep || !navigator.storage?.persist) return;
+  if (!standalone && !store.get('highlightsUsed', false)) return;
+  askedKeep = true;
+  navigator.storage.persisted().then((yes) => yes || navigator.storage.persist()).catch(() => {});
+}
+keepData();
+
+// iPhone/iPad in Safari: a one-time tip to add the app to the Home Screen.
+// Safari can clear a site's saved data after 7 days without a visit; a Home Screen app keeps it.
+const isIOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+if (isIOS && !standalone && !store.get('homeTipSeen', false) && store.get('lastRead', null)) {
+  setTimeout(() => {
+    store.set('homeTipSeen', true);
+    toast('Tip: tap Share, then “Add to Home Screen” to keep the Bible saved offline.', {
+      label: 'Got it',
+      stay: true,
+      onClick: () => {},
+    });
+  }, 4000);
+}
 
 // ---------- haptics ----------
 // A tiny buzz when you tap a button or tile.

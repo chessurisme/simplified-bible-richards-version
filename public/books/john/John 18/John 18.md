@@ -1,6 +1,5 @@
 # John 18
 
-
 **1** After Jesus said these things, he went out with his disciples across the Kidron Valley to a garden, and he and his disciples went inside. **2** Judas, who would betray him, also knew this place, because Jesus had often met there with his disciples. **3** So Judas brought a group of soldiers, along with officers from the chief priests and the Pharisees. They came with torches, lamps, and weapons. **4** Jesus knew everything that was about to happen to him. He stepped forward and asked them: “Who are you looking for?” **5** They answered: “Jesus the Nazarene.” He said: “I am he.” Judas, the betrayer, was standing there with them.
 
 **6** When Jesus said, “I am he,” they backed away and fell to the ground. **7** So he asked them again: “Who are you looking for?” They said: “Jesus the Nazarene.” **8** Jesus answered: “I told you, I am he. If you are looking for me, let these men go.” **9** This happened so that his earlier words would come true: “I have not lost a single one of those you gave me.”

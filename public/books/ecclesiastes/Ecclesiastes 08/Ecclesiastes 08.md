@@ -10,9 +10,9 @@
 
 **9** I saw all this, and I set my heart on every work done under the sun, during the time people have ruled over other people, to their own harm. **10** And I saw wicked people being buried—people who used to go in and out of the holy place. But they were soon forgotten in the very city where they acted that way. This too is meaningless.
 
-**11** Because punishment for a bad deed isn't carried out quickly, people's hearts become bold enough to do bad things. 
+**11** Because punishment for a bad deed isn't carried out quickly, people's hearts become bold enough to do bad things.
 
-**12** Even if a sinner does bad things a hundred times and still lives a long life, I know that it will go well for those who fear the true God, because they fear him. 
+**12** Even if a sinner does bad things a hundred times and still lives a long life, I know that it will go well for those who fear the true God, because they fear him.
 
 **13** But it will not go well for the wicked person. His days, which pass like a shadow, will not be extended, because he doesn't fear God.
 

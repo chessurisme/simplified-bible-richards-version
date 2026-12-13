@@ -6,9 +6,7 @@
 
 **3** Divide the land Jehovah your God has given you into three parts, and prepare the roads, so that anyone who accidentally kills someone can run to one of those cities.
 
-**4** "Here is what should happen for someone who runs there to save his life: if he strikes another person by accident, without having hated him before—
-
-**5** for example, if he goes with his neighbor into the forest to cut wood, and as he swings the ax to chop the tree, the ax head flies off the handle and hits his neighbor, and his neighbor dies—that person should run to one of these cities to be safe.
+**4** "Here is what should happen for someone who runs there to save his life: if he strikes another person by accident, without having hated him before— **5** for example, if he goes with his neighbor into the forest to cut wood, and as he swings the ax to chop the tree, the ax head flies off the handle and hits his neighbor, and his neighbor dies—that person should run to one of these cities to be safe.
 
 **6** Otherwise, in his anger, the relative seeking revenge might chase the person, catch him, and kill him, because the city was too far away. But that person did not deserve to die, since he did not hate his neighbor beforehand.
 

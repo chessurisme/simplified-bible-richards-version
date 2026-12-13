@@ -1,6 +1,6 @@
 # **Job 33**
 
-"**1** But now, Job, please hear my words.
+**1** "But now, Job, please hear my words.
 
 Listen to everything I say.
 

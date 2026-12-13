@@ -1,6 +1,5 @@
 # John 05
 
-
 **1** After this, there was a Jewish festival, and Jesus went up to Jerusalem. **2** In Jerusalem, near the Sheep Gate, there is a pool called Bethzatha in Hebrew, surrounded by five covered walkways. **3** Under these walkways lay many sick people — blind, lame, and people with paralyzed limbs. **5** One man there had been sick for 38 years. **6** When Jesus saw him lying there and knew he had been sick a long time, he asked him, "Do you want to get well?" **7** The sick man answered, "Sir, I don't have anyone to put me into the pool when the water starts moving. While I'm trying to get there, someone else always gets in ahead of me." **8** Jesus said to him, "Get up! Pick up your mat and walk." **9** The man was healed right away. He picked up his mat and began to walk.
 
 That day was the Sabbath. **10** So the Jews said to the man who had been healed, "It is the Sabbath. You are not allowed to carry your mat." **11** He answered them, "The man who healed me told me, 'Pick up your mat and walk.'" **12** They asked him, "Who is this man who told you to pick it up and walk?" **13** But the healed man did not know who it was, because Jesus had already slipped away into the crowd.

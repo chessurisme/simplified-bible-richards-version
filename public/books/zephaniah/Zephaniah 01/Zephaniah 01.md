@@ -6,11 +6,7 @@
 
 **3** "I will wipe out people and animals. I will wipe out the birds in the sky and the fish in the sea, along with the wicked people and the things that trip them up spiritually. And I will remove humans from the surface of the earth," declares Jehovah.
 
-**4** "I will reach out my hand against Judah and against everyone living in Jerusalem. I will wipe out from this place every trace of Baal worship, the names of the foreign-god priests along with the regular priests,
-
-**5** and those who bow down on their rooftops to worship the sun, moon, and stars, and those who bow down and promise loyalty to Jehovah while also promising loyalty to Malcam,
-
-**6** and those who turn away from following Jehovah, who do not look for Jehovah or ask him for guidance."
+**4** "I will reach out my hand against Judah and against everyone living in Jerusalem. I will wipe out from this place every trace of Baal worship, the names of the foreign-god priests along with the regular priests, **5** and those who bow down on their rooftops to worship the sun, moon, and stars, and those who bow down and promise loyalty to Jehovah while also promising loyalty to Malcam, **6** and those who turn away from following Jehovah, who do not look for Jehovah or ask him for guidance."
 
 **7** Be silent before the Sovereign Lord Jehovah, because the day of Jehovah is near. Jehovah has prepared a sacrifice; he has made those he invited holy.
 
@@ -28,9 +24,7 @@
 
 **14** The great day of Jehovah is near! It is near, and it's coming very quickly! The sound of the day of Jehovah will be bitter. Even a strong warrior will cry out there.
 
-**15** That day is a day of fury, a day of trouble and pain, a day of storms and ruin, a day of darkness and gloom, a day of clouds and deep darkness,
-
-**16** a day of trumpet blasts and battle cries, against the fortified cities and the high corner towers.
+**15** That day is a day of fury, a day of trouble and pain, a day of storms and ruin, a day of darkness and gloom, a day of clouds and deep darkness, **16** a day of trumpet blasts and battle cries, against the fortified cities and the high corner towers.
 
 **17** I will bring distress on people, and they will walk around like blind men, because they have sinned against Jehovah. Their blood will be poured out like dust, and their flesh like garbage.
 

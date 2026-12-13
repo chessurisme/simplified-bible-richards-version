@@ -1,4 +1,4 @@
-**Psalm 067**
+# **Psalm 067**
 
 For the director. To be played with stringed instruments. A melody. A song.
 

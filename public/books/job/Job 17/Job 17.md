@@ -1,6 +1,6 @@
 # **Job 17**
 
-"**1** My spirit has been broken, and my days have been put out.
+**1** "My spirit has been broken, and my days have been put out.
 
 The graveyard is waiting for me.
 

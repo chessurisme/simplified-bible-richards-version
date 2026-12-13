@@ -10,11 +10,7 @@
 
 **5** That prophet or dreamer must be put to death, because he encouraged rebellion against Jehovah your God—who brought you out of Egypt and rescued you from slavery—trying to lead you away from the path Jehovah your God commanded you to walk. You must remove this evil from among you.
 
-**6** "If your brother, your mother's son, or your son, or your daughter, or your beloved wife, or your closest friend secretly tries to tempt you, saying, 'Let us go and serve other gods,' gods that neither you nor your ancestors have known,
-
-**7** gods of the peoples around you, whether nearby or far away, from one end of the land to the other,
-
-**8** do not give in to him or listen to him. Do not feel sorry for him, show him mercy, or protect him.
+**6** "If your brother, your mother's son, or your son, or your daughter, or your beloved wife, or your closest friend secretly tries to tempt you, saying, 'Let us go and serve other gods,' gods that neither you nor your ancestors have known, **7** gods of the peoples around you, whether nearby or far away, from one end of the land to the other, **8** do not give in to him or listen to him. Do not feel sorry for him, show him mercy, or protect him.
 
 **9** Instead, you must kill him. Your hand must be the first one to strike him to put him to death, and then everyone else's hand.
 
@@ -24,11 +20,7 @@
 
 **12** "Suppose you hear that in one of the cities Jehovah your God is giving you to live in,
 
-**13** worthless men have gone out among you and led the people of their city astray, saying, 'Let us go and serve other gods,' gods you have not known—
-
-**14** you must look into it, investigate carefully, and ask questions. If it turns out to be true that this disgusting thing has happened among you,
-
-**15** you must strike down the people living in that city with the sword. Completely destroy it and everything in it, including the livestock, with the sword.
+**13** worthless men have gone out among you and led the people of their city astray, saying, 'Let us go and serve other gods,' gods you have not known— **14** you must look into it, investigate carefully, and ask questions. If it turns out to be true that this disgusting thing has happened among you, **15** you must strike down the people living in that city with the sword. Completely destroy it and everything in it, including the livestock, with the sword.
 
 **16** Then gather all its goods into the middle of the public square and burn the whole city with fire. Its goods will be a complete offering to Jehovah your God. The city will become a permanent pile of ruins—it must never be rebuilt.
 

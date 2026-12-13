@@ -2,7 +2,7 @@
 
 **1** In the 30th year, on the fifth day of the fourth month, I was among the people who were taken away as exiles. I was by the river Chebar. The heavens opened, and I began to see visions from God. **2** It was the fifth day of the month. This was the fifth year since King Jehoiachin was taken away into exile. **3** The word of Jehovah came to Ezekiel, the son of Buzi the priest. He was by the river Chebar in the land of the Chaldeans. There the hand of Jehovah came upon him.
 
-**4** As I was looking, I saw a strong stormy wind coming from the north. There was a huge cloud and flashing fire, with a bright light all around it. In the middle of the fire was something that looked like electrum. 
+**4** As I was looking, I saw a strong stormy wind coming from the north. There was a huge cloud and flashing fire, with a bright light all around it. In the middle of the fire was something that looked like electrum.
 
 **5** Inside it there were four living creatures. Each one looked like a human. **6** Each one had four faces and four wings. **7** Their legs were straight. The bottoms of their feet were like the feet of a calf. They were shining like polished copper. **8** They had human hands under their wings on all four sides. All four of them had faces and wings. **9** Their wings touched one another. They did not turn when they went. Each one went straight forward.
 
@@ -12,7 +12,7 @@
 
 **15** As I was watching the living creatures, I saw one wheel on the ground beside each of the living creatures that had four faces. **16** The wheels and how they were made looked like they were shining like chrysolite. All four wheels looked the same. They looked as if one wheel was inside another wheel. **17** When they moved, they could go in any of the four directions without turning. **18** Their rims were so tall that they made people feel great fear and wonder. The rims of all four wheels were full of eyes all around. **19** Whenever the living creatures moved, the wheels moved along with them. When the living creatures were lifted up from the ground, the wheels were lifted up too. **20** They went where the spirit pushed them to go, wherever the spirit went. The wheels were lifted up together with them, because the spirit that moved the living creatures was also in the wheels. **21** When the living creatures moved, the wheels moved. When they stood still, the wheels stood still. When they were lifted up from the ground, the wheels were lifted up together with them. This was because the spirit that moved the living creatures was also in the wheels.
 
-**22** Above the heads of the living creatures there was something like an expanse. It sparkled like awesome ice, and it was stretched out above their heads. **23** Under the expanse their wings were stretched out straight, one toward the other. Each one had two wings covering one side of its body and two wings covering the other side. 
+**22** Above the heads of the living creatures there was something like an expanse. It sparkled like awesome ice, and it was stretched out above their heads. **23** Under the expanse their wings were stretched out straight, one toward the other. Each one had two wings covering one side of its body and two wings covering the other side.
 
 **24** When I heard the sound of their wings, it was like the sound of rushing waters, like the sound of the Almighty. When they moved, it sounded like an army. When they stood still, they let their wings down.
 

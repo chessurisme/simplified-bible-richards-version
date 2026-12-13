@@ -20,9 +20,7 @@
 
 **10** So he left by another way, and he did not go back by the way he had come to Bethel.
 
-**11** There was an old prophet living in Bethel. His sons came home and told him everything that the man of the true God had done that day in Bethel, and the words he had spoken to the king. After they told their father this,
-
-**12** their father asked them, "Which way did he go?" His sons showed him the way that the man of the true God from Judah had gone.
+**11** There was an old prophet living in Bethel. His sons came home and told him everything that the man of the true God had done that day in Bethel, and the words he had spoken to the king. After they told their father this, **12** their father asked them, "Which way did he go?" His sons showed him the way that the man of the true God from Judah had gone.
 
 **13** Then he said to his sons, "Put the saddle on the donkey for me." They put the saddle on the donkey for him, and he got on it.
 

@@ -2,13 +2,11 @@
 
 **1** Jehovah spoke to Jeremiah a second time. Jeremiah was still locked up in the courtyard where the guards were. Jehovah said: **2** “This is what Jehovah says. He made the earth and formed it and set it firmly in place. His name is Jehovah. He says: **3** ‘Call to me, and I will answer you. I will tell you great and amazing things that you do not know yet.’”
 
-**4** “This is what Jehovah the God of Israel says about the houses in this city and the houses of the kings of Judah. These houses are being torn down because of the ramps and swords used in the attack. **5** People are coming to fight the Chaldeans. They will fill these places with the dead bodies of those I struck down in my anger. I hid my face from this city because of all its evil. **6** But look! I will bring healing and health to the city. I will heal the people and give them peace and truth in large amounts. **7** I will bring back the captives of Judah and Israel. I will rebuild them just like I did before. 
+**4** “This is what Jehovah the God of Israel says about the houses in this city and the houses of the kings of Judah. These houses are being torn down because of the ramps and swords used in the attack. **5** People are coming to fight the Chaldeans. They will fill these places with the dead bodies of those I struck down in my anger. I hid my face from this city because of all its evil. **6** But look! I will bring healing and health to the city. I will heal the people and give them peace and truth in large amounts. **7** I will bring back the captives of Judah and Israel. I will rebuild them just like I did before.
 
 **8** I will clean them from all the sin and guilt they committed against me. I will forgive all their sins and wrongs against me. **9** Then this city will bring me joy, praise, and honor in front of all the nations on earth. The nations will hear about all the good things I do for this city, and they will be amazed and afraid because of all the goodness and peace I give it.’”
 
-**10** “This is what Jehovah says: ‘You say this place is empty—no people, no animals. But in the cities of Judah and the empty streets of Jerusalem, without people or animals, there will again be heard 
-
-**11** sounds of joy and gladness—the voices of a bridegroom and bride. People will say: “Thank Jehovah of armies, because Jehovah is good; his loyal love lasts forever!” 
+**10** “This is what Jehovah says: ‘You say this place is empty—no people, no animals. But in the cities of Judah and the empty streets of Jerusalem, without people or animals, there will again be heard **11** sounds of joy and gladness—the voices of a bridegroom and bride. People will say: “Thank Jehovah of armies, because Jehovah is good; his loyal love lasts forever!”
 
 They will bring thank offerings into Jehovah’s house, because I will bring back the captives of the land, just like before,’ says Jehovah.”
 

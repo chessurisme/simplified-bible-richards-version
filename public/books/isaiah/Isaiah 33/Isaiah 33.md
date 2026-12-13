@@ -28,9 +28,7 @@
 
 **14** The sinners in Zion are full of fear. Shaking has grabbed those who turned away from true worship: 'Who of us can live where there is a fire that burns everything up? Who of us can live with flames that never go out?'
 
-**15** The one who walks in righteousness all the time, who speaks what is upright, who refuses money gained by cheating, whose hands refuse to take a bribe, who shuts his ear to talk of murder, and who closes his eyes so that he does not look at what is bad,
-
-**16** he will live in the heights. His safe place will be in strong rocky fortresses. His bread will be given to him, and his water will never run out."
+**15** The one who walks in righteousness all the time, who speaks what is upright, who refuses money gained by cheating, whose hands refuse to take a bribe, who shuts his ear to talk of murder, and who closes his eyes so that he does not look at what is bad, **16** he will live in the heights. His safe place will be in strong rocky fortresses. His bread will be given to him, and his water will never run out."
 
 **17** Your eyes will see a king in his beauty. They will see a land that is far away.
 

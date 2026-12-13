@@ -30,15 +30,11 @@
 
 **15** I gave Gilead to Machir.
 
-**16** To the tribes of Reuben and Gad, I gave the land from Gilead to the Arnon Valley (the middle of the valley being the border), and as far as the Jabbok, the valley that is the border of the Ammonites,
-
-**17** and also the Arabah, with the Jordan River as the border, from Chinnereth to the Sea of the Arabah (the Salt Sea), at the bottom of the slopes of Pisgah on the east side.
+**16** To the tribes of Reuben and Gad, I gave the land from Gilead to the Arnon Valley (the middle of the valley being the border), and as far as the Jabbok, the valley that is the border of the Ammonites, **17** and also the Arabah, with the Jordan River as the border, from Chinnereth to the Sea of the Arabah (the Salt Sea), at the bottom of the slopes of Pisgah on the east side.
 
 **18** "Then I gave you this command: 'Jehovah your God has given you this land to take as your own. All your strong fighting men must arm themselves and cross over ahead of your brothers, the other Israelites.
 
-**19** Only your wives, your children, and your livestock (I know you have a lot of livestock) will stay behind in the cities I have given you,
-
-**20** until Jehovah gives your brothers rest, just as he has given you rest, and they too take possession of the land Jehovah your God is giving them across the Jordan. Then you may return, each of you, to the land I have given you as your own.'
+**19** Only your wives, your children, and your livestock (I know you have a lot of livestock) will stay behind in the cities I have given you, **20** until Jehovah gives your brothers rest, just as he has given you rest, and they too take possession of the land Jehovah your God is giving them across the Jordan. Then you may return, each of you, to the land I have given you as your own.'
 
 **21** "At that time I gave Joshua this command: 'You have seen with your own eyes everything Jehovah your God has done to these two kings. Jehovah will do the same to all the kingdoms you are about to cross into.
 

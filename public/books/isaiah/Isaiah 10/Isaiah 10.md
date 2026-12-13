@@ -146,9 +146,9 @@ And justice will overflow onto them like a flood.
 
 Will happen throughout the whole land.
 
-**24** So this is what the Sovereign Lord, Jehovah of armies, says: "Do not be afraid, my people living in Zion, because of Assyria, who used to hit you with a stick and lift a rod against you the way Egypt did. 
+**24** So this is what the Sovereign Lord, Jehovah of armies, says: "Do not be afraid, my people living in Zion, because of Assyria, who used to hit you with a stick and lift a rod against you the way Egypt did.
 
-**25** In just a little while, my anger against you will end. My anger will turn instead to destroy them." 
+**25** In just a little while, my anger against you will end. My anger will turn instead to destroy them."
 
 **26** Jehovah of armies will swing a whip against Assyria, just like when he defeated Midian at the rock of Oreb. He will raise his walking stick over the sea, just as he did against Egypt.
 

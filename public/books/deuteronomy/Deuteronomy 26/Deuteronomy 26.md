@@ -36,6 +36,4 @@
 
 **17** Today you have declared that Jehovah will be your God, and that you will walk in his ways, follow his rules, commandments, and decisions, and listen to his voice.
 
-**18** And today Jehovah has declared that you will be his people, his own special possession, just as he promised you, and that you will keep all his commandments,
-
-**19** and that he will raise you above all the other nations he has made, giving you praise, fame, and honor, as you show yourselves to be a people holy to Jehovah your God, just as he promised."
+**18** And today Jehovah has declared that you will be his people, his own special possession, just as he promised you, and that you will keep all his commandments, **19** and that he will raise you above all the other nations he has made, giving you praise, fame, and honor, as you show yourselves to be a people holy to Jehovah your God, just as he promised."

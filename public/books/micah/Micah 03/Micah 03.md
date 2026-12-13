@@ -16,9 +16,7 @@
 
 **8** As for me, I am filled with power by the spirit of Jehovah, along with justice and strength, to tell Jacob about his rebellion and Israel about his sin.
 
-**9** Listen, please, you leaders of the family of Jacob and you rulers of the family of Israel, who hate justice and twist everything that is straight,
-
-**10** who build Zion using bloodshed, and Jerusalem using wrongdoing.
+**9** Listen, please, you leaders of the family of Jacob and you rulers of the family of Israel, who hate justice and twist everything that is straight, **10** who build Zion using bloodshed, and Jerusalem using wrongdoing.
 
 **11** Her leaders judge cases for a bribe. Her priests teach for a price. And her prophets practice divination for money. Yet they lean on Jehovah, saying, "Isn't Jehovah with us? No disaster will come upon us."
 

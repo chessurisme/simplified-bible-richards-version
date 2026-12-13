@@ -2,9 +2,7 @@
 
 **1** Gather together, yes, gather yourselves together, you nation that feels no shame.
 
-**2** Before the decision is carried out, before the day passes by like chaff blown away, before Jehovah's burning anger comes upon you, before the day of Jehovah's anger comes upon you —
-
-**3** seek Jehovah, all you humble people of the earth, who follow his righteous laws. Seek what is right, seek humility. Maybe you will be protected on the day of Jehovah's anger.
+**2** Before the decision is carried out, before the day passes by like chaff blown away, before Jehovah's burning anger comes upon you, before the day of Jehovah's anger comes upon you — **3** seek Jehovah, all you humble people of the earth, who follow his righteous laws. Seek what is right, seek humility. Maybe you will be protected on the day of Jehovah's anger.
 
 **4** Because Gaza will become an abandoned city, and Ashkelon will be left in ruins. Ashdod will be driven out in broad daylight, and Ekron will be torn out by the roots.
 

@@ -1,4 +1,4 @@
-**Nehemiah 06**
+# **Nehemiah 06**
 
 **1** Sanballat, Tobiah, Geshem the Arabian, and the rest of our enemies were told that I had built the wall and that there were no gaps left in it. (Up to that time I had not yet put the doors in the gates.) **2** Right away Sanballat and Geshem sent this message to me: "Come, let us set a time to meet together in the villages of the Valley Plain of Ono." But they were planning to harm me. **3** So I sent messengers to them, saying: "I am doing a great work, and I cannot come down. Why should the work stop while I leave it to come to you?" **4** They sent me the same message four times, and each time I gave them the same answer.
 

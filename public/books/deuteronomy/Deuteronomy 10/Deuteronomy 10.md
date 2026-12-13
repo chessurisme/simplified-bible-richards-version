@@ -22,9 +22,7 @@
 
 **11** Then Jehovah said to me, 'Go ahead of the people and get ready to move on, so they can go in and take possession of the land I promised, with an oath, to give their ancestors.'
 
-**12** "Now, Israel, what does Jehovah your God ask of you? Only this: to respect Jehovah your God, to walk in all his ways, to love him, and to serve Jehovah your God with your whole heart and your whole soul,
-
-**13** and to keep the commandments and laws of Jehovah that I am giving you today, for your own good.
+**12** "Now, Israel, what does Jehovah your God ask of you? Only this: to respect Jehovah your God, to walk in all his ways, to love him, and to serve Jehovah your God with your whole heart and your whole soul, **13** and to keep the commandments and laws of Jehovah that I am giving you today, for your own good.
 
 **14** Look, the heavens, even the highest heavens, and the earth and everything in it, all belong to Jehovah your God.
 

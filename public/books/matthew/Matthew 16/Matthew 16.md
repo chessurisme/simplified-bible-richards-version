@@ -4,11 +4,11 @@
 
 **5** The disciples crossed to the other side of the lake, but they forgot to bring bread. **6** Jesus said to them, "Watch out and be careful of the yeast of the Pharisees and Sadducees." **7** So they began talking among themselves, saying, "We didn't bring any bread." **8** Jesus knew this and said, "Why are you talking about not having bread? You have so little faith! **9** Don't you understand yet? Don't you remember the five loaves for the 5,000 people, and how many baskets you gathered? **10** Or the seven loaves for the 4,000 people, and how many large baskets you gathered? **11** How is it that you don't understand I wasn't talking to you about bread? Watch out for the yeast of the Pharisees and Sadducees." **12** Then they understood that he was not telling them to watch out for the yeast in bread, but for the teachings of the Pharisees and Sadducees.
 
-**13** When Jesus came to the area of Caesarea Philippi, he asked his disciples, "Who do people say the Son of man is?" 
+**13** When Jesus came to the area of Caesarea Philippi, he asked his disciples, "Who do people say the Son of man is?"
 
-**14** They said, "Some say John the Baptist, others say Elijah, and others say Jeremiah or one of the prophets." **15** He said to them, "But who do you say I am?" 
+**14** They said, "Some say John the Baptist, others say Elijah, and others say Jeremiah or one of the prophets." **15** He said to them, "But who do you say I am?"
 
-**16** Simon Peter answered, "You are the Christ, the Son of the living God." 
+**16** Simon Peter answered, "You are the Christ, the Son of the living God."
 
 **17** Jesus said to him, "You are happy, Simon son of Jonah, because no human being told you this. My Father in heaven revealed it to you. **18** And I tell you, you are Peter, and on this rock I will build my congregation. Even the gates of the Grave will not be able to defeat it. **19** I will give you the keys of the Kingdom of heaven. Whatever you bind on earth will already be bound in heaven, and whatever you loosen on earth will already be loosened in heaven." **20** Then he strictly warned his disciples not to tell anyone that he was the Christ.
 

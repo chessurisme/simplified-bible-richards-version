@@ -1,6 +1,6 @@
 # **Job 24**
 
-"**1** Why does the Almighty not set a time?
+**1** "Why does the Almighty not set a time?
 
 Why do those who know him not see his day?
 

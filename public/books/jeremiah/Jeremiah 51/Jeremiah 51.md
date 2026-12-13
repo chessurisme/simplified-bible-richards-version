@@ -60,9 +60,7 @@
 
 **30** The warriors of Babylon have stopped fighting. They sit in their strong places. Their strength is gone. They have become like women. Her homes have been set on fire. The bars of her gates have been broken.
 
-**31** One runner runs to meet another runner, and one messenger runs to meet another messenger, to tell the king of Babylon that his city has been captured on every side,
-
-**32** that the river crossings have been taken, that the reed boats have been burned with fire, and that the soldiers are filled with fear."
+**31** One runner runs to meet another runner, and one messenger runs to meet another messenger, to tell the king of Babylon that his city has been captured on every side, **32** that the river crossings have been taken, that the reed boats have been burned with fire, and that the soldiers are filled with fear."
 
 **33** For this is what Jehovah of armies, the God of Israel, says: "The daughter of Babylon is like a threshing floor. It is time to stamp her down hard. Very soon the time to harvest her will come."
 

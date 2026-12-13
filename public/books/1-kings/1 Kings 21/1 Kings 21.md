@@ -38,9 +38,7 @@
 
 **19** You must tell him, 'This is what Jehovah says: "Have you murdered a man and also taken his property?"' Then say to him, 'This is what Jehovah says: "In the place where the dogs licked up the blood of Naboth, the dogs will lick up your own blood."'"
 
-**20** Ahab said to Elijah, "So you have found me, O my enemy!" Elijah answered, "I have found you. 'Because you have given yourself fully to doing what is bad in the eyes of Jehovah,
-
-**21** here I am bringing disaster on you. I will completely sweep away what comes after you, and I will wipe out from Ahab every male, including the helpless and weak in Israel.
+**20** Ahab said to Elijah, "So you have found me, O my enemy!" Elijah answered, "I have found you. 'Because you have given yourself fully to doing what is bad in the eyes of Jehovah, **21** here I am bringing disaster on you. I will completely sweep away what comes after you, and I will wipe out from Ahab every male, including the helpless and weak in Israel.
 
 **22** I will make your house like the house of Jeroboam the son of Nebat and like the house of Baasha the son of Ahijah, because you have made me angry and have made Israel sin.'
 

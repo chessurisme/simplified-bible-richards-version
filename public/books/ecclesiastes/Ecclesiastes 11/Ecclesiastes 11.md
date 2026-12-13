@@ -1,6 +1,6 @@
 # Ecclesiastes 11
 
-**1** Cast your bread on the water, because after many days you will find it again. 
+**1** Cast your bread on the water, because after many days you will find it again.
 
 **2** Give a share to seven, or even eight people, because you don't know what trouble might happen on the earth.
 

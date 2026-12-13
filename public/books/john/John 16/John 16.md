@@ -1,6 +1,5 @@
 # John 16
 
-
 **1** Jesus said, “I have told you these things so that you will not lose your faith. **2** People will throw you out of the synagogue. In fact, a time is coming when anyone who kills you will think he is doing a sacred duty for God. **3** They will do this because they do not really know the Father or me. **4** I have told you this now, so that when it happens, you will remember that I warned you.
 
 “I did not tell you this at the start, because I was with you. **5** But now I am going to the One who sent me. Yet none of you asks me, ‘Where are you going?’ **6** Because I have told you these things, your hearts are full of sadness. **7** But I am telling you the truth — it is better for you that I go away. If I do not go, the helper will not come to you. But if I go, I will send him to you. **8** When he comes, he will show the world clear proof about sin, about righteousness, and about judgment. **9** About sin, because people do not put faith in me. **10** About righteousness, because I am going to the Father and you will not see me anymore. **11** About judgment, because the ruler of this world has already been judged.

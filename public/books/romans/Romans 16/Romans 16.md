@@ -14,6 +14,4 @@
 
 **23** Gaius, who is hosting me and the whole congregation, sends his greetings. Erastus, the city treasurer, sends his greetings too, along with Quartus, his brother.
 
-**25** Now, to the one who can make you strong, according to the good news I preach and the message about Jesus Christ, according to the revealing of the sacred secret that was kept quiet for a very long time **26** but has now been made clear and made known through the writings of the prophets, by the command of the everlasting God, so that people of all nations would come to obey through faith— 
-
-**27** to God, who alone is wise, may the glory be given through Jesus Christ forever. Amen.
+**25** Now, to the one who can make you strong, according to the good news I preach and the message about Jesus Christ, according to the revealing of the sacred secret that was kept quiet for a very long time **26** but has now been made clear and made known through the writings of the prophets, by the command of the everlasting God, so that people of all nations would come to obey through faith— **27** to God, who alone is wise, may the glory be given through Jesus Christ forever. Amen.

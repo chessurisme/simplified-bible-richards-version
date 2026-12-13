@@ -6,7 +6,7 @@
 
 **7** “I will keep my covenant between me and you and your children after you, for all future generations. It is an everlasting covenant. I will be God to you and to your children after you. **8** I will give to you and your children after you the land where you now live as a foreigner—the whole land of Canaan—as a lasting possession, and I will be their God.”
 
-**9** God also said to Abraham: “You must keep my covenant—you and your children after you, for all future generations. **10** This is my covenant that you and your children after you must keep: every male among you must be circumcised. **11** You must cut off the foreskin, and this will be a sign of the covenant between me and you. **12** In every future generation, every male among you who is eight days old must be circumcised—this includes any boy born in your house and any boy bought with money from a foreigner who is not your descendant. 
+**9** God also said to Abraham: “You must keep my covenant—you and your children after you, for all future generations. **10** This is my covenant that you and your children after you must keep: every male among you must be circumcised. **11** You must cut off the foreskin, and this will be a sign of the covenant between me and you. **12** In every future generation, every male among you who is eight days old must be circumcised—this includes any boy born in your house and any boy bought with money from a foreigner who is not your descendant.
 
 **13** Every man born in your house and every man bought with your money must be circumcised. My covenant will be shown in your bodies as a lasting covenant. **14** If any male is not circumcised, that person must be removed from his people, because he has broken my covenant.”
 

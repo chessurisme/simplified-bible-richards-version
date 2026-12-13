@@ -20,9 +20,7 @@
 
 **10** All the sinners among my people will die by the sword, those who say, "Disaster will never come near us or reach us."'
 
-**11** 'On that day I will set up again the fallen shelter of David. I will fix its broken parts and rebuild what has fallen down. I will build it again just like it was in the days of long ago,
-
-**12** so that they may take over what is left of Edom, and all the nations that are called by my name,' declares Jehovah, who will make this happen.
+**11** 'On that day I will set up again the fallen shelter of David. I will fix its broken parts and rebuild what has fallen down. I will build it again just like it was in the days of long ago, **12** so that they may take over what is left of Edom, and all the nations that are called by my name,' declares Jehovah, who will make this happen.
 
 **13** 'Look! The days are coming,' declares Jehovah, 'when the plowman will catch up with the harvester, and the one who presses grapes will catch up with the one planting seed. The mountains will drip with sweet wine, and all the hills will flow with it.
 

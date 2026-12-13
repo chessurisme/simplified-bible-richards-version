@@ -294,8 +294,6 @@ and he will make things right again for the land of his people."
 
 **49** "Go up into the mountains of Abarim, to Mount Nebo, in the land of Moab, facing Jericho, and look at the land of Canaan, which I am giving to the Israelites as their own.
 
-**50** Then you will die on the mountain you are about to climb, and join your people in death, just as Aaron your brother died on Mount Hor and joined his people,
-
-**51** because both of you were unfaithful to me among the Israelites at the waters of Meribah of Kadesh, in the wilderness of Zin, because you did not honor me as holy in front of the people of Israel.
+**50** Then you will die on the mountain you are about to climb, and join your people in death, just as Aaron your brother died on Mount Hor and joined his people, **51** because both of you were unfaithful to me among the Israelites at the waters of Meribah of Kadesh, in the wilderness of Zin, because you did not honor me as holy in front of the people of Israel.
 
 **52** You will see the land from far away, but you will not enter the land I am giving to the people of Israel."

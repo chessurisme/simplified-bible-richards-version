@@ -18,9 +18,7 @@
 
 **9** Then Moses wrote down this Law and gave it to the priests, the Levites who carry the ark of Jehovah's covenant, and to all the elders of Israel.
 
-**10** Moses commanded them: "At the end of every seven years, at the set time in the year of debt cancellation, during the Festival of Booths,
-
-**11** when all Israel comes before Jehovah your God at the place he chooses, read this Law out loud for all Israel to hear.
+**10** Moses commanded them: "At the end of every seven years, at the set time in the year of debt cancellation, during the Festival of Booths, **11** when all Israel comes before Jehovah your God at the place he chooses, read this Law out loud for all Israel to hear.
 
 **12** Gather the people together—the men, the women, the children, and the foreigner living in your cities—so that they can listen, learn, and respect Jehovah your God, and carefully carry out all the words of this Law.
 

@@ -1,6 +1,6 @@
 # **Job 31**
 
-"**1** I have made a promise to my eyes.
+**1** "I have made a promise to my eyes.
 
 So how could I look at a young woman in a wrong way?
 

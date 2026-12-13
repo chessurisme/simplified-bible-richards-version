@@ -20,11 +20,7 @@
 
 **10** But they rebelled and made his holy spirit sad. So he turned into their enemy, and he fought against them.
 
-**11** Then they remembered the days of long ago, the days of Moses his servant: "Where is the One who brought them up out of the sea with the shepherds of his flock? Where is the One who put his holy spirit within him,
-
-**12** the One who made his glorious arm go with the right hand of Moses, the One who split the waters in front of them to make an everlasting name for himself,
-
-**13** the One who made them walk through the rushing waters, so that they walked without stumbling, like a horse in open country?
+**11** Then they remembered the days of long ago, the days of Moses his servant: "Where is the One who brought them up out of the sea with the shepherds of his flock? Where is the One who put his holy spirit within him, **12** the One who made his glorious arm go with the right hand of Moses, the One who split the waters in front of them to make an everlasting name for himself, **13** the One who made them walk through the rushing waters, so that they walked without stumbling, like a horse in open country?
 
 **14** Like animals going down into the valley plain, the spirit of Jehovah gave them rest." This is how you led your people, to make a great name for yourself.
 

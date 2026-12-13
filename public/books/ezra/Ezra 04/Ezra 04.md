@@ -1,4 +1,4 @@
-**Ezra 04**
+# **Ezra 04**
 
 **1** The enemies of Judah and Benjamin heard that the people who had returned from exile were building a temple to Jehovah, the God of Israel. **2** So they came at once to Zerubbabel and the heads of the families. They said: "Let us build with you. We worship your God just as you do. We have been offering sacrifices to him since the days of King Esar-haddon of Assyria, who brought us here." **3** But Zerubbabel, Jeshua, and the rest of the heads of the families of Israel said to them: "You have no part with us in building a house for our God. We alone will build it for Jehovah, the God of Israel. King Cyrus, the king of Persia, has commanded us to do this."
 
