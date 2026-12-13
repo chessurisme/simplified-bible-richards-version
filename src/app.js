@@ -90,6 +90,21 @@ function setTop(title, tab) {
   document.title = title === 'Bible' ? 'New World Translation Simplified Edition' : `${title} · NWT Simplified Edition`;
 }
 
+// The small floating label at the top of a reading page ("Genesis 3").
+// It shows when you scroll up and hides when you scroll down.
+// Tap it to pick another chapter.
+const where = document.createElement('a');
+where.className = 'where';
+where.id = 'where';
+where.setAttribute('aria-label', 'Pick a chapter');
+document.body.append(where);
+function setWhere(book, n) {
+  where.href = `#/${book.id}`;
+  where.title = `${book.name} ${n} · pick a chapter`;
+  where.innerHTML = `<span>${esc(book.name)} ${n}</span>${icon('chevron-down', 16)}`;
+  drawIcons(where);
+}
+
 function render(html) {
   app.innerHTML = html;
   drawIcons(app);
@@ -571,6 +586,7 @@ function paintBookmark(section) {
 // ---------- reading ----------
 async function readPage(book, n, verse) {
   setTop(`${book.name} ${n}`, 'read');
+  setWhere(book, n);
   render(LOADING);
   let ch;
   try {
@@ -703,6 +719,7 @@ function focusRead(book, n, ch, verse) {
       shown = key;
       const b = findBook(current.dataset.book);
       document.title = `${b.name} ${current.dataset.ch} · NWT Simplified Edition`;
+      setWhere(b, current.dataset.ch);
       history.replaceState(null, '', `#/${b.id}/${current.dataset.ch}/read`);
       rememberRead(b.id, current.dataset.ch);
     });
@@ -1094,6 +1111,11 @@ addEventListener(
       } else if (y < dockY - 4 || y <= 89 || nearEnd) {
         document.body.classList.remove('bar-hidden');
       }
+      // The top label: show on the way up, hide on the way down.
+      // Near the top the chapter title is on screen, so the label is not needed.
+      if (y <= 144) document.body.classList.remove('where-on');
+      else if (y < dockY - 4) document.body.classList.add('where-on');
+      else if (y > dockY + 4) document.body.classList.remove('where-on');
       dockY = y;
     });
   },
@@ -1238,7 +1260,7 @@ async function route() {
   document.body.classList.remove('reading');
   progress.style.transform = 'scaleX(0)';
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
-  document.body.classList.remove('bar-hidden');
+  document.body.classList.remove('bar-hidden', 'where-on');
   if (parts[0] === 'search') return searchPage(decodeURIComponent(parts[1] || '')), window.scrollTo({ top: 0 });
   const [bookId, chap, mode, verse] = parts;
   const book = bookId && findBook(bookId);

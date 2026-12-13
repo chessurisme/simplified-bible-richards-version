@@ -161,7 +161,7 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
-a, button, label, .tile, .dock, .pager, .hl-bar, .more-panel, .toast {
+a, button, label, .tile, .dock, .where, .pager, .hl-bar, .more-panel, .toast {
   -webkit-tap-highlight-color: transparent;
   -webkit-touch-callout: none;
   user-select: none;
@@ -186,6 +186,7 @@ a { color: inherit; text-decoration: none; }
 .pg,
 .hl-bar,
 .dock-btn,
+.where,
 .more-panel,
 .search-box {
   background: var(--card);
@@ -199,12 +200,14 @@ a { color: inherit; text-decoration: none; }
 a.tile:hover,
 .wide-btn:hover,
 .pg:hover,
-.dock-btn:hover { background: var(--card-hover); }
+.dock-btn:hover,
+.where:hover { background: var(--card-hover); }
 /* pressed = pushed in, the shape does not move */
 a.tile:active,
 .wide-btn:active,
 .pg:active,
-.dock-btn:active {
+.dock-btn:active,
+.where:active {
   box-shadow: var(--card-press);
   border-color: transparent;
 }
@@ -783,6 +786,47 @@ body:not(.reading) .progress-line { display: none; }
 .dock-btn[aria-current='page'] .icon,
 .dock-btn[aria-expanded='true'] .icon { stroke-width: 2.25; }
 .dock-btn:active { box-shadow: var(--card-press); }
+
+/* ---------- floating label at the top: "Genesis 3" ---------- */
+/* Same soft card as the dock buttons. Shows on scroll up, hides on scroll down. */
+.where {
+  position: fixed;
+  left: 50%;
+  top: calc(var(--space-4) + env(safe-area-inset-top));
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  max-width: calc(100vw - var(--space-6));
+  height: var(--control-md);
+  padding: 0 var(--space-4) 0 var(--space-5);
+  border-radius: var(--radius-xl);
+  color: var(--ink);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: var(--card-float);
+  transform: translate(-50%, calc(-100% - var(--space-6)));
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform var(--response) var(--ease),
+    opacity var(--response) var(--ease),
+    background-color var(--fast) var(--ease),
+    box-shadow var(--fast) var(--ease),
+    border-color var(--fast) var(--ease);
+}
+.where span { overflow: hidden; text-overflow: ellipsis; }
+.where .icon { color: var(--muted); }
+.where-on.reading .where {
+  transform: translate(-50%, 0);
+  opacity: 1;
+  pointer-events: auto;
+}
+body:not(.reading) .where { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .where { transition: opacity var(--fast) linear; transform: translate(-50%, 0); }
+}
 
 /* small "back" link above a page title */
 .crumb,
