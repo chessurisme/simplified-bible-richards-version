@@ -6,9 +6,7 @@
 
 **3** You may still demand payment from a foreigner, but you must cancel whatever your brother owes you.
 
-**4** However, no one among you should be poor, because Jehovah will surely bless you in the land Jehovah your God is giving you as your own—
-
-**5** but only if you fully obey the voice of Jehovah your God and carefully follow this whole commandment I am giving you today.
+**4** However, no one among you should be poor, because Jehovah will surely bless you in the land Jehovah your God is giving you as your own— **5** but only if you fully obey the voice of Jehovah your God and carefully follow this whole commandment I am giving you today.
 
 **6** Jehovah your God will bless you just as he promised. You will lend to many nations but will not need to borrow, and you will rule over many nations, but they will not rule over you.
 

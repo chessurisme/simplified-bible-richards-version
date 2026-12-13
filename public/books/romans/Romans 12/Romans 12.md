@@ -6,7 +6,7 @@
 
 **9** Let your love be real, not fake. Hate what is evil; hold on tightly to what is good. **10** Have warm, loving affection for each other like family. Be eager to show honor to one another.
 
-**11** Do not be lazy—work hard. Be excited and full of spirit. Serve Jehovah. **12** Be joyful because of your hope. Be patient when trouble comes. Keep praying without giving up. 
+**11** Do not be lazy—work hard. Be excited and full of spirit. Serve Jehovah. **12** Be joyful because of your hope. Be patient when trouble comes. Keep praying without giving up.
 
 **13** Share what you have with God's people who are in need. Be ready to welcome guests.
 

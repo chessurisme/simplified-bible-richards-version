@@ -1,8 +1,6 @@
 # **Deuteronomy 30**
 
-**1** "When all these things happen to you—the blessing and the curse I have put before you—and you remember them in all the nations where Jehovah your God has scattered you,
-
-**2** and you return to Jehovah your God and listen to his voice, exactly as I am commanding you today, you and your children, with your whole heart and your whole soul,
+**1** "When all these things happen to you—the blessing and the curse I have put before you—and you remember them in all the nations where Jehovah your God has scattered you, **2** and you return to Jehovah your God and listen to his voice, exactly as I am commanding you today, you and your children, with your whole heart and your whole soul,
 
 **3** Jehovah your God will bring back your captives, show you mercy, and gather you again from all the peoples where Jehovah your God has scattered you.
 
@@ -36,6 +34,4 @@
 
 **18** I tell you today that you will certainly be destroyed. You will not live long in the land you are crossing the Jordan to take as your own.
 
-**19** I call heaven and earth as witnesses against you today that I have put life and death before you, the blessing and the curse. Choose life, so that you may live, you and your descendants,
-
-**20** by loving Jehovah your God, listening to his voice, and staying close to him, because he is your life, and through him you will live a long time in the land Jehovah promised, with an oath, to give your ancestors, Abraham, Isaac, and Jacob."
+**19** I call heaven and earth as witnesses against you today that I have put life and death before you, the blessing and the curse. Choose life, so that you may live, you and your descendants, **20** by loving Jehovah your God, listening to his voice, and staying close to him, because he is your life, and through him you will live a long time in the land Jehovah promised, with an oath, to give your ancestors, Abraham, Isaac, and Jacob."

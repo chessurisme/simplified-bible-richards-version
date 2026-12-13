@@ -4,9 +4,7 @@
 
 **2** When you are about to go into battle, the priest should come forward and speak to the people.
 
-**3** He should tell them, 'Listen, Israel, you are about to fight your enemies. Do not lose heart. Do not be afraid, terrified, or shaken because of them,
-
-**4** because Jehovah your God is marching with you, to fight for you against your enemies and to save you.'
+**3** He should tell them, 'Listen, Israel, you are about to fight your enemies. Do not lose heart. Do not be afraid, terrified, or shaken because of them, **4** because Jehovah your God is marching with you, to fight for you against your enemies and to save you.'
 
 **5** "The officers should also tell the people, 'Has anyone built a new house and not yet dedicated it? Let him go back home. Otherwise, he might die in battle and someone else will dedicate it.
 
@@ -32,9 +30,7 @@
 
 **16** But in the cities of these nearby nations, which Jehovah your God is giving you as your own, you must not let anything that breathes stay alive.
 
-**17** Instead, completely destroy them—the Hittites, the Amorites, the Canaanites, the Perizzites, the Hivites, and the Jebusites—just as Jehovah your God has commanded you,
-
-**18** so that they do not teach you to copy all the disgusting things they do for their gods, which would cause you to sin against Jehovah your God.
+**17** Instead, completely destroy them—the Hittites, the Amorites, the Canaanites, the Perizzites, the Hivites, and the Jebusites—just as Jehovah your God has commanded you, **18** so that they do not teach you to copy all the disgusting things they do for their gods, which would cause you to sin against Jehovah your God.
 
 **19** "If you surround a city for a long time, trying to capture it, do not destroy its trees by cutting them down with an ax. You may eat from them, but do not cut them down. Is a tree of the field a person, that you should attack it too?
 

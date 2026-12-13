@@ -1,10 +1,6 @@
 # **Deuteronomy 34**
 
-**1** Then Moses went up from the desert plains of Moab to Mount Nebo, to the top of Pisgah, facing Jericho. And Jehovah showed him all the land, from Gilead to Dan,
-
-**2** all of Naphtali, the land of Ephraim and Manasseh, and all the land of Judah, all the way to the western sea,
-
-**3** and the Negeb, and the plain area, the valley of Jericho, the city of palm trees, all the way to Zoar.
+**1** Then Moses went up from the desert plains of Moab to Mount Nebo, to the top of Pisgah, facing Jericho. And Jehovah showed him all the land, from Gilead to Dan, **2** all of Naphtali, the land of Ephraim and Manasseh, and all the land of Judah, all the way to the western sea, **3** and the Negeb, and the plain area, the valley of Jericho, the city of palm trees, all the way to Zoar.
 
 **4** Then Jehovah said to him: "This is the land I promised, with an oath, to Abraham, Isaac, and Jacob, saying, 'I will give it to your descendants.' I have let you see it with your own eyes, but you will not cross over into it."
 

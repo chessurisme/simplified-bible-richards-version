@@ -1,6 +1,5 @@
 # John 19
 
-
 **1** Pilate had Jesus whipped. **2** The soldiers made a crown out of thorny branches and put it on his head. They also put a purple robe on him. **3** They kept coming up to him and saying, "Hail, King of the Jews!" And they kept slapping him in the face.
 
 **4** Pilate went outside again and said to the crowd, "Look, I am bringing him out to you so you can see that I find nothing wrong with him." **5** So Jesus came outside, wearing the crown of thorns and the purple robe. Pilate said to them, "Look! The man!" **6** But when the chief priests and the guards saw him, they shouted, "Nail him to the stake! Nail him to the stake!" Pilate said, "You take him and put him to death, because I find nothing wrong with him." **7** The Jews answered, "We have a law, and by that law he should die, because he claimed to be God's son."

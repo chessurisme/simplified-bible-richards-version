@@ -1,4 +1,4 @@
-**1 Samuel 08**
+# **1 Samuel 08**
 
 **1** When Samuel became old, he made his sons judges over Israel. **2** His first son was named Joel, and his second son was named Abijah. They served as judges in Beersheba. **3** But his sons did not follow his good example. They wanted to get money in dishonest ways, took bribes, and made unfair judgments.
 

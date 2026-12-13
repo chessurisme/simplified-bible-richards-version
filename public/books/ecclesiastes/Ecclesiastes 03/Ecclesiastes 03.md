@@ -16,7 +16,7 @@
 
 **8** A time to love, and a time to hate. A time for war, and a time for peace.
 
-**9** What does a worker gain from all his effort? **10** I have seen the work that God has given people to keep them busy. 
+**9** What does a worker gain from all his effort? **10** I have seen the work that God has given people to keep them busy.
 
 **11** He has made everything beautiful in its own time. He has even put a sense of eternity in people's hearts, yet people can never fully understand the work God has done from beginning to end.
 
@@ -28,8 +28,8 @@
 
 **16** I also saw this under the sun: where justice should be, there was wickedness. Where righteousness should be, there was wickedness. **17** So I said to myself: "God will judge both the righteous and the wicked, because there is a time for every activity and every action."
 
-**18** I also thought to myself about people: God tests them and shows them that they are like animals. **19** Because people have the same outcome as animals—they all end up the same way. As one dies, so does the other. They all have the same breath of life. So people are not better than animals—everything is meaningless. 
+**18** I also thought to myself about people: God tests them and shows them that they are like animals. **19** Because people have the same outcome as animals—they all end up the same way. As one dies, so does the other. They all have the same breath of life. So people are not better than animals—everything is meaningless.
 
-**20** All go to the same place. They all come from the dust, and they all return to the dust. **21** Who really knows if a person's spirit goes upward, and if an animal's spirit goes down into the earth? 
+**20** All go to the same place. They all come from the dust, and they all return to the dust. **21** Who really knows if a person's spirit goes upward, and if an animal's spirit goes down into the earth?
 
 **22** And I saw that there is nothing better for a man than to find enjoyment in his work, because that is his reward. Because who can show him what will happen after he's gone?

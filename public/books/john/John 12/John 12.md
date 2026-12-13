@@ -1,6 +1,5 @@
 # John 12
 
-
 **1** Six days before the Passover, Jesus came to Bethany, where Lazarus lived. Lazarus was the man Jesus had raised from the dead. **2** They made an evening meal for Jesus there. Martha served the food, and Lazarus sat at the table with Jesus. **3** Mary took a pound of very expensive perfumed oil, called pure nard. She poured it on Jesus' feet and dried his feet with her hair. The whole house filled with the sweet smell of the oil.
 
 **4** But Judas Iscariot, one of Jesus' disciples (the one who would later betray him), said, **5** "Why wasn't this oil sold for 300 denarii and the money given to poor people?" **6** He did not say this because he cared about the poor. He said it because he was a thief. He kept the money box and used to steal from it. **7** Jesus said, "Leave her alone. Let her save this practice for the day I am buried. **8** You will always have poor people with you, but you will not always have me."

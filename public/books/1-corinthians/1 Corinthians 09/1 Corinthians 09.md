@@ -12,8 +12,8 @@
 
 **19** Even though I am free and belong to no one, I have made myself a slave to everyone, so that I can win as many people as possible. **20** To the Jews, I became like a Jew, to win the Jews. To those under the Law, I became like someone under the Law — even though I myself am not under the Law — to win those under the Law. **21** To those without the Law, I became like someone without the Law — although I am not free from God's law, since I am under the law of Christ — to win those without the Law. **22** To the weak, I became weak, to win the weak. I have become all things to all kinds of people, so that I might save some of them by every possible means. **23** I do all this for the sake of the good news, so that I can share in its blessings.
 
-**24** Do you not know that in a race, all the runners run, but only one gets the prize? Run in such a way that you win it. 
+**24** Do you not know that in a race, all the runners run, but only one gets the prize? Run in such a way that you win it.
 
-**25** Everyone who competes in a contest practices self-control in everything. They do it to win a crown that will not last, but we do it for a crown that lasts forever. **26** So then, I do not run without a clear goal. I do not fight like someone just punching at the air. 
+**25** Everyone who competes in a contest practices self-control in everything. They do it to win a crown that will not last, but we do it for a crown that lasts forever. **26** So then, I do not run without a clear goal. I do not fight like someone just punching at the air.
 
 **27** Instead, I strictly train my body and make it obey me, so that after preaching to others, I myself will not be rejected.

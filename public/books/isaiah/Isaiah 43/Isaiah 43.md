@@ -10,9 +10,7 @@
 
 **5** Do not be afraid, because I am with you. I will bring your offspring from the east, and I will gather you together from the west.
 
-**6** I will say to the north: 'Give them up!' And to the south: 'Do not hold them back. Bring my sons from far away and my daughters from the ends of the earth,
-
-**7** everyone who is called by my name, whom I created for my own glory, whom I formed and made.'
+**6** I will say to the north: 'Give them up!' And to the south: 'Do not hold them back. Bring my sons from far away and my daughters from the ends of the earth, **7** everyone who is called by my name, whom I created for my own glory, whom I formed and made.'
 
 **8** Bring out a people who are blind, even though they have eyes, and who are deaf, even though they have ears.
 

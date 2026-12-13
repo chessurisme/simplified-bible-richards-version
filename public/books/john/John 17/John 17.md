@@ -1,6 +1,5 @@
 # John 17
 
-
 **1** Jesus said these things. Then he looked up to heaven and said: “Father, the time has come. Give glory to your son, so your son can give glory to you. **2** You gave him power over all people, so he can give everlasting life to everyone you gave him. **3** And this is what everlasting life means: knowing you, the only true God, and knowing Jesus Christ, the one you sent. **4** I have brought you glory here on earth. I finished the work you gave me to do. **5** So now, Father, give me glory in your presence—the same glory I had with you before the world existed.
 
 **6** “I have made your name known to the men you gave me from the world. They belonged to you, and you gave them to me, and they have obeyed your word. **7** Now they know that everything you gave me comes from you. **8** I gave them the words you gave me, and they accepted them. They truly know that I came from you, and they believe that you sent me. **9** I am praying for them. I am not praying for the world, but for those you gave me, because they belong to you. **10** Everything that is mine is yours, and everything that is yours is mine, and I have received glory through them.

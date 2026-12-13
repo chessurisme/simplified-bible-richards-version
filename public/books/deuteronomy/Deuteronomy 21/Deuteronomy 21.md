@@ -28,17 +28,11 @@
 
 **14** But if you are not happy with her, let her go wherever she wants. You must not sell her for money or treat her badly, since you have already humbled her.
 
-**15** "If a man has two wives, and he loves one more than the other, and both have given him sons, but the firstborn belongs to the wife he loves less,
-
-**16** then when he gives his inheritance to his sons, he must not treat the son of the wife he loves more as the firstborn, ahead of the actual firstborn son, the son of the wife he loves less.
+**15** "If a man has two wives, and he loves one more than the other, and both have given him sons, but the firstborn belongs to the wife he loves less, **16** then when he gives his inheritance to his sons, he must not treat the son of the wife he loves more as the firstborn, ahead of the actual firstborn son, the son of the wife he loves less.
 
 **17** He must recognize the true firstborn, the son of the wife he loves less, by giving him a double share of everything he owns, because that son was the first sign of his father's strength. The rights of the firstborn belong to him.
 
-**18** "If a man has a son who is stubborn and rebellious, who does not obey his father or mother, and they have tried to correct him, but he refuses to listen,
-
-**19** his father and mother must take hold of him and bring him out to the elders at the gate of his city,
-
-**20** and say to the elders, 'This son of ours is stubborn and rebellious. He refuses to obey us. He eats and drinks too much.'
+**18** "If a man has a son who is stubborn and rebellious, who does not obey his father or mother, and they have tried to correct him, but he refuses to listen, **19** his father and mother must take hold of him and bring him out to the elders at the gate of his city, **20** and say to the elders, 'This son of ours is stubborn and rebellious. He refuses to obey us. He eats and drinks too much.'
 
 **21** Then all the men of the city must stone him to death. You must remove this evil from among you, and all Israel will hear about it and be afraid.
 

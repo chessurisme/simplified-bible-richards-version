@@ -1,6 +1,6 @@
 # Isaiah 09
 
-**1 **However, the darkness will not stay as bad as it was before, when the land of Zebulun and the land of Naphtali were treated with no respect. But later, God will bring honor to that same area — the road by the sea, the land near the Jordan, Galilee where many nations live.
+**1** However, the darkness will not stay as bad as it was before, when the land of Zebulun and the land of Naphtali were treated with no respect. But later, God will bring honor to that same area — the road by the sea, the land near the Jordan, Galilee where many nations live.
 
 **2** The people who were walking in darkness
 

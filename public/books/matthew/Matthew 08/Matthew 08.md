@@ -1,12 +1,12 @@
 # Matthew 08
 
-**1** After Jesus came down from the mountain, large crowds followed him. 
+**1** After Jesus came down from the mountain, large crowds followed him.
 
 **2** Then a man with leprosy came and did obeisance to him, saying, “Lord, if you want to, you can make me clean.” **3** Jesus reached out his hand and touched him, saying, “I want to. Be clean.” Right away his leprosy was healed. **4** Then Jesus told him, “Don't tell anyone about this. Instead, go show yourself to the priest, and offer the gift that Moses commanded, so that it will be proof to the people.”
 
-**5** When Jesus entered Capernaum, an army officer came to him and begged for help, **6** saying, “Sir, my servant is lying at home paralyzed and in terrible pain.” 
+**5** When Jesus entered Capernaum, an army officer came to him and begged for help, **6** saying, “Sir, my servant is lying at home paralyzed and in terrible pain.”
 
-**7** Jesus said to him, “I will go and heal him.” **8** The army officer answered, “Sir, I am not worthy to have you come into my house. Just say the word, and my servant will be healed. **9** I too am a man who has authority over me, and I have soldiers under me. I tell one, ‘Go,’ and he goes; I tell another, ‘Come,’ and he comes; I tell my servant, ‘Do this,’ and he does it.” 
+**7** Jesus said to him, “I will go and heal him.” **8** The army officer answered, “Sir, I am not worthy to have you come into my house. Just say the word, and my servant will be healed. **9** I too am a man who has authority over me, and I have soldiers under me. I tell one, ‘Go,’ and he goes; I tell another, ‘Come,’ and he comes; I tell my servant, ‘Do this,’ and he does it.”
 
 **10** When Jesus heard this, he was amazed and said to those following him, “I tell you the truth, I have not found faith this strong in anyone in Israel. **11** I tell you that many people will come from the east and the west and sit down at the table with Abraham, Isaac, and Jacob in the Kingdom of heaven. **12** But those who should have received the Kingdom will be thrown outside into the darkness. There they will weep and grind their teeth in pain.” **13** Then Jesus said to the army officer, “Go. It will happen just as you believed.” And the servant was healed at that very moment.
 

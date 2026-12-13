@@ -1,6 +1,6 @@
 # Mark 01
 
-**1** This is the beginning of the good news about Jesus Christ, the Son of God. **2** As the prophet Isaiah wrote: "Look! I am sending my messenger ahead of you, and he will prepare your way." **3** "A voice is calling out in the wilderness: 'Get the road ready for Jehovah! Make his paths straight.'" **4** John the Baptizer was in the wilderness. He taught people to be baptized because they were sorry for their sins, so their sins could be forgiven. 
+**1** This is the beginning of the good news about Jesus Christ, the Son of God. **2** As the prophet Isaiah wrote: "Look! I am sending my messenger ahead of you, and he will prepare your way." **3** "A voice is calling out in the wilderness: 'Get the road ready for Jehovah! Make his paths straight.'" **4** John the Baptizer was in the wilderness. He taught people to be baptized because they were sorry for their sins, so their sins could be forgiven.
 
 **5** People from all over Judea and Jerusalem went out to him. They openly admitted their sins, and John baptized them in the Jordan River. **6** John wore clothes made of camel's hair, with a leather belt around his waist. He ate locusts and wild honey. **7** He preached, "Someone stronger than me is coming after me. I am not even worthy to bend down and untie his sandals. **8** I baptized you with water, but he will baptize you with holy spirit."
 

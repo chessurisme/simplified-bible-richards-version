@@ -6,7 +6,7 @@
 
 **12** The next day, as they were leaving Bethany, Jesus felt hungry. **13** From far away, he saw a fig tree with leaves, and he went to see if it had any fruit. But when he got there, he found nothing but leaves, because it was not the season for figs. **14** So he said to the tree, "May no one ever eat fruit from you again." His disciples heard him say this.
 
-**15** They arrived in Jerusalem. Jesus went into the temple and began driving out those who were buying and selling there. He turned over the tables of the money changers and the benches of those selling doves, **16** and he would not let anyone carry things through the temple. **17** He taught them, saying, "Isn't it written, 'My house will be called a house of prayer for all nations'? But you have turned it into a hideout for robbers!" 
+**15** They arrived in Jerusalem. Jesus went into the temple and began driving out those who were buying and selling there. He turned over the tables of the money changers and the benches of those selling doves, **16** and he would not let anyone carry things through the temple. **17** He taught them, saying, "Isn't it written, 'My house will be called a house of prayer for all nations'? But you have turned it into a hideout for robbers!"
 
 **18** The chief priests and scribes heard this and began looking for a way to kill him. They were afraid of him, because the whole crowd was amazed at his teaching.
 

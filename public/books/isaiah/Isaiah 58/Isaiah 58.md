@@ -24,6 +24,4 @@
 
 **12** They will build up the old ruins because of you, and you will build again the foundations of past generations. You will be called the one who repairs the broken walls, the one who fixes roads so that people can live on them.
 
-**13** If you hold back from doing what you want on my holy day because of the Sabbath, and you call the Sabbath a great delight, a holy day of Jehovah, a day to be honored, and you honor it instead of doing what you want and speaking empty words,
-
-**14** then you will find your great delight in Jehovah. I will make you ride on the high places of the earth. I will make you eat from the inheritance of Jacob your forefather, because the mouth of Jehovah has spoken."
+**13** If you hold back from doing what you want on my holy day because of the Sabbath, and you call the Sabbath a great delight, a holy day of Jehovah, a day to be honored, and you honor it instead of doing what you want and speaking empty words, **14** then you will find your great delight in Jehovah. I will make you ride on the high places of the earth. I will make you eat from the inheritance of Jacob your forefather, because the mouth of Jehovah has spoken."

@@ -2,9 +2,7 @@
 
 **1** Rehoboam went to Shechem, because all Israel had come to Shechem to make him king.
 
-**2** Jeroboam the son of Nebat was still in Egypt. He had run away to Egypt because of King Solomon, and he was living there. As soon as he heard about this,
-
-**3** the people sent for him. Then Jeroboam and the whole congregation of Israel came to Rehoboam and said,
+**2** Jeroboam the son of Nebat was still in Egypt. He had run away to Egypt because of King Solomon, and he was living there. As soon as he heard about this, **3** the people sent for him. Then Jeroboam and the whole congregation of Israel came to Rehoboam and said,
 
 **4** "Your father made our work very hard. But if you make the hard service of your father easier and make the heavy load he put on us lighter, we will serve you."
 

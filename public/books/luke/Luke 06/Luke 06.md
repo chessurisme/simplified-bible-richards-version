@@ -1,6 +1,6 @@
 # Luke 06
 
-**1** One Sabbath day, Jesus was walking through some grainfields. His disciples were picking heads of grain, rubbing them in their hands, and eating them. 
+**1** One Sabbath day, Jesus was walking through some grainfields. His disciples were picking heads of grain, rubbing them in their hands, and eating them.
 
 **2** Some Pharisees said, "Why are you doing something that's not allowed on the Sabbath?" **3** Jesus answered, "Haven't you read what David did when he and his men were hungry? **4** He went into the house of God, took the bread that was offered to God, ate it, and gave some to his men too—even though only priests are allowed to eat that bread." **5** Then he said to them, "The Son of Man is Lord of the Sabbath."
 
@@ -28,7 +28,7 @@
 
 **26** "How sad when everyone speaks well of you, because that's how their ancestors treated the false prophets.
 
-**27** "But I say to you who are listening: keep loving your enemies, and keep doing good to those who hate you. 
+**27** "But I say to you who are listening: keep loving your enemies, and keep doing good to those who hate you.
 
 **28** Bless those who curse you, and pray for those who mistreat you. **29** If someone hits you on one cheek, let them hit the other one too. If someone takes your coat, don't stop them from taking your shirt either. **30** Give to everyone who asks you for something, and if someone takes what's yours, don't demand it back.
 
@@ -40,7 +40,7 @@
 
 **39** Then Jesus gave them this example: "Can a blind person lead another blind person? Won't they both fall into a hole? **40** A student is not greater than his teacher, but a student who is fully trained will become like his teacher. **41** Why do you look at the little piece of dust in your brother's eye but don't notice the big piece of wood in your own eye? **42** How can you say to your brother, 'Brother, let me take that piece of dust out of your eye,' when you can't even see the wood in your own eye? You're a hypocrite! First take the wood out of your own eye, and then you'll be able to see clearly to help your brother with the dust in his eye.
 
-**43** "A good tree doesn't produce bad fruit, and a bad tree doesn't produce good fruit. **44** You can tell a tree by its fruit. People don't pick figs from thornbushes, and they don't pick grapes from briers. 
+**43** "A good tree doesn't produce bad fruit, and a bad tree doesn't produce good fruit. **44** You can tell a tree by its fruit. People don't pick figs from thornbushes, and they don't pick grapes from briers.
 
 **45** A good person brings good things out of the good stored up in their heart, but an evil person brings evil things out of the evil stored up in their heart. Whatever fills a person's heart is what comes out of their mouth.
 

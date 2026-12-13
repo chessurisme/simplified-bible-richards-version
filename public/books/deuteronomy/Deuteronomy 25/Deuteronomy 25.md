@@ -20,9 +20,7 @@
 
 **10** After that, his family will be known in Israel as 'The family of the man whose sandal was removed.'
 
-**11** "If two men are fighting each other, and the wife of one of them steps in to protect her husband from the other man, and she reaches out and grabs him by his private parts,
-
-**12** you must cut off her hand. Do not feel sorry for her.
+**11** "If two men are fighting each other, and the wife of one of them steps in to protect her husband from the other man, and she reaches out and grabs him by his private parts, **12** you must cut off her hand. Do not feel sorry for her.
 
 **13** "Do not carry two different weights in your bag, one heavy and one light.
 

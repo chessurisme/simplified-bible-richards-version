@@ -1,6 +1,5 @@
 # John 02
 
-
 **1** On the third day, there was a wedding party in Cana, a town in Galilee. The mother of Jesus was there. **2** Jesus and his disciples were also invited to the wedding.
 
 **3** When the wine ran out, Jesus' mother said to him, "They have no more wine." **4** Jesus said to her, "Woman, why are you bringing this to me? My time has not come yet." **5** His mother said to the servants, "Do whatever he tells you to do." **6** There were six stone water jars nearby, used for the Jewish washing customs. Each jar could hold about 75 to 115 liters. **7** Jesus told the servants, "Fill the jars with water." So they filled them all the way to the top. **8** Then he said, "Now take some out and bring it to the man in charge of the feast." So they did. **9** The man in charge tasted the water that had now become wine. He did not know where it came from, but the servants who had poured the water knew. So he called the bridegroom over **10** and said to him, "Everyone else serves the good wine first, and then the cheaper wine after the guests have had a lot to drink. But you saved the best wine for now!" **11** This was the first sign Jesus performed, and it happened in Cana of Galilee. Through it, he showed his glory, and his disciples believed in him.

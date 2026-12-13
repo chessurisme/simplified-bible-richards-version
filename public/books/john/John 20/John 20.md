@@ -1,6 +1,5 @@
 # John 20
 
-
 **1** Very early on the first day of the week, while it was still dark, Mary Magdalene went to the tomb. She saw that the stone had been moved away from the entrance. **2** She ran to Simon Peter and to the other disciple, the one Jesus loved, and said, "They have taken the Lord out of the tomb, and we don't know where they put him."
 
 **3** Peter and the other disciple ran to the tomb. **4** They ran together, but the other disciple ran faster and got there first. **5** He bent down and looked in. He saw the strips of linen cloth lying there, but he did not go inside. **6** Then Simon Peter arrived and went straight into the tomb. He also saw the linen cloths lying there. **7** The cloth that had covered Jesus' head was not with the other cloths — it was folded up by itself. **8** Then the other disciple, who had arrived first, also went in. He saw this and believed. **9** They still did not understand from the Scriptures that Jesus had to rise from the dead. **10** So the disciples went back home.

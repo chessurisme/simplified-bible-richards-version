@@ -1,6 +1,5 @@
 # John 21
 
-
 **1** After this, Jesus showed himself again to the disciples at the Sea of Tiberias. This is how it happened. **2** Simon Peter, Thomas (called the Twin), Nathanael from Cana in Galilee, the sons of Zebedee, and two other disciples were together. **3** Simon Peter said, "I am going fishing." They said, "We will come with you." They went out and got in the boat, but they caught nothing that night.
 
 **4** Just as the sun was coming up, Jesus stood on the shore, but the disciples did not know it was Jesus. **5** Jesus said to them, "Children, do you have any food?" They answered, "No!" **6** He said, "Throw the net on the right side of the boat, and you will find some." So they threw it, and they could not pull it back in because there were so many fish. **7** Then the disciple whom Jesus loved said to Peter, "It is the Lord!" When Simon Peter heard it was the Lord, he put on his outer coat, since he had taken it off, and jumped into the sea. **8** The other disciples came in the small boat, pulling the net full of fish, since they were not far from shore, only about 300 feet away.

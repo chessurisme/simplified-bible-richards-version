@@ -4,9 +4,7 @@
 
 **2** "No child born from a forbidden relationship may join the congregation of Jehovah. Even down to the tenth generation, none of his descendants may join the congregation of Jehovah.
 
-**3** "No Ammonite or Moabite may join the congregation of Jehovah. Even down to the tenth generation, none of their descendants may ever join the congregation of Jehovah,
-
-**4** because they did not help you with food and water when you were traveling out of Egypt, and because they paid Balaam the son of Beor, from Pethor in Mesopotamia, to curse you.
+**3** "No Ammonite or Moabite may join the congregation of Jehovah. Even down to the tenth generation, none of their descendants may ever join the congregation of Jehovah, **4** because they did not help you with food and water when you were traveling out of Egypt, and because they paid Balaam the son of Beor, from Pethor in Mesopotamia, to curse you.
 
 **5** But Jehovah your God refused to listen to Balaam. Instead, Jehovah your God turned the curse into a blessing for you, because Jehovah your God loved you.
 

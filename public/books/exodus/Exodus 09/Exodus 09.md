@@ -1,4 +1,4 @@
-**Exodus 09**
+# **Exodus 09**
 
 **1** Jehovah said to Moses: “Go to Pharaoh and say, ‘This is what Jehovah, the God of the Hebrews, says: “Let my people go so they can worship me. **2** But if you refuse and keep holding them, **3** then Jehovah’s hand will strike your livestock in the field—your horses, donkeys, camels, cattle, and sheep—with a terrible plague. **4** Jehovah will make a clear difference between the livestock of Israel and the livestock of Egypt, and nothing belonging to the Israelites will die.”’” **5** Jehovah set a time for this, saying: “Tomorrow Jehovah will do this in the land.”
 

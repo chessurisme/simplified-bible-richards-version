@@ -10,9 +10,7 @@
 
 **5** Just as a young man marries a young woman who has never been with a man, your sons will marry you. As a bridegroom is happy over his bride, your God will be happy over you.
 
-**6** On your walls, O Jerusalem, I have put watchmen. All day long and all night long, they should never be silent. You who remind others of Jehovah, do not rest,
-
-**7** and do not give him any rest until he sets Jerusalem firmly in place, yes, until he makes her the praise of the earth."
+**6** On your walls, O Jerusalem, I have put watchmen. All day long and all night long, they should never be silent. You who remind others of Jehovah, do not rest, **7** and do not give him any rest until he sets Jerusalem firmly in place, yes, until he makes her the praise of the earth."
 
 **8** Jehovah has made a promise with his right hand and with his strong arm: "I will no longer give your grain as food to your enemies, and foreigners will not drink your new wine, for which you worked so hard.
 

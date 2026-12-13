@@ -32,9 +32,7 @@
 
 **16** I heard this, and I trembled inside. My lips quivered at the sound. My bones felt weak, and my legs shook under me. But I will quietly wait for the day of trouble, because it is coming upon the people who are attacking us.
 
-**17** Even if the fig tree does not bloom, and there is no fruit on the grapevines; even if the olive crop fails, and the fields produce no food; even if the flock disappears from the pen, and there are no cattle in the stalls —
-
-**18** even then, I will be joyful in Jehovah. I will rejoice in the God who saves me.
+**17** Even if the fig tree does not bloom, and there is no fruit on the grapevines; even if the olive crop fails, and the fields produce no food; even if the flock disappears from the pen, and there are no cattle in the stalls — **18** even then, I will be joyful in Jehovah. I will rejoice in the God who saves me.
 
 **19** The Sovereign Lord Jehovah is my strength. He will make my feet like the feet of a deer, and he will help me walk on the high places.
 

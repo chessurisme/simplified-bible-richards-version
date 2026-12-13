@@ -96,9 +96,7 @@
 
 **48** So Jehovah will send your enemies against you, and you will serve them while hungry, thirsty, poorly dressed, and lacking everything. He will put an iron yoke on your neck until he has destroyed you.
 
-**49** "Jehovah will bring against you a nation from far away, from the ends of the earth, swooping down like an eagle—a nation whose language you will not understand,
-
-**50** a fierce-looking nation that will show no respect for the old or mercy for the young.
+**49** "Jehovah will bring against you a nation from far away, from the ends of the earth, swooping down like an eagle—a nation whose language you will not understand, **50** a fierce-looking nation that will show no respect for the old or mercy for the young.
 
 **51** They will eat the young of your livestock and the crops of your ground until you are destroyed. They will leave you no grain, new wine, oil, cattle, or sheep, until they have wiped you out.
 
@@ -110,9 +108,7 @@
 
 **55** and he will not share with them any of the flesh of his children that he is eating, because he has nothing else left, due to the terrible siege and suffering your enemy brings on your cities.
 
-**56** And the most gentle and caring woman among you, so delicate she would not even set her foot on the bare ground, will show no pity to her beloved husband, her son, or her daughter,
-
-**57** and will secretly eat even the afterbirth and the babies she gives birth to, because of the terrible siege and suffering your enemy brings on your cities.
+**56** And the most gentle and caring woman among you, so delicate she would not even set her foot on the bare ground, will show no pity to her beloved husband, her son, or her daughter, **57** and will secretly eat even the afterbirth and the babies she gives birth to, because of the terrible siege and suffering your enemy brings on your cities.
 
 **58** "If you do not carefully obey all the words of this Law written in this book, and do not respect this glorious and awe-inspiring name, Jehovah your God,
 

@@ -14,7 +14,7 @@
 
 **16** “This is what Jehovah says about the king sitting on David's throne and about all the people living in this city, your brothers who did not go into exile with you: **17** ‘This is what Jehovah of armies says: “I am sending the sword, hunger, and disease against them. I will make them like rotten figs, too bad to eat.”’
 
-**18** “‘I will chase them with the sword, hunger, and disease. I will make them something that shocks all the kingdoms of the earth—something people curse, something people are amazed at, something people mock, and something people are ashamed of, in all the nations where I scatter them. **19** This is because they did not listen to my words, which I sent to them again and again through my servants the prophets,’ declares Jehovah. 
+**18** “‘I will chase them with the sword, hunger, and disease. I will make them something that shocks all the kingdoms of the earth—something people curse, something people are amazed at, something people mock, and something people are ashamed of, in all the nations where I scatter them. **19** This is because they did not listen to my words, which I sent to them again and again through my servants the prophets,’ declares Jehovah.
 
 ‘But you would not listen,’ declares Jehovah.
 

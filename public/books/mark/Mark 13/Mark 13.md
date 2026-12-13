@@ -6,7 +6,7 @@
 
 **8** "Nation will fight against nation, and kingdom against kingdom. There will be earthquakes in many places, and there will be famines. These are just the beginning of troubles.
 
-**9** "Watch out for yourselves. People will hand you over to local courts, and you will be beaten in synagogues. You will be brought before governors and kings because of me, as a witness to them. 
+**9** "Watch out for yourselves. People will hand you over to local courts, and you will be beaten in synagogues. You will be brought before governors and kings because of me, as a witness to them.
 
 **10** But first, the good news must be preached to all nations. **11** When they arrest you and hand you over, don't worry ahead of time about what to say. Just say whatever you are given to say at that time, because it will not really be you speaking, but the holy spirit. **12** Brother will hand over brother to be killed, and a father will hand over his child. Children will turn against their parents and have them put to death. **13** Everyone will hate you because of me. But whoever remains faithful until the end will be saved.
 
@@ -18,6 +18,6 @@
 
 **28** "Now learn this lesson from the fig tree: As soon as its branches become soft and it grows leaves, you know summer is near. **29** In the same way, when you see these things happening, you will know that he is near, right at the door. **30** Truly I tell you, this generation will not pass away until all these things happen. **31** Heaven and earth will pass away, but my words will never pass away.
 
-**32** "But no one knows the day or the hour, not even the angels in heaven, not even the Son—only the Father knows. 
+**32** "But no one knows the day or the hour, not even the angels in heaven, not even the Son—only the Father knows.
 
 **33** Stay alert! Keep watching, because you do not know when the time will come. **34** It is like a man who went on a trip. He left his house and gave his servants authority, giving each one a job to do, and told the doorman to keep watch. **35** So keep watching, because you don't know when the owner of the house will come back—it might be in the evening, at midnight, before dawn, or in the early morning. **36** If he comes suddenly, don't let him find you sleeping. **37** What I say to you, I say to everyone: Keep watching!"

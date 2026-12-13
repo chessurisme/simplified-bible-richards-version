@@ -1,6 +1,5 @@
 # Genesis 01
 
-
 **1** In the beginning, God made the heavens and the earth.
 
 **2** The earth had no shape and was empty. It was dark over the deep waters. God's active force was moving over the waters.
@@ -17,7 +16,7 @@
 
 **24** God said, "Let the earth produce living creatures, each of their own kind — farm animals, small crawling animals, and wild animals." And it happened. **25** God made the wild animals, the farm animals, and all the small crawling animals of the ground, each of their own kind. God saw that this was good.
 
-**26** Then God said, "Let us make man in our image, like us, and let them rule over the fish of the sea, the birds of the sky, the farm animals, and all the earth, and every small animal that crawls on the ground." 
+**26** Then God said, "Let us make man in our image, like us, and let them rule over the fish of the sea, the birds of the sky, the farm animals, and all the earth, and every small animal that crawls on the ground."
 
 **27** So God created man in his own image. He made him in the image of God. He made them male and female. **28** God blessed them and said, "Have many children, fill the earth and take care of it. Rule over the fish of the sea, the birds of the sky, and every living creature that moves on the earth."
 

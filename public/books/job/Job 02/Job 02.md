@@ -4,9 +4,9 @@
 
 **2** Jehovah asked Satan, "Where have you come from?" Satan answered, "I've been going around the earth, walking through it." **3** Jehovah said to Satan, "Have you noticed my servant Job? No one on earth is like him. He is honest and good, he respects God, and he stays away from evil. He is still staying true to his good character, even though you tried to turn me against him to destroy him for no good reason." **4** But Satan answered, "Skin for skin! A man will give up everything he owns to save his life. **5** But just try it — reach out and strike his own body, his bones and flesh, and he will curse you right to your face!"
 
-**6** Jehovah said to Satan, "Very well. He is now in your power. But do not kill him." 
+**6** Jehovah said to Satan, "Very well. He is now in your power. But do not kill him."
 
-**7** So Satan left Jehovah's presence and struck Job with painful sores from the bottom of his feet to the top of his head. 
+**7** So Satan left Jehovah's presence and struck Job with painful sores from the bottom of his feet to the top of his head.
 
 **8** Job took a broken piece of pottery to scratch himself, and he sat down among the ashes.
 

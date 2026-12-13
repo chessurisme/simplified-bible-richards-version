@@ -1,5 +1,5 @@
 # Mark 16
 
-**1** When the Sabbath was over, Mary Magdalene, Mary the mother of James, and Salome bought spices so they could go and put them on Jesus' body. **2** Very early on the first day of the week, right after sunrise, they went to the tomb. 
+**1** When the Sabbath was over, Mary Magdalene, Mary the mother of James, and Salome bought spices so they could go and put them on Jesus' body. **2** Very early on the first day of the week, right after sunrise, they went to the tomb.
 
 **3** They were saying to each other, "Who will roll the stone away from the entrance of the tomb for us?" **4** But when they looked up, they saw that the stone had already been rolled away, even though it was very large. **5** When they went into the tomb, they saw a young man sitting on the right side, dressed in a white robe, and they were shocked. **6** He said to them, "Don't be shocked. You are looking for Jesus of Nazareth, who was executed on the stake. He has been raised up! He is not here. Look, here is the place where they laid him. **7** Now go and tell his disciples, and Peter, 'He is going ahead of you to Galilee. You will see him there, just as he told you.'" **8** So they went out and ran from the tomb, trembling and overwhelmed. They said nothing to anyone, because they were afraid.

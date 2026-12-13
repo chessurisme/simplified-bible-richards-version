@@ -2,9 +2,7 @@
 
 **1** These are the words of the covenant Jehovah commanded Moses to make with the people of Israel in the land of Moab, in addition to the covenant he made with them at Horeb.
 
-**2** Moses called all Israel together and said to them: "You have seen with your own eyes everything Jehovah did to Pharaoh, all his officials, and his whole land, in Egypt—
-
-**3** the great judgments, signs, and miracles you saw.
+**2** Moses called all Israel together and said to them: "You have seen with your own eyes everything Jehovah did to Pharaoh, all his officials, and his whole land, in Egypt— **3** the great judgments, signs, and miracles you saw.
 
 **4** But Jehovah has not given you a heart that understands, eyes that see, or ears that hear, right up to this day.
 
@@ -18,9 +16,7 @@
 
 **9** So keep the words of this covenant and obey them, so that everything you do will turn out well.
 
-**10** "All of you are standing here today before Jehovah your God—the heads of your tribes, your elders, your officers, every man of Israel,
-
-**11** your children, your wives, and the foreigner living among you in your camp, from the one who cuts your wood to the one who draws your water.
+**10** "All of you are standing here today before Jehovah your God—the heads of your tribes, your elders, your officers, every man of Israel, **11** your children, your wives, and the foreigner living among you in your camp, from the one who cuts your wood to the one who draws your water.
 
 **12** You are here to enter into the covenant of Jehovah your God, and his oath, which Jehovah your God is making with you today,
 
@@ -42,11 +38,7 @@
 
 **21** Jehovah will single him out from all the tribes of Israel for disaster, according to the whole curse of the covenant written in this book of the Law.
 
-**22** "When your descendants in the future, and the foreigner from a distant land, see the plagues and sicknesses Jehovah has brought on the land—
-
-**23** sulfur, salt, and burning, so that nothing can be planted or grow, not even a single plant, just like the destruction of Sodom and Gomorrah, Admah and Zeboiim, which Jehovah destroyed in his anger and fury—
-
-**24** they and all the nations will ask, 'Why did Jehovah do this to this land? Why this great, burning anger?'
+**22** "When your descendants in the future, and the foreigner from a distant land, see the plagues and sicknesses Jehovah has brought on the land— **23** sulfur, salt, and burning, so that nothing can be planted or grow, not even a single plant, just like the destruction of Sodom and Gomorrah, Admah and Zeboiim, which Jehovah destroyed in his anger and fury— **24** they and all the nations will ask, 'Why did Jehovah do this to this land? Why this great, burning anger?'
 
 **25** Then people will say, 'It is because they abandoned the covenant of Jehovah, the God of their ancestors, which he made with them when he brought them out of Egypt.
 

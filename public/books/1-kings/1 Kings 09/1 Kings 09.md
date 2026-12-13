@@ -6,13 +6,9 @@
 
 **3** Jehovah said to him, "I have heard your prayer and your request for favor that you made before me. I have made this house that you built holy by putting my name there forever. My eyes and my heart will always be there.
 
-**4** As for you, if you walk before me as your father David did, with a whole heart and with honesty, by doing everything I have commanded you, and if you obey my rules and my judgments,
+**4** As for you, if you walk before me as your father David did, with a whole heart and with honesty, by doing everything I have commanded you, and if you obey my rules and my judgments, **5** then I will make the throne of your kingdom over Israel firm forever, just as I promised your father David when I said, 'There will always be a man from your family sitting on the throne of Israel.'
 
-**5** then I will make the throne of your kingdom over Israel firm forever, just as I promised your father David when I said, 'There will always be a man from your family sitting on the throne of Israel.'
-
-**6** But if you and your sons turn away from following me, and you do not keep my commandments and my laws that I have given you, and you go and serve other gods and bow down to them,
-
-**7** then I will cut Israel off from the land that I have given them. The house that I made holy for my name, I will throw out of my sight. Israel will become something people laugh at and a joke among all the peoples.
+**6** But if you and your sons turn away from following me, and you do not keep my commandments and my laws that I have given you, and you go and serve other gods and bow down to them, **7** then I will cut Israel off from the land that I have given them. The house that I made holy for my name, I will throw out of my sight. Israel will become something people laugh at and a joke among all the peoples.
 
 **8** And this house will become piles of ruins. Everyone who passes by it will be shocked. They will whistle and say, 'Why did Jehovah do this to this land and this house?'
 

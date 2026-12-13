@@ -22,9 +22,7 @@ And David his tens of thousands."
 
 **9** From that day on, Saul always looked at David with suspicion.
 
-**10** The next day, a bad spirit from God took hold of Saul, and he began to act wildly inside the house, while David was playing the harp as he usually did. Saul had a spear in his hand,
-
-**11** and he threw the spear, thinking, "I will pin David to the wall!" But David got away from him, not just once but twice.
+**10** The next day, a bad spirit from God took hold of Saul, and he began to act wildly inside the house, while David was playing the harp as he usually did. Saul had a spear in his hand, **11** and he threw the spear, thinking, "I will pin David to the wall!" But David got away from him, not just once but twice.
 
 **12** Then Saul became afraid of David, because Jehovah was with David but had left Saul.
 

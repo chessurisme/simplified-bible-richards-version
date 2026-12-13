@@ -60,6 +60,4 @@
 
 **30** These mountains are on the other side of the Jordan, toward the west, in the land of the Canaanites who live in the Arabah, across from Gilgal, near the big trees of Moreh.
 
-**31** For you are about to cross the Jordan to enter and take possession of the land Jehovah your God is giving you. When you take it and live in it,
-
-**32** you must be careful to carry out all the rules and decisions I am putting before you today.
+**31** For you are about to cross the Jordan to enter and take possession of the land Jehovah your God is giving you. When you take it and live in it, **32** you must be careful to carry out all the rules and decisions I am putting before you today.

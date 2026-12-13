@@ -1,12 +1,12 @@
 # Ecclesiastes 12
 
-**1** So remember your Grand Creator while you're young—before the hard days come, and the years arrive when you say, "I get no pleasure from them anymore." 
+**1** So remember your Grand Creator while you're young—before the hard days come, and the years arrive when you say, "I get no pleasure from them anymore."
 
-**2** Remember him before the sun, the light, the moon, and the stars grow dark, and the clouds come back after the rain. 
+**2** Remember him before the sun, the light, the moon, and the stars grow dark, and the clouds come back after the rain.
 
-**3** This happens on the day when the guards of the house shake, and the strong men bend over, and the women stop grinding grain because there are too few of them, and the women looking out the windows can't see well anymore. 
+**3** This happens on the day when the guards of the house shake, and the strong men bend over, and the women stop grinding grain because there are too few of them, and the women looking out the windows can't see well anymore.
 
-**4** The doors to the street are shut, the sound of the grinding mill gets quiet, a person wakes up at the sound of a bird, and all the singing grows faint. **5** Also, a person becomes afraid of heights, and there is danger in the streets. The almond tree blooms, the grasshopper drags itself along, and the caper berry bursts open—because a person is walking toward his eternal home, and mourners walk around in the street. **6** Remember him before the silver cord is cut, the golden bowl is broken, the jar at the spring is shattered, and the wheel at the well is crushed. 
+**4** The doors to the street are shut, the sound of the grinding mill gets quiet, a person wakes up at the sound of a bird, and all the singing grows faint. **5** Also, a person becomes afraid of heights, and there is danger in the streets. The almond tree blooms, the grasshopper drags itself along, and the caper berry bursts open—because a person is walking toward his eternal home, and mourners walk around in the street. **6** Remember him before the silver cord is cut, the golden bowl is broken, the jar at the spring is shattered, and the wheel at the well is crushed.
 
 **7** Then the dust returns to the earth, just as it was, and the spirit returns to the true God who gave it.
 

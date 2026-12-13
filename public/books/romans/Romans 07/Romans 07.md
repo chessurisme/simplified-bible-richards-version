@@ -1,6 +1,6 @@
 # Romans 07
 
-**1** Brothers, don't you know—I'm speaking to people who know about law—that the Law only has power over a person while that person is alive? **2** For example, a married woman is bound by law to her husband as long as he is alive. But if her husband dies, she is released from that law about her husband. 
+**1** Brothers, don't you know—I'm speaking to people who know about law—that the Law only has power over a person while that person is alive? **2** For example, a married woman is bound by law to her husband as long as he is alive. But if her husband dies, she is released from that law about her husband.
 
 **3** So while her husband is alive, she would be called an adulteress if she belonged to another man. But if her husband dies, she is free from that law, and she would not be an adulteress if she belonged to another man.
 

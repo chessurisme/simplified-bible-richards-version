@@ -1,6 +1,5 @@
 # John 14
 
-
 **1** Jesus said, “Don’t let your hearts be troubled. Trust in Jehovah, and trust in me too. **2** My Father’s house has many rooms. If there were not enough room, I would have told you. I am going to prepare a place for you. **3** After I go and prepare a place, I will come back and take you to be with me, so that you will be where I am. **4** You already know the way to the place I am going.”
 
 **5** Thomas said, “Lord, we don’t know where you are going. So how can we know the way?”

@@ -12,11 +12,7 @@
 
 **6** "So you must keep the commandments of Jehovah your God by walking in his ways and by respecting him.
 
-**7** For Jehovah your God is bringing you into a good land—a land with streams of water, springs, and fountains flowing in the valleys and the mountains,
-
-**8** a land of wheat and barley, grapevines, fig trees, and pomegranates, a land of olive oil and honey,
-
-**9** a land where you will never run short of food and will lack nothing, a land where the rocks contain iron and where you can mine copper from the mountains.
+**7** For Jehovah your God is bringing you into a good land—a land with streams of water, springs, and fountains flowing in the valleys and the mountains, **8** a land of wheat and barley, grapevines, fig trees, and pomegranates, a land of olive oil and honey, **9** a land where you will never run short of food and will lack nothing, a land where the rocks contain iron and where you can mine copper from the mountains.
 
 **10** "When you have eaten and are full, you must praise Jehovah your God for the good land he has given you.
 
@@ -26,11 +22,7 @@
 
 **13** when your herds and flocks grow larger, your silver and gold increase, and you have plenty of everything,
 
-**14** do not let your heart become proud and make you forget Jehovah your God, who brought you out of Egypt, out of the place where you were slaves,
-
-**15** who led you through that huge and frightening wilderness, with poisonous snakes and scorpions, and dry ground with no water. He made water flow out of solid rock for you,
-
-**16** and fed you with manna in the wilderness, which your ancestors had never known, in order to humble you and test you, so that things would go well for you later on.
+**14** do not let your heart become proud and make you forget Jehovah your God, who brought you out of Egypt, out of the place where you were slaves, **15** who led you through that huge and frightening wilderness, with poisonous snakes and scorpions, and dry ground with no water. He made water flow out of solid rock for you, **16** and fed you with manna in the wilderness, which your ancestors had never known, in order to humble you and test you, so that things would go well for you later on.
 
 **17** If you say in your heart, 'My own power and the strength of my own hands made me wealthy,'
 

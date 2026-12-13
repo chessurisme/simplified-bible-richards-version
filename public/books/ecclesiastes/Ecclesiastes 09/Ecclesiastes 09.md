@@ -4,7 +4,7 @@
 
 **4** There is hope for anyone still alive, because a living dog is better off than a dead lion. **5** The living know they will die, but the dead know nothing at all. They have no more reward, because they are completely forgotten. **6** Also, their love, their hate, and their jealousy have already ended. They no longer have any part in anything done under the sun.
 
-**7** Go, eat your food with joy, and drink your wine with a cheerful heart, because God is already pleased with what you do. 
+**7** Go, eat your food with joy, and drink your wine with a cheerful heart, because God is already pleased with what you do.
 
 **8** Let your clothes always be clean and white. Don't forget to put oil on your head. **9** Enjoy life with the wife you love, all the days of your short life that God has given you under the sun—all your short days—because that is your share in life and in the hard work you do under the sun. **10** Whatever you find to do, do it with all your strength, because there is no work, no planning, no knowledge, and no wisdom in the Grave, where you are going.
 

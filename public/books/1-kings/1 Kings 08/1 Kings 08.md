@@ -38,13 +38,9 @@
 
 **19** But you will not build the house. Your own son who will be born to you is the one who will build the house for my name.'
 
-**20** Jehovah has done what he promised. I have taken the place of my father David, and I sit on the throne of Israel, just as Jehovah promised. I have also built the house for the name of Jehovah the God of Israel,
+**20** Jehovah has done what he promised. I have taken the place of my father David, and I sit on the throne of Israel, just as Jehovah promised. I have also built the house for the name of Jehovah the God of Israel, **21** and I have made a place there for the Ark. It holds the covenant that Jehovah made with our forefathers when he was bringing them out of the land of Egypt."
 
-**21** and I have made a place there for the Ark. It holds the covenant that Jehovah made with our forefathers when he was bringing them out of the land of Egypt."
-
-**22** Then Solomon stood before the altar of Jehovah in front of the whole congregation of Israel. He spread his hands out toward the heavens,
-
-**23** and he said, "O Jehovah the God of Israel, there is no God like you in the heavens above or on the earth below. You keep your covenant and show loyal love to your servants who walk before you with all their heart.
+**22** Then Solomon stood before the altar of Jehovah in front of the whole congregation of Israel. He spread his hands out toward the heavens, **23** and he said, "O Jehovah the God of Israel, there is no God like you in the heavens above or on the earth below. You keep your covenant and show loyal love to your servants who walk before you with all their heart.
 
 **24** You have kept the promise that you made to your servant David my father. You made the promise with your own mouth, and today you have made it come true with your own hand.
 
@@ -74,9 +70,7 @@
 
 **37** "Suppose there is a famine in the land, or a disease that spreads, a burning heat that dries up the crops, mildew, swarming locusts, or locusts that eat everything. Or suppose their enemy surrounds any of the cities of the land to attack it. Or suppose any other kind of plague or sickness comes.
 
-**38** Whatever prayer or request for favor is made by any man or by all your people Israel, when they spread out their hands toward this house (because each one knows the pain in his own heart),
-
-**39** then may you hear from the heavens, your home, and forgive and act. May you reward each one according to all his ways, because you know his heart. You alone truly know every human heart.
+**38** Whatever prayer or request for favor is made by any man or by all your people Israel, when they spread out their hands toward this house (because each one knows the pain in his own heart), **39** then may you hear from the heavens, your home, and forgive and act. May you reward each one according to all his ways, because you know his heart. You alone truly know every human heart.
 
 **40** Then they will fear you all the days that they live on the land that you gave to our forefathers.
 
@@ -116,9 +110,7 @@
 
 **58** May he turn our hearts toward him, so that we walk in all his ways and keep his commandments, his rules, and his judgments, which he commanded our forefathers to obey.
 
-**59** May these words of mine, with which I have asked Jehovah for favor, be near to Jehovah our God day and night. May he carry out justice for his servant and for his people Israel as each day needs,
-
-**60** so that all the peoples of the earth will know that Jehovah is the true God. There is no other!
+**59** May these words of mine, with which I have asked Jehovah for favor, be near to Jehovah our God day and night. May he carry out justice for his servant and for his people Israel as each day needs, **60** so that all the peoples of the earth will know that Jehovah is the true God. There is no other!
 
 **61** So let your heart be fully devoted to Jehovah our God, by walking in his rules and keeping his commandments, as you do today."
 

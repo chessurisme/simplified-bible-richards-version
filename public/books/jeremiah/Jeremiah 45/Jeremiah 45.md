@@ -1,6 +1,6 @@
 # **Jeremiah 45**
 
-**1 **This is the message that Jeremiah the prophet gave to Baruch, the son of Neriah. Baruch wrote these words in a book while Jeremiah spoke them. This happened in the fourth year of Jehoiakim, the son of Josiah, the king of Judah.
+**1** This is the message that Jeremiah the prophet gave to Baruch, the son of Neriah. Baruch wrote these words in a book while Jeremiah spoke them. This happened in the fourth year of Jehoiakim, the son of Josiah, the king of Judah.
 
 **2** "Jehovah, the God of Israel, says this about you, Baruch. **3** You have said: 'How terrible this is for me! Jehovah has added sadness to my pain! I am tired from all my crying and sighing, and I cannot find a place to rest.'"
 

@@ -1,4 +1,5 @@
 # **Psalm 046**
+
 To the director. Of the sons of Korah. According to the Alamoth style. A song.
 
 **1** God is our safe place and our strength,

@@ -18,9 +18,7 @@
 
 **9** "When you enter the land Jehovah your God is giving you, do not learn to copy the disgusting practices of those nations.
 
-**10** No one among you should make his son or daughter pass through fire, or practice divination, or do magic, or look for omens, or practice sorcery,
-
-**11** or cast spells on others, or talk to spirit mediums or fortune-tellers, or try to talk to the dead.
+**10** No one among you should make his son or daughter pass through fire, or practice divination, or do magic, or look for omens, or practice sorcery, **11** or cast spells on others, or talk to spirit mediums or fortune-tellers, or try to talk to the dead.
 
 **12** Anyone who does these things is disgusting to Jehovah, and it is because of these disgusting practices that Jehovah your God is driving these nations out ahead of you.
 

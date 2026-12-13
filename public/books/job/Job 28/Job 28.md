@@ -1,6 +1,6 @@
 # **Job 28**
 
-"**1** There is a place where silver is dug out,
+**1** "There is a place where silver is dug out,
 
 And a place where gold is cleaned and made pure.
 

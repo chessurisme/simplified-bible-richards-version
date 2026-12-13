@@ -16,11 +16,11 @@
 
 **21** Enoch lived 65 years and then had a son named Methuselah. **22** After Methuselah was born, Enoch kept living close to the true God for 300 more years. He had more sons and daughters. **23** Enoch lived 365 years in all. **24** Enoch kept living close to the true God. Then one day he was gone, because God took him away.
 
-**25** Methuselah lived 187 years and then had a son named Lamech. **26** After Lamech was born, Methuselah lived 782 more years. He had more sons and daughters. 
+**25** Methuselah lived 187 years and then had a son named Lamech. **26** After Lamech was born, Methuselah lived 782 more years. He had more sons and daughters.
 
 **27** Methuselah lived 969 years in all, and then he died.
 
-**28** Lamech lived 182 years and then had a son. **29** He named him Noah, saying, "This son will comfort us in our hard work, in the painful labor of our hands, caused by the ground that Jehovah has cursed." **30** After Noah was born, Lamech lived 595 more years. He had more sons and daughters. 
+**28** Lamech lived 182 years and then had a son. **29** He named him Noah, saying, "This son will comfort us in our hard work, in the painful labor of our hands, caused by the ground that Jehovah has cursed." **30** After Noah was born, Lamech lived 595 more years. He had more sons and daughters.
 
 **31** Lamech lived 777 years in all, and then he died.
 

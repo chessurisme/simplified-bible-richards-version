@@ -1,6 +1,5 @@
 # John 06
 
-
 **1** After this, Jesus crossed to the other side of the Sea of Galilee (also called the Sea of Tiberias). **2** A large crowd kept following him because they saw the miracles he did in healing sick people. **3** So Jesus went up on a mountain and sat down there with his disciples. **4** The Jewish Passover festival was coming soon. **5** When Jesus looked up and saw a large crowd coming toward him, he said to Philip, "Where can we buy bread for all these people to eat?" **6** He was only testing Philip, because he already knew what he was going to do. **7** Philip answered, "Even 200 denarii worth of bread would not be enough for everyone to get even a little bit!" **8** One of his disciples, Andrew (Simon Peter's brother), said to him, **9** "Here is a boy who has five barley loaves and two small fish. But what good is that for so many people?"
 
 **10** Jesus said, "Have everyone sit down." There was lots of grass there, so the men sat down — about 5,000 of them. **11** Jesus took the loaves, gave thanks, and handed out the bread to everyone sitting there. He did the same with the fish, and everyone had as much as they wanted. **12** When they were full, Jesus told his disciples, "Gather up the leftover pieces so nothing is wasted." **13** So they gathered them up and filled 12 baskets with pieces left over from the five barley loaves.

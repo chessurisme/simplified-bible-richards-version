@@ -1,6 +1,6 @@
 # **Psalm 111**
 
-**1 **Praise Jah! I will praise Jehovah with all my heart
+**1** Praise Jah! I will praise Jehovah with all my heart
 
 In the group of upright ones and in the congregation.
 

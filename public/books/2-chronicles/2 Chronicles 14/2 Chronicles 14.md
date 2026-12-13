@@ -1,4 +1,5 @@
 # **2 Chronicles 14**
+
 **1** Abijah died and was laid to rest with his forefathers. They buried him in the City of David, and his son Asa became king in his place. In his days the land had peace for ten years.
 
 **2** Asa did what was good and right in the eyes of Jehovah his God. **3** He took away the foreign altars and the high places. He broke the sacred pillars into pieces and cut down the sacred poles. **4** He also told Judah to look for Jehovah, the God of their forefathers, and to obey the Law and the commandment. **5** So he took away the high places and the incense stands from all the cities of Judah. Under him, the kingdom stayed peaceful. **6** He built strong cities in Judah, because the land had no trouble. There was no war against him during these years, because Jehovah gave him peace. **7** He said to Judah: "Let us build these cities. Let us put walls and towers around them, and gates and bars. The land is still ours, because we have looked for Jehovah our God. We have looked for him, and he has given us peace on every side." So their building work went well.

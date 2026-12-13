@@ -1,6 +1,5 @@
 # Jeremiah 31
 
-
 **1** Jehovah says, “At that time, I will be the God of all the families of Israel, and they will be my people.”
 
 **2** Jehovah says: “The people who survived the war found kindness in the desert, when Israel was walking toward his resting place.”
@@ -45,9 +44,9 @@
 
 **22** “How long will you keep wavering, unfaithful daughter? For Jehovah has created something new on the earth: a woman will eagerly go after a man.”
 
-**23** Jehovah of armies, the God of Israel, says this: “They will again say these words in the land of Judah and in its cities, when I bring back their captives: ‘May Jehovah bless you, righteous home, holy mountain.’ 
+**23** Jehovah of armies, the God of Israel, says this: “They will again say these words in the land of Judah and in its cities, when I bring back their captives: ‘May Jehovah bless you, righteous home, holy mountain.’
 
-**24** And in it, Judah and all its cities will live together — farmers and shepherds. 
+**24** And in it, Judah and all its cities will live together — farmers and shepherds.
 
 **25** For I will refresh the tired person and fill up everyone who is weak.”
 
@@ -69,6 +68,6 @@
 
 **37** This is what Jehovah says: “‘Only if the heavens above could be measured, and the foundations of the earth below could be searched out completely, would I ever reject all the people of Israel for what they have done,’ declares Jehovah.”
 
-**38** “Look! The days are coming,” declares Jehovah, “when the city will be rebuilt for Jehovah, from the Tower of Hananel to the Corner Gate. **39** The measuring line will go straight out to the hill of Gareb, then turn toward Goah. 
+**38** “Look! The days are coming,” declares Jehovah, “when the city will be rebuilt for Jehovah, from the Tower of Hananel to the Corner Gate. **39** The measuring line will go straight out to the hill of Gareb, then turn toward Goah.
 
 **40** And the whole valley of the dead bodies and ashes, and all the fields, all the way to the Kidron Valley, to the corner of the Horse Gate toward the east, will be holy to Jehovah. It will never be torn down or destroyed again.”
