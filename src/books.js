@@ -2,7 +2,7 @@
 // `chapters` is how many chapters the book has.
 // A book only opens if its files are in public/books/<id>/ (checked when Vite builds).
 // File names look like: public/books/genesis/Genesis 01/Genesis 01.md
-// (Psalms uses 3 digits: "Psalms 001").
+// (Psalms uses 3 digits and the word "Psalm": "Psalm 001").
 
 const b = (abbr, name, chapters) => ({
   abbr,
@@ -47,6 +47,8 @@ export const SECTIONS = [
 ];
 
 export const BOOKS = SECTIONS.flatMap((s) => s.books);
+// Psalms files are named "Psalm 001" (one psalm each), not "Psalms 001".
+BOOKS.find((bk) => bk.id === 'psalms').file = 'Psalm';
 
 // Kinds of books. Each kind gets its own pastel color on the tiles (see styles.css).
 // `from` is the first book of the kind; it runs until the next kind starts.
@@ -70,6 +72,6 @@ export const findBook = (id) => BOOKS.find((bk) => bk.id === id);
 
 export function chapterPath(book, n) {
   const digits = book.chapters > 99 ? 3 : 2;
-  const label = `${book.name} ${String(n).padStart(digits, '0')}`;
+  const label = `${book.file ?? book.name} ${String(n).padStart(digits, '0')}`;
   return `${import.meta.env.BASE_URL}books/${book.id}/${label}/${label}.md`;
 }

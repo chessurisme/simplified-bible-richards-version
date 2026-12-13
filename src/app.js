@@ -79,7 +79,7 @@ function paintDock() {
 function setTop(title, tab) {
   dockTab = tab;
   paintDock();
-  document.title = title === 'Bible' ? 'Simplified Bible' : `${title} · Simplified Bible`;
+  document.title = title === 'Bible' ? 'New World Translation Simplified Edition' : `${title} · NWT Simplified Edition`;
 }
 
 function render(html) {
@@ -270,8 +270,8 @@ function booksPage() {
       : '';
   render(`
     <header class="hero hero-home">
-      <h1>Simplified Bible</h1>
-      <p class="edition">Richard’s Version</p>
+      <h1>New World Translation</h1>
+      <p class="edition">Simplified Edition</p>
     </header>
     ${resume}
     ${sections}
@@ -660,7 +660,7 @@ function focusRead(book, n, ch, verse) {
       if (key === shown) return;
       shown = key;
       const b = findBook(current.dataset.book);
-      document.title = `${b.name} ${current.dataset.ch} · Simplified Bible`;
+      document.title = `${b.name} ${current.dataset.ch} · NWT Simplified Edition`;
       history.replaceState(null, '', `#/${b.id}/${current.dataset.ch}/read`);
       rememberRead(b.id, current.dataset.ch);
     });
