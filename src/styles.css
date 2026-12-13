@@ -749,7 +749,7 @@ body:not(.reading) .progress-line { display: none; }
   white-space: nowrap;
 }
 
-/* ---------- floating bottom bar: Home, Search, You ---------- */
+/* ---------- floating bottom bar: Search, Home (middle), More ---------- */
 .dock {
   position: fixed;
   left: 50%;
