@@ -42,7 +42,7 @@ export default defineConfig({
       injectRegister: false,
       includeAssets: ['icons/favicon.svg', 'icons/favicon-32.png', 'icons/apple-touch-icon.png'],
       manifest: {
-        name: 'Simplified Bible',
+        name: 'New World Translation Simplified Edition',
         short_name: 'Bible',
         description: 'A simple, quiet Bible reader.',
         id: '/',

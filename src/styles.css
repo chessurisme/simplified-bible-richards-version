@@ -359,6 +359,11 @@ h1, h2 {
   font-size: var(--text-sm);
 }
 .read-head h1 { font-size: var(--text-4xl); line-height: 1; margin: 0; }
+/* ribbon under the chapter title (bookmark the chapter) */
+.ch-mark { margin-top: var(--space-3); color: var(--muted); }
+.ch-mark.on { color: var(--ink); }
+.ch-mark.on .icon { fill: var(--ink); stroke: var(--paper); }
+.focus .ch-mark { display: none; }
 
 .text {
   font-family: var(--sans);
@@ -367,6 +372,16 @@ h1, h2 {
 }
 .para { margin: 0 0 1em; }
 .para.poem { padding-left: var(--space-5); margin: 0; }
+/* Psalm superscription: the line between the title and verse 1 */
+.para.super {
+  margin: 0 auto 1em;
+  max-width: 34em;
+  text-align: center;
+  font-style: italic;
+  font-size: 0.875em;
+  line-height: var(--phi);
+  color: var(--muted);
+}
 .para.poem + .para:not(.poem) { margin-top: 1em; }
 .v {
   cursor: text;
@@ -696,7 +711,18 @@ body:not(.reading) .progress-line { display: none; }
 }
 
 /* the book / chapter you read last gets a small dot */
-.tile.last { position: relative; }
+.tile.last, .tile.marked { position: relative; }
+/* small ribbon in the corner of a bookmarked chapter tile */
+.tile.marked::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 21%;
+  width: 8px;
+  height: 11px;
+  background: var(--ink);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%);
+}
 .tile.last::after {
   content: '';
   position: absolute;

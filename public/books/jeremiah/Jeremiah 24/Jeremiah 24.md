@@ -1,0 +1,9 @@
+# **Jeremiah 24**
+
+**1** Then Jehovah showed me two baskets of figs placed in front of the temple of Jehovah. This was after King Nebuchadnezzar of Babylon had taken Jeconiah son of Jehoiakim, the king of Judah, into exile. He also took the princes of Judah, the craftsmen, and the metalworkers. He took them from Jerusalem to Babylon. **2** One basket had very good figs, like figs that ripen early. But the other basket had very bad figs, so bad that they could not be eaten.
+
+**3** Jehovah then asked me: "What do you see, Jeremiah?" So I said: "Figs. The good figs are very good, but the bad ones are very bad, so bad that they cannot be eaten."
+
+**4** Then the word of Jehovah came to me, saying: **5** "This is what Jehovah the God of Israel says: 'Like these good figs, I will look in a good way at the exiles of Judah, whom I have sent away from this place to the land of the Chaldeans. **6** I will keep my eye on them for their good, and I will bring them back to this land. I will build them up, and I will not tear them down. I will plant them, and I will not pull them up. **7** And I will give them a heart to know me, to know that I am Jehovah. They will become my people, and I will become their God, for they will come back to me with all their heart.
+
+**8** "'But about the bad figs that are so bad they cannot be eaten, this is what Jehovah says: "This is how I will treat King Zedekiah of Judah, his princes, the ones left in Jerusalem who remain in this land, and those who are living in the land of Egypt. **9** I will make them something that causes horror and disaster to all the kingdoms of the earth. They will be a shame, a saying that people use, something to make fun of, and a curse in all the places where I scatter them. **10** And I will send the sword, hunger, and deadly disease against them, until they are gone from the land that I gave to them and to their forefathers."'"
