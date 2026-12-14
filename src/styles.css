@@ -161,7 +161,7 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
-a, button, label, .tile, .dock, .where, .pager, .hl-bar, .more-panel, .toast {
+a, button, label, .tile, .dock, .where, .pager, .hl-bar, .more-panel, .lg-toast {
   -webkit-tap-highlight-color: transparent;
   -webkit-touch-callout: none;
   user-select: none;
@@ -180,37 +180,41 @@ a { color: inherit; text-decoration: none; }
 /* thin, quiet scrollbar */
 * { scrollbar-width: thin; scrollbar-color: var(--faint) transparent; }
 
-/* ---------- the soft card surface ---------- */
-.tile,
-.wide-btn,
-.pg,
-.hl-bar,
-.dock-btn,
-.where,
-.more-panel,
-.search-box {
-  background: var(--card);
-  border: 1px solid var(--card-edge);
-  box-shadow: var(--card-shadow);
+/* ---------- tiles: "glass lite" from the Liquid Glass kit ----------
+   Real glass (liquid-glass.css) is used on the floating parts: the bottom bar, the top label,
+   the More menu, buttons, the highlight bar and the toasts. Tiles come in big numbers
+   (Psalms has 150), so they get the same bevel and rim of light in plain CSS, with no filter. */
+.tile {
+  --fill: var(--card);
+  position: relative;
+  border: 1px solid transparent;
+  background:
+    var(--fill) padding-box,
+    conic-gradient(from var(--lg-angle), #ffffffee, #ffffff40 12%, #0000000d 25%, #ffffff80 50%, #0000000d 75%, #ffffff40 88%, #ffffffee) border-box;
+  box-shadow:
+    inset calc(var(--lg-lx) * -5px) calc(var(--lg-ly) * -5px) 9px -7px #ffffffd9,
+    inset calc(var(--lg-lx) * 4px) calc(var(--lg-ly) * 4px) 9px -7px #ffffff73,
+    0 0 0 0.5px #00000014,
+    0 1px 2px #0000000a,
+    0 6px 14px -6px #00000024;
   transition:
     background-color var(--fast) var(--ease),
     box-shadow var(--fast) var(--ease),
-    border-color var(--fast) var(--ease);
+    scale var(--response) var(--ease);
 }
-a.tile:hover,
-.wide-btn:hover,
-.pg:hover,
-.dock-btn:hover,
-.where:hover { background: var(--card-hover); }
-/* pressed = pushed in, the shape does not move */
-a.tile:active,
-.wide-btn:active,
-.pg:active,
-.dock-btn:active,
-.where:active {
-  box-shadow: var(--card-press);
-  border-color: transparent;
+:root[data-theme='dark'] .tile {
+  background:
+    var(--fill) padding-box,
+    conic-gradient(from var(--lg-angle), #ffffff59, #ffffff1a 12%, #00000033 25%, #ffffff26 50%, #00000033 75%, #ffffff1a 88%, #ffffff59) border-box;
+  box-shadow:
+    inset calc(var(--lg-lx) * -5px) calc(var(--lg-ly) * -5px) 9px -7px #ffffff40,
+    inset calc(var(--lg-lx) * 4px) calc(var(--lg-ly) * 4px) 9px -7px #ffffff1a,
+    0 0 0 0.5px #00000066,
+    0 6px 14px -6px #000000a6;
 }
+a.tile:hover { --fill: var(--card-hover); }
+/* pressed = the tile grows a little, like the kit's glass */
+a.tile:active { scale: 1.06; transition-duration: var(--instant); }
 .icon-btn:active { box-shadow: var(--inset); }
 
 .icon-btn {
@@ -308,6 +312,7 @@ h1, h2 {
   box-shadow: none;
   cursor: default;
 }
+:root[data-theme='dark'] .tile.off { background: var(--bg); box-shadow: none; }
 .tile.num { font-variant-numeric: tabular-nums; }
 
 .wide-btn {
@@ -318,9 +323,16 @@ h1, h2 {
   width: 100%;
   height: var(--control-lg);
   margin-bottom: var(--space-4);
-  border-radius: var(--radius-lg);
-  font-weight: 500;
+  padding: 0 var(--space-5);
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
+  font: 500 var(--text-base) var(--sans);
+  cursor: pointer;
+  --lg-press: 1.03;
 }
+.wide-btn.lg-btn--prominent { color: #fff; }
 
 /* ---------- loading: breathing dot + flowing line ---------- */
 .loading {
@@ -429,7 +441,7 @@ h1, h2 {
   gap: var(--space-2);
   height: var(--control-md);
   padding: 0 var(--space-4);
-  border-radius: var(--radius-md);
+  border-radius: 999px;
   font-size: var(--text-sm);
   font-weight: 500;
 }
@@ -455,80 +467,39 @@ h1, h2 {
 }
 
 /* ---------- More menu (…) ---------- */
-/* the menu opens in the middle, above the bottom bar */
-.more-panel {
-  position: absolute;
-  left: 50%;
-  margin-left: calc(267px / -2);
-  bottom: calc(100% + var(--space-4));
-  z-index: 20;
-  width: 267px;
-  padding: var(--space-3);
-  border-radius: var(--radius-xl);
-  box-shadow: var(--card-float);
-  animation: drop var(--fast) var(--ease);
-}
-.more-panel[hidden] { display: none; }
-@keyframes drop {
-  from { opacity: 0; transform: translateY(var(--space-2)); }
-  to { opacity: 1; transform: none; }
-}
+/* A glass menu (Liquid Glass kit) that grows out of the … button and opens above the bar. */
+.more-items { width: 267px; padding: var(--space-3); }
 .more-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
-  min-height: var(--control-md);
+  min-height: 46px;
   padding: 0 var(--space-3);
-  border-radius: var(--radius-md);
+  border-radius: 16px;
   font-size: var(--text-sm);
   font-weight: 500;
   cursor: default;
 }
-label.more-row, a.more-row { cursor: pointer; }
-label.more-row:hover, a.more-row:hover { background: var(--surface); }
+a.more-row { cursor: pointer; }
+a.more-row:active, button.more-row:active { background: color-mix(in srgb, currentColor 12%, transparent); }
+@media (hover: hover) {
+  a.more-row:hover, button.more-row:hover { background: color-mix(in srgb, currentColor 7%, transparent); }
+}
 .more-row .lbl { display: flex; align-items: center; gap: var(--space-3); }
 .more-row .lbl .icon { color: var(--muted); }
-.more-meta { color: var(--muted); font-weight: 400; }
-.more-hint {
-  margin: 0 0 var(--space-2);
-  padding: 0 var(--space-3) 0 calc(var(--space-3) + 18px + var(--space-3));
-  font-size: var(--text-xs);
-  line-height: var(--phi);
+[data-theme-icon] { display: contents; }
+.more-meta { color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+.more-slider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0 var(--space-3) var(--space-2);
   color: var(--muted);
 }
-.stepper { display: flex; align-items: center; gap: var(--space-1); }
-.stepper output { min-width: 21px; text-align: center; font-variant-numeric: tabular-nums; }
+.more-slider .lg-slider { min-width: 0; }
 .icon-btn.sm { width: var(--control-sm); height: var(--control-sm); }
-
-/* switch, from Quiet Motion */
-.switch {
-  appearance: none;
-  flex: none;
-  width: 38px;
-  height: 22px;
-  margin: 0;
-  background: var(--edge);
-  border-radius: 21px;
-  box-shadow: inset 0 1px 3px #0000001a;
-  position: relative;
-  cursor: pointer;
-  transition: background-color var(--response) var(--ease);
-}
-.switch::before {
-  content: '';
-  position: absolute;
-  left: 3px;
-  top: 3px;
-  width: 16px;
-  height: 16px;
-  background: var(--knob);
-  border-radius: 50%;
-  box-shadow: var(--shadow);
-  transition: transform var(--response) var(--ease);
-}
-.switch:checked { background: var(--ink); }
-.switch:checked::before { transform: translateX(16px); }
+.more-sep { height: 1px; background: color-mix(in srgb, currentColor 13%, transparent); margin: var(--space-2) var(--space-3); }
 
 /* ---------- focus mode ---------- */
 .focus .vn { display: none; }
@@ -549,21 +520,6 @@ label.more-row:hover, a.more-row:hover { background: var(--surface); }
   margin: var(--space-6) 0;
 }
 
-/* small note that pops up at the bottom */
-.toast {
-  position: fixed;
-  left: 50%;
-  bottom: var(--space-5);
-  transform: translateX(-50%);
-  z-index: 30;
-  padding: var(--space-3) var(--space-5);
-  background: var(--ink);
-  color: var(--bg);
-  border-radius: var(--radius-md);
-  font-size: var(--text-sm);
-  animation: appear var(--response) var(--ease);
-}
-.toast[hidden] { display: none; }
 .wide-btn.resume { margin-bottom: var(--space-6); }
 
 /* ---------- highlighter ---------- */
@@ -596,11 +552,14 @@ mark.pink { background: var(--hl-pink); }
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-3);
-  border-radius: var(--radius-xl);
-  box-shadow: var(--card-float);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  border-radius: 999px;
+  --lg-fill-a: 0.55;
+  --lg-frost: 6;
   animation: appear var(--fast) var(--ease);
 }
+.hl-bar .icon-btn { border-radius: 999px; }
+.hl-bar .icon-btn:active { box-shadow: none; background: color-mix(in srgb, currentColor 14%, transparent); }
 .hl-bar[hidden] { display: none; }
 .swatch {
   width: 26px;
@@ -621,9 +580,9 @@ mark.pink { background: var(--hl-pink); }
 .swatch.pink { background: var(--hl-pink); }
 .hl-bar .sep {
   width: 1px;
-  align-self: stretch;
-  margin: var(--space-1) var(--space-2);
-  background: var(--edge);
+  height: 22px;
+  margin: 0 var(--space-1);
+  background: color-mix(in srgb, currentColor 18%, transparent);
 }
 ::selection { background: var(--select); }
 
@@ -636,47 +595,6 @@ mark.pink { background: var(--hl-pink); }
 }
 .bm-flag .icon { fill: var(--ink); }
 .hl-bar .icon-btn.on { color: var(--ink); }
-
-/* theme picker (System / Light / Dark) */
-.seg {
-  display: inline-flex;
-  gap: var(--space-1);
-  padding: var(--space-1);
-  background: var(--surface);
-  border-radius: var(--radius-md);
-  box-shadow: inset 0 1px 3px #0000001a;
-}
-.seg button {
-  display: grid;
-  place-items: center;
-  width: var(--control-sm);
-  height: 28px;
-  border: 0;
-  border-radius: var(--radius-sm);
-  background: transparent;
-  color: var(--muted);
-  cursor: pointer;
-  transition: background-color var(--fast) var(--ease), color var(--fast) var(--ease);
-}
-.seg button[aria-pressed='true'] {
-  background: var(--paper);
-  color: var(--ink);
-  box-shadow: var(--shadow);
-}
-.more-sep { height: 1px; background: var(--edge); margin: var(--space-2) var(--space-3); }
-
-/* toast with a button (e.g. "New version ready · Refresh") */
-.toast { display: flex; align-items: center; gap: var(--space-4); }
-.toast button {
-  border: 0;
-  padding: var(--space-1) var(--space-3);
-  border-radius: var(--radius-sm);
-  background: var(--bg);
-  color: var(--ink);
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-}
 
 /* safe space for phones with a notch when installed */
 .wrap {
@@ -749,9 +667,6 @@ body:not(.reading) .progress-line { display: none; }
   background: var(--ink);
 }
 
-/* keep floating things clear of the phone's home bar */
-.toast { bottom: calc(var(--control-lg) + var(--space-6) + env(safe-area-inset-bottom)); }
-.bar-hidden .toast { bottom: calc(var(--space-5) + env(safe-area-inset-bottom)); }
 
 /* text only screen readers hear */
 .sr-only {
@@ -764,13 +679,13 @@ body:not(.reading) .progress-line { display: none; }
 }
 
 /* ---------- floating bottom bar: Search, Home (middle), More ---------- */
+/* One glass capsule (Liquid Glass kit). The page shows through it, bent at the rim. */
 .dock {
   position: fixed;
   left: 50%;
   bottom: calc(var(--space-4) + env(safe-area-inset-bottom));
   z-index: 10;
   display: flex;
-  gap: var(--space-3);
   transform: translateX(-50%);
   transition: transform var(--response) var(--ease), opacity var(--response) var(--ease);
 }
@@ -779,24 +694,43 @@ body:not(.reading) .progress-line { display: none; }
   opacity: 0;
   pointer-events: none;
 }
+.dock-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 5px;
+  border-radius: 999px;
+  --lg-bezel: 18;
+  --lg-bend: 16;
+  --lg-frost: 2.5;
+  --lg-fill-a: 0.32;
+}
 .dock-btn {
   display: grid;
   place-items: center;
-  width: var(--control-lg);
-  height: var(--control-lg);
+  width: 52px;
+  height: 52px;
   padding: 0;
-  border-radius: 16px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
   color: var(--muted);
   font: inherit;
   cursor: pointer;
-  box-shadow: var(--card-float);
+  transition: background-color var(--fast) var(--ease), color var(--fast) var(--ease), opacity var(--fast) var(--ease);
 }
 .dock-btn .icon { width: 24px; height: 24px; }
-.dock-btn[aria-current='page'],
-.dock-btn[aria-expanded='true'] { color: var(--ink); }
+.dock-btn:active { background: color-mix(in srgb, currentColor 14%, transparent); }
+/* the page you are on: a soft pill behind its icon, in the accent color */
+.dock-btn[aria-current='page'] {
+  color: var(--lg-accent);
+  background: color-mix(in srgb, var(--ink) 9%, transparent);
+}
 .dock-btn[aria-current='page'] .icon,
 .dock-btn[aria-expanded='true'] .icon { stroke-width: 2.25; }
-.dock-btn:active { box-shadow: var(--card-press); }
+/* focus mode: one round glass button */
+.dock-btn.dock-solo { width: var(--control-lg); height: var(--control-lg); color: var(--ink); --lg-fill-a: 0.32; }
+.dock-btn.dock-solo:active { background: none; }
 
 /* ---------- floating label at the top: "Genesis 3" ---------- */
 /* Same soft card as the dock buttons. Shows on scroll up, hides on scroll down. */
@@ -811,12 +745,13 @@ body:not(.reading) .progress-line { display: none; }
   max-width: calc(100vw - var(--space-6));
   height: var(--control-md);
   padding: 0 var(--space-4) 0 var(--space-5);
-  border-radius: var(--radius-xl);
+  border-radius: 999px;
   color: var(--ink);
   font-size: var(--text-sm);
   font-weight: 500;
   white-space: nowrap;
-  box-shadow: var(--card-float);
+  --lg-frost: 2.5;
+  --lg-fill-a: 0.35;
   transform: translate(-50%, calc(-100% - var(--space-6)));
   opacity: 0;
   pointer-events: none;
@@ -827,7 +762,7 @@ body:not(.reading) .progress-line { display: none; }
     box-shadow var(--fast) var(--ease),
     border-color var(--fast) var(--ease);
 }
-.where span { overflow: hidden; text-overflow: ellipsis; }
+.where .where-t { overflow: hidden; text-overflow: ellipsis; }
 .where .icon { color: var(--muted); }
 .where-on.reading .where {
   transform: translate(-50%, 0);
@@ -854,29 +789,9 @@ a.kicker { margin: 0 0 var(--space-2); }
 .crumb:hover, a.kicker:hover { color: var(--ink); }
 
 /* ---------- search ---------- */
-.search-box {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  height: var(--control-lg);
-  padding: 0 var(--space-4);
-  margin-bottom: var(--space-5);
-  border-radius: var(--radius-lg);
-  color: var(--muted);
-}
-.search-box input {
-  flex: 1;
-  min-width: 0;
-  height: 100%;
-  border: 0;
-  outline: 0;
-  background: none;
-  color: var(--ink);
-  font: 500 var(--text-base) var(--sans);
-}
-.search-box input::placeholder { color: var(--faint); }
-.search-box input::-webkit-search-cancel-button { display: none; }
-.search-box:focus-within { box-shadow: var(--card-ring), 0 0 0 4px var(--mark); }
+/* glass search field from the Liquid Glass kit (see .lg-search) */
+.search-box { margin-bottom: var(--space-5); --lg-fill-a: 0.4; }
+.search-box input { font-weight: 500; color: var(--ink); }
 #results .note { margin-top: 0; }
 
 /* ---------- pastel colors for each kind of book ---------- */
@@ -889,17 +804,17 @@ a.kicker { margin: 0 0 var(--space-2); }
 [data-group='letters'] { --tint: #d5efed; }
 [data-group='revelation'] { --tint: #f5dcea; }
 .tile[data-group] {
-  background: linear-gradient(180deg, color-mix(in srgb, var(--tint) 45%, #fff), var(--tint));
+  --fill: linear-gradient(180deg, color-mix(in srgb, var(--tint) 45%, #fff), var(--tint));
 }
-a.tile[data-group]:hover { background: color-mix(in srgb, var(--tint) 60%, #fff); }
+a.tile[data-group]:hover { --fill: linear-gradient(0deg, color-mix(in srgb, var(--tint) 60%, #fff), color-mix(in srgb, var(--tint) 60%, #fff)); }
 .tile.off[data-group] {
   background: color-mix(in srgb, var(--tint) 30%, var(--bg));
   border-color: color-mix(in srgb, var(--tint) 70%, var(--edge));
 }
 :root[data-theme='dark'] .tile[data-group] {
-  background: linear-gradient(180deg, color-mix(in srgb, var(--tint) 30%, #3c4242), color-mix(in srgb, var(--tint) 22%, #353b3b));
+  --fill: linear-gradient(180deg, color-mix(in srgb, var(--tint) 30%, #3c4242), color-mix(in srgb, var(--tint) 22%, #353b3b));
 }
-:root[data-theme='dark'] a.tile[data-group]:hover { background: color-mix(in srgb, var(--tint) 30%, #464c4c); }
+:root[data-theme='dark'] a.tile[data-group]:hover { --fill: linear-gradient(0deg, color-mix(in srgb, var(--tint) 30%, #464c4c), color-mix(in srgb, var(--tint) 30%, #464c4c)); }
 :root[data-theme='dark'] .tile.off[data-group] {
   background: color-mix(in srgb, var(--tint) 11%, var(--bg));
   border-color: color-mix(in srgb, var(--tint) 18%, var(--edge));
@@ -908,7 +823,6 @@ a.tile[data-group]:hover { background: color-mix(in srgb, var(--tint) 60%, #fff)
 
 /* Refresh row in the More menu: the arrow turns while it works */
 button.more-row { width: 100%; border: 0; background: transparent; color: inherit; font: inherit; font-size: var(--text-sm); font-weight: 500; text-align: left; cursor: pointer; }
-button.more-row:hover { background: var(--surface); }
 .spin .icon { animation: spin 610ms var(--ease) infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .spin .icon { animation: none; opacity: .5; } }
