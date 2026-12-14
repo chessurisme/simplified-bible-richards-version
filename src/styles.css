@@ -197,9 +197,10 @@ a { color: inherit; text-decoration: none; }
     0 0 0 0.5px #00000014,
     0 1px 2px #0000000a,
     0 6px 14px -6px #00000024;
+  /* No box-shadow here: the light moves every frame, and a shadow transition on
+     150 tiles made each mouse move cost ~5x more. */
   transition:
     background-color var(--fast) var(--ease),
-    box-shadow var(--fast) var(--ease),
     scale var(--response) var(--ease);
 }
 :root[data-theme='dark'] .tile {
@@ -392,7 +393,8 @@ h1, h2 {
 .focus .ch-mark { display: none; }
 
 .text {
-  font-family: var(--sans);
+  /* --read-font is set when you pick your own verse font (… menu → Verse font) */
+  font-family: var(--read-font, var(--sans));
   font-size: var(--read-size);
   line-height: 2; /* Kyle's choice: roomy reading */
 }
@@ -481,10 +483,14 @@ h1, h2 {
   font-weight: 500;
   cursor: default;
 }
-a.more-row { cursor: pointer; }
+a.more-row, label.more-row { cursor: pointer; }
+label.more-row:active { background: color-mix(in srgb, currentColor 12%, transparent); }
+label.more-row:has(input:focus-visible) { outline: 2px solid var(--ink); outline-offset: -2px; }
+.font-name { min-width: 0; max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+[data-font-reset][hidden] { display: none; }
 a.more-row:active, button.more-row:active { background: color-mix(in srgb, currentColor 12%, transparent); }
 @media (hover: hover) {
-  a.more-row:hover, button.more-row:hover { background: color-mix(in srgb, currentColor 7%, transparent); }
+  a.more-row:hover, button.more-row:hover, label.more-row:hover { background: color-mix(in srgb, currentColor 7%, transparent); }
 }
 .more-row .lbl { display: flex; align-items: center; gap: var(--space-3); }
 .more-row .lbl .icon { color: var(--muted); }

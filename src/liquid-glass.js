@@ -187,10 +187,21 @@ function writeLight() {
   y /= m;
   light.x = x;
   light.y = y;
-  const s = ROOT.style;
-  s.setProperty('--lg-lx', x.toFixed(3));
-  s.setProperty('--lg-ly', y.toFixed(3));
-  s.setProperty('--lg-angle', (Math.atan2(x, -y) * 57.2958).toFixed(1) + 'deg');
+  lightVals = [x.toFixed(3), y.toFixed(3), (Math.atan2(x, -y) * 57.2958).toFixed(1) + 'deg'];
+  lit.forEach(paintLight);
+  for (const g of grids) paintLight(g);
+}
+// Speed: the light is written ONLY on the glass and on the tile grids, not on the whole page.
+// (Setting it on <html> made the browser re-check every word of a chapter on every mouse move.)
+let lightVals = null;
+const lit = new Set(); // glass elements
+const grids = D.getElementsByClassName('grid'); // tile grids (live list, always up to date)
+function paintLight(el) {
+  if (!lightVals) return;
+  const s = el.style;
+  s.setProperty('--lg-lx', lightVals[0]);
+  s.setProperty('--lg-ly', lightVals[1]);
+  s.setProperty('--lg-angle', lightVals[2]);
 }
 function aim(px, py) {
   let dx = px - W.innerWidth / 2;
@@ -321,6 +332,21 @@ function makeMap(p) {
   return { url: mapC.toDataURL(), max };
 }
 
+// Speed: buttons of the same size share one bend map, so a page redraw does not
+// build (and PNG-encode) the same map again. Keeps the last 24.
+const mapCache = new Map();
+function cachedMap(key, p) {
+  let m = mapCache.get(key);
+  if (m) {
+    mapCache.delete(key);
+  } else {
+    m = makeMap(p);
+    if (mapCache.size >= 24) mapCache.delete(mapCache.keys().next().value);
+  }
+  mapCache.set(key, m);
+  return m;
+}
+
 const LOOK = 0.1; // 0 = clear, 1 = tinted (the kit's "Tint" slider)
 const blurOf = (p) => p.frost + LOOK * 7;
 let uid = 0;
@@ -357,6 +383,8 @@ class Glass {
     el.insertBefore(fx, el.firstChild);
     this.fx = fx;
     registry.set(el, this);
+    lit.add(el);
+    paintLight(el);
     if (el.hasAttribute('data-lg-press')) press(this);
     ro.observe(el);
     this.refresh(true);
@@ -432,8 +460,8 @@ class Glass {
     const key = [p.w, p.h, p.r, p.bezel, p.bend, p.zoom, p.profile].join(',');
     const now = performance.now();
     if (key !== this.mapKey) {
-      if (full || !this.map || now - (this.mapT || 0) > 70) {
-        this.map = makeMap(p);
+      if (mapCache.has(key) || full || !this.map || now - (this.mapT || 0) > 70) {
+        this.map = cachedMap(key, p);
         this.mapKey = key;
         this.mapT = now;
       } else {
@@ -497,6 +525,7 @@ class Glass {
     clearTimeout(this.mapTO);
     ro.unobserve(this.el);
     registry.delete(this.el);
+    lit.delete(this.el);
     this.fx.remove();
     this.el.classList.remove('lg');
   }
@@ -975,6 +1004,7 @@ export function menu(btn, m, place) {
 // Turn every [data-lg] inside root into glass, and wire up switches, sliders and segmented controls.
 export function init(root = D) {
   root.querySelectorAll('[data-lg]').forEach(add);
+  for (const g of grids) paintLight(g); // new tiles get the light right away
   root.querySelectorAll('.lg-switch').forEach(switchUI);
   root.querySelectorAll('.lg-slider').forEach(sliderUI);
 }
