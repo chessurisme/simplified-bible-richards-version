@@ -179,30 +179,66 @@ function prevChapter(book, n) {
 const nextBook = (book) => BOOKS.slice(BOOKS.indexOf(book) + 1).find((b) => available.has(b.id)) || null;
 const prevBook = (book) => BOOKS.slice(0, BOOKS.indexOf(book)).reverse().find((b) => available.has(b.id)) || null;
 
-// Swipe left / right on a phone. Calls onSwipe(1) for left (go forward), onSwipe(-1) for right.
-// Slow drags, up/down scrolls and text selection do not count.
+// Swipe left / right anywhere on the screen. onSwipe(1) = swiped left (go forward),
+// onSwipe(-1) = swiped right (go back). can(dir) says if there is a page that way.
+// The page moves a little with your finger, so you can feel the swipe.
+// Up/down scrolling, pinches, text selection and the menus do not count.
 let slideDir = 0; // which side the next page slides in from
-function listenSwipe(onSwipe) {
+function listenSwipe(onSwipe, can = () => true) {
   let start = null;
+  let side = false; // true once the finger is clearly moving sideways
+  let dx = 0;
+  const reset = (animate) => {
+    app.style.transition = animate ? `transform var(--response) var(--ease), opacity var(--response) var(--ease)` : '';
+    app.style.transform = '';
+    app.style.opacity = '';
+  };
   const onStart = (e) => {
     const t = e.touches[0];
-    start = e.touches.length === 1 ? { x: t.clientX, y: t.clientY, at: Date.now() } : null;
+    const skip = e.touches.length !== 1 || e.target.closest('.dock, .menu, .hl-bar, input, textarea, #toast');
+    start = skip ? null : { x: t.clientX, y: t.clientY, at: Date.now() };
+    side = false;
+    dx = 0;
   };
-  const onEnd = (e) => {
-    if (!start || !getSelection().isCollapsed) return;
-    const t = e.changedTouches[0];
-    const dx = t.clientX - start.x;
+  const onMove = (e) => {
+    if (!start) return;
+    if (e.touches.length !== 1 || !getSelection().isCollapsed) return (start = null), reset(true);
+    const t = e.touches[0];
+    dx = t.clientX - start.x;
     const dy = t.clientY - start.y;
-    const quick = Date.now() - start.at < 600;
-    start = null;
-    if (!quick || Math.abs(dx) < 89 || Math.abs(dy) > 55) return;
-    onSwipe(dx < 0 ? 1 : -1);
+    if (!side) {
+      if (Math.abs(dy) > 12 && Math.abs(dy) > Math.abs(dx)) return (start = null); // scrolling up/down
+      if (Math.abs(dx) < 12) return;
+      side = true;
+      app.style.transition = 'none';
+    }
+    const dir = dx < 0 ? 1 : -1;
+    const pull = can(dir) ? 0.35 : 0.08; // stiff at the first / last book
+    app.style.transform = `translateX(${dx * pull}px)`;
+    app.style.opacity = String(1 - Math.min(Math.abs(dx) / 900, 0.25));
   };
-  app.addEventListener('touchstart', onStart, { passive: true });
-  app.addEventListener('touchend', onEnd, { passive: true });
+  const onEnd = () => {
+    if (!start) return;
+    const fast = Date.now() - start.at < 800;
+    start = null;
+    const dir = dx < 0 ? 1 : -1;
+    const far = Math.abs(dx) > (fast ? 55 : 120); // a quick flick or a long drag
+    if (side && far && can(dir) && getSelection().isCollapsed) {
+      reset(false);
+      onSwipe(dir);
+    } else if (side) reset(true);
+  };
+  const opts = { passive: true };
+  document.addEventListener('touchstart', onStart, opts);
+  document.addEventListener('touchmove', onMove, opts);
+  document.addEventListener('touchend', onEnd, opts);
+  document.addEventListener('touchcancel', onEnd, opts);
   cleanup = () => {
-    app.removeEventListener('touchstart', onStart);
-    app.removeEventListener('touchend', onEnd);
+    reset(false);
+    document.removeEventListener('touchstart', onStart, opts);
+    document.removeEventListener('touchmove', onMove, opts);
+    document.removeEventListener('touchend', onEnd, opts);
+    document.removeEventListener('touchcancel', onEnd, opts);
   };
 }
 
@@ -404,10 +440,13 @@ function chaptersPage(book) {
   // Swipe left / right to go to the next / last book.
   const next = nextBook(book);
   const prev = prevBook(book);
-  listenSwipe((dir) => {
-    const to = dir > 0 ? next : prev;
-    if (to) slideTo(`#/${to.id}`, dir);
-  });
+  listenSwipe(
+    (dir) => {
+      const to = dir > 0 ? next : prev;
+      if (to) slideTo(`#/${to.id}`, dir);
+    },
+    (dir) => !!(dir > 0 ? next : prev),
+  );
 }
 
 async function versesPage(book, n) {
@@ -431,6 +470,17 @@ async function versesPage(book, n) {
     <a class="wide-btn" href="#/${book.id}/${n}/read">${icon('book-open-text')}<span>Read whole chapter</span></a>
     <div class="grid nums">${tiles}</div>
   `);
+
+  // Swipe left / right to go to the next / last chapter (into the next book too).
+  const after = nextChapter(book, n);
+  const before = prevChapter(book, n);
+  listenSwipe(
+    (dir) => {
+      const to = dir > 0 ? after : before;
+      if (to) slideTo(`#/${to.book.id}/${to.n}`, dir);
+    },
+    (dir) => !!(dir > 0 ? after : before),
+  );
 }
 
 // ---------- search ----------
@@ -684,7 +734,7 @@ function normalRead(book, n, ch, verse) {
   if (before) prefetch(before.book, before.n);
 
   // Swipe left / right on a phone to go to the next / last chapter (or book).
-  listenSwipe((dir) => slideTo(dir > 0 ? next : prev, dir));
+  listenSwipe((dir) => slideTo(dir > 0 ? next : prev, dir), (dir) => !!(dir > 0 ? next : prev));
 }
 
 // Focus mode: one long scroll, no verse numbers, no arrows.
@@ -1198,15 +1248,16 @@ const updateSW = registerSW({
   onRegisteredSW(_url, reg) {
     if (!reg) return;
     watchSaving(reg);
-    // Look for a new version when the app opens again, and once an hour.
+    // Look for a new version each time you come back to the app, and every 30 minutes.
     // (An app on the Home Screen does not check very often on its own.)
+    // Any change (code, look or books) makes a new version, and this finds it.
     let lastCheck = Date.now();
     const check = () => {
-      if (!navigator.onLine || reg.installing || Date.now() - lastCheck < 10 * 60 * 1000) return;
+      if (!navigator.onLine || reg.installing || Date.now() - lastCheck < 60 * 1000) return;
       lastCheck = Date.now();
       reg.update().catch(() => {});
     };
-    setInterval(check, 60 * 60 * 1000);
+    setInterval(check, 30 * 60 * 1000);
     document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && check());
   },
 });
@@ -1285,19 +1336,29 @@ document.addEventListener(
   true,
 );
 
-// Refresh button: get the newest version (new books too), then reload the page.
+// Refresh button: get the newest version (code, look and books), then reload the page.
+// It waits until the new version is fully downloaded, so the reload really shows it.
 async function refreshApp(btn) {
   btn.classList.add('spin');
   try {
     const reg = await navigator.serviceWorker?.getRegistration();
     if (reg) {
-      await reg.update();
+      if (!reg.waiting && navigator.onLine) await reg.update();
       const nw = reg.installing;
-      if (nw) await new Promise((ok) => {
-        nw.addEventListener('statechange', () => nw.state !== 'installing' && ok());
-        setTimeout(ok, 8000);
-      });
-      if (reg.waiting) return updateSW(true); // switch to the new version, then reload
+      if (nw) {
+        toast('Getting the new version…', { stay: true });
+        await new Promise((ok) => {
+          nw.addEventListener('statechange', () => nw.state !== 'installing' && ok());
+          setTimeout(ok, 60 * 1000);
+        });
+      }
+      if (reg.waiting) {
+        // Switch to the new version, then reload once it has taken over.
+        navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), { once: true });
+        reg.waiting.postMessage({ type: 'SKIP_WAITING' });
+        setTimeout(() => location.reload(), 4000); // just in case
+        return;
+      }
     }
   } catch {}
   location.reload();
