@@ -423,23 +423,66 @@ async function loadChapter(book, n) {
 }
 
 // One chapter: its title and its text.
-function textHtml(ch) {
-  return ch.paras
-    .map(
-      (p) =>
-        `<p class="para${p.poem ? ' poem' : ''}${p.sup ? ' super' : ''}${p.note ? ' note' : ''}">${p.parts
-          .map(
-            (part) =>
-              `<span class="v" data-v="${part.verse}">${
-                part.start ? `<sup class="vn">${part.verse}</sup>` : ''
-              }${inline(part.text)}</span>`,
-          )
-          .join(' ')}</p>`,
-    )
-    .join('');
+// heads (focus mode only): the chapter's outline, [[verse, title], ...].
+// Each title goes right before the verse it starts at.
+function textHtml(ch, heads = []) {
+  const left = [...heads];
+  let html = '';
+  for (const p of ch.paras) {
+    const open = `<p class="para${p.poem ? ' poem' : ''}${p.sup ? ' super' : ''}${p.note ? ' note' : ''}">`;
+    let spans = [];
+    for (const part of p.parts) {
+      if (part.start && left.length && left[0][0] <= part.verse) {
+        if (spans.length) html += `${open}${spans.join(' ')}</p>`;
+        spans = [];
+        while (left.length && left[0][0] <= part.verse) html += outlineHead(...left.shift());
+      }
+      spans.push(
+        `<span class="v" data-v="${part.verse}">${
+          part.start ? `<sup class="vn">${part.verse}</sup>` : ''
+        }${inline(part.text)}</span>`,
+      );
+    }
+    if (spans.length) html += `${open}${spans.join(' ')}</p>`;
+  }
+  return html;
 }
 
-function chapterHtml(book, n, ch) {
+// ---------- outline (focus mode) ----------
+// public/outlines.json: { "genesis": { "1": [[1, "Creation of heavens and earth"], ...] } }
+// Only the first level of each chapter's outline, from the NWT "Outline of Contents".
+let outlines = null;
+function loadOutlines() {
+  outlines ??= fetch(`${import.meta.env.BASE_URL}outlines.json`)
+    .then((res) => (res.ok ? res.json() : {}))
+    .catch(() => {
+      outlines = null; // try again next time
+      return {};
+    });
+  return outlines;
+}
+
+function outlineHead(v, title) {
+  return `<div class="ol-head" data-v="${v}"><span class="ol-title">${title}</span>${outlineMarkBtn(v)}</div>`;
+}
+
+// Ribbon at the right of an outline title: bookmark the verse it starts at.
+function outlineMarkBtn(v, spot) {
+  const on = !!spot && isVerseMark(spot.book, spot.ch, v);
+  const label = on ? 'Remove bookmark' : 'Bookmark this part';
+  return `<button class="icon-btn sm ol-mark${on ? ' on' : ''}" data-ol-mark aria-pressed="${on}" aria-label="${label}" title="${label}">${icon(on ? 'bookmark-check' : 'bookmark', 18)}</button>`;
+}
+const isVerseMark = (bookId, n, v) => !!bookmark && bookmark.book === bookId && bookmark.ch === Number(n) && bookmark.v === Number(v);
+
+// Show which outline ribbon is the saved bookmark.
+function paintOutlineMarks(section) {
+  section.querySelectorAll('.ol-head').forEach((h) => {
+    h.querySelector('[data-ol-mark]').outerHTML = outlineMarkBtn(h.dataset.v, { book: section.dataset.book, ch: section.dataset.ch });
+    drawIcons(h);
+  });
+}
+
+function chapterHtml(book, n, ch, heads) {
   return `
     <section class="chap" data-book="${book.id}" data-ch="${n}">
       <header class="read-head">
@@ -447,7 +490,7 @@ function chapterHtml(book, n, ch) {
         <h1>Chapter ${n}</h1>
         ${chapterMarkBtn(book.id, n)}
       </header>
-      <div class="text">${textHtml(ch)}</div>
+      <div class="text">${textHtml(ch, heads)}</div>
     </section>`;
 }
 
@@ -744,6 +787,7 @@ function setBookmark(bm) {
   else localStorage.removeItem('bookmark');
   paintDock(); // so "Go to bookmark" is up to date
   app.querySelectorAll('.chap').forEach(paintBookmark);
+  app.querySelectorAll('.chap').forEach(paintOutlineMarks);
   app.querySelectorAll('.chap').forEach((sec) => {
     const btn = sec.querySelector('[data-ch-mark]');
     if (!btn) return;
@@ -759,6 +803,21 @@ app.addEventListener('click', (e) => {
   const sec = btn.closest('.chap');
   const spot = { book: sec.dataset.book, ch: Number(sec.dataset.ch) };
   if (isChapterMark(spot.book, spot.ch)) {
+    setBookmark(null);
+    toast('Bookmark removed');
+  } else {
+    setBookmark(spot);
+    toast(`Bookmarked ${bookmarkLabel(spot)}`);
+  }
+});
+
+// Tap the ribbon at the right of an outline title → bookmark (or un-bookmark) where that part starts.
+app.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-ol-mark]');
+  if (!btn) return;
+  const sec = btn.closest('.chap');
+  const spot = { book: sec.dataset.book, ch: Number(sec.dataset.ch), v: Number(btn.closest('.ol-head').dataset.v) };
+  if (isVerseMark(spot.book, spot.ch, spot.v)) {
     setBookmark(null);
     toast('Bookmark removed');
   } else {
@@ -792,7 +851,11 @@ async function readPage(book, n, verse) {
   }
   rememberRead(book.id, n);
   document.body.classList.add('reading');
-  return focusMode ? focusRead(book, n, ch, verse) : normalRead(book, n, ch, verse);
+  if (!focusMode) return normalRead(book, n, ch, verse);
+  const at = location.hash;
+  const outline = await loadOutlines();
+  if (location.hash !== at) return; // moved to another page meanwhile
+  return focusRead(book, n, ch, verse, outline);
 }
 
 // Normal mode: one chapter, verse numbers, arrows to the next chapter.
@@ -827,10 +890,11 @@ function normalRead(book, n, ch, verse) {
 
 // Focus mode: one long scroll, no verse numbers, no arrows.
 // The next chapter loads by itself when you get near the end.
-function focusRead(book, n, ch, verse) {
+function focusRead(book, n, ch, verse, outline = {}) {
+  const headsOf = (b, c) => outline[b.id]?.[c] || [];
   document.body.classList.add('focus-on');
   render(`
-    <article class="reader focus" id="long">${chapterHtml(book, n, ch)}</article>
+    <article class="reader focus" id="long">${chapterHtml(book, n, ch, headsOf(book, n))}</article>
     <div class="sentinel" id="sentinel">${LOADING}</div>
   `);
   const long = document.getElementById('long');
@@ -842,6 +906,7 @@ function focusRead(book, n, ch, verse) {
   if (after) prefetch(after.book, after.n);
 
   long.querySelectorAll('.chap').forEach(paintHighlights);
+  long.querySelectorAll('.chap').forEach(paintOutlineMarks);
   if (verse) flashVerse(long, verse);
   else window.scrollTo({ top: 0 });
 
@@ -853,9 +918,10 @@ function focusRead(book, n, ch, verse) {
     if (nxt) {
       try {
         const c = await loadChapter(nxt.book, nxt.n);
-        long.insertAdjacentHTML('beforeend', chapterHtml(nxt.book, nxt.n, c));
+        long.insertAdjacentHTML('beforeend', chapterHtml(nxt.book, nxt.n, c, headsOf(nxt.book, nxt.n)));
         drawIcons(long);
         paintHighlights(long.lastElementChild);
+        paintOutlineMarks(long.lastElementChild);
         chaps.push(long.lastElementChild);
         last = nxt;
         const later = nextChapter(nxt.book, nxt.n);
@@ -962,7 +1028,7 @@ function textNodes(textEl) {
   const out = [];
   const walker = document.createTreeWalker(textEl, NodeFilter.SHOW_TEXT);
   for (let node; (node = walker.nextNode()); ) {
-    if (!node.parentElement.closest('.vn')) out.push(node);
+    if (!node.parentElement.closest('.vn, .ol-head')) out.push(node);
   }
   return out;
 }
