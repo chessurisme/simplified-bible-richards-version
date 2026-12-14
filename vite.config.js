@@ -91,6 +91,7 @@ export default defineConfig({
           '*.html',
           'assets/*.{js,css}',
           'books/*.json',
+          'outlines.json', // focus-mode outline titles
           // (the app icons in the manifest are added by the plugin on its own)
           'icons/{favicon.svg,favicon-32.png,apple-touch-icon.png}',
           'fonts/MiSans/MiSansLatin-{Regular,Medium,Semibold}.woff2',
