@@ -108,9 +108,13 @@ function setWhere(book, n) {
 function render(html) {
   app.innerHTML = html;
   drawIcons(app);
-  app.classList.remove('enter');
+  app.classList.remove('enter', 'from-left', 'from-right');
   void app.offsetWidth; // restart the fade-in
   app.classList.add('enter');
+  if (slideDir && html !== LOADING) {
+    app.classList.add(slideDir > 0 ? 'from-right' : 'from-left');
+    slideDir = 0;
+  }
 }
 
 let toastTimer;
@@ -161,6 +165,52 @@ function nextChapter(book, n) {
   const i = BOOKS.indexOf(book);
   const next = BOOKS.slice(i + 1).find((b) => available.has(b.id));
   return next ? { book: next, n: 1 } : null;
+}
+
+// The chapter before this one: same book, or the last chapter of the book before.
+function prevChapter(book, n) {
+  if (n > 1) return { book, n: n - 1 };
+  const i = BOOKS.indexOf(book);
+  const prev = BOOKS.slice(0, i).reverse().find((b) => available.has(b.id));
+  return prev ? { book: prev, n: prev.chapters } : null;
+}
+
+// The next / last added book (for swiping on the chapter tiles page).
+const nextBook = (book) => BOOKS.slice(BOOKS.indexOf(book) + 1).find((b) => available.has(b.id)) || null;
+const prevBook = (book) => BOOKS.slice(0, BOOKS.indexOf(book)).reverse().find((b) => available.has(b.id)) || null;
+
+// Swipe left / right on a phone. Calls onSwipe(1) for left (go forward), onSwipe(-1) for right.
+// Slow drags, up/down scrolls and text selection do not count.
+let slideDir = 0; // which side the next page slides in from
+function listenSwipe(onSwipe) {
+  let start = null;
+  const onStart = (e) => {
+    const t = e.touches[0];
+    start = e.touches.length === 1 ? { x: t.clientX, y: t.clientY, at: Date.now() } : null;
+  };
+  const onEnd = (e) => {
+    if (!start || !getSelection().isCollapsed) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    const quick = Date.now() - start.at < 600;
+    start = null;
+    if (!quick || Math.abs(dx) < 89 || Math.abs(dy) > 55) return;
+    onSwipe(dx < 0 ? 1 : -1);
+  };
+  app.addEventListener('touchstart', onStart, { passive: true });
+  app.addEventListener('touchend', onEnd, { passive: true });
+  cleanup = () => {
+    app.removeEventListener('touchstart', onStart);
+    app.removeEventListener('touchend', onEnd);
+  };
+}
+
+// Go to a page, sliding it in from the side you swiped toward.
+function slideTo(href, dir) {
+  if (!href) return;
+  slideDir = dir;
+  location.hash = href;
 }
 
 // ---------- read one chapter file ----------
@@ -350,6 +400,14 @@ function chaptersPage(book) {
     </header>
     <div class="grid nums">${tiles}</div>
   `);
+
+  // Swipe left / right to go to the next / last book.
+  const next = nextBook(book);
+  const prev = prevBook(book);
+  listenSwipe((dir) => {
+    const to = dir > 0 ? next : prev;
+    if (to) slideTo(`#/${to.id}`, dir);
+  });
 }
 
 async function versesPage(book, n) {
@@ -601,16 +659,20 @@ async function readPage(book, n, verse) {
 
 // Normal mode: one chapter, verse numbers, arrows to the next chapter.
 function normalRead(book, n, ch, verse) {
-  const prev = n > 1 ? `#/${book.id}/${n - 1}/read` : null;
-  const next = n < book.chapters ? `#/${book.id}/${n + 1}/read` : null;
+  // At the end of a book, the arrows and swipes go on to the next book.
+  const before = prevChapter(book, n);
+  const after = nextChapter(book, n);
+  const label = (c) => (c.book === book ? `Chapter ${c.n}` : `${c.book.name} ${c.n}`);
+  const prev = before && `#/${before.book.id}/${before.n}/read`;
+  const next = after && `#/${after.book.id}/${after.n}/read`;
 
   render(`
     <article class="reader">
       ${chapterHtml(book, n, ch)}
       <nav class="pager">
-        ${prev ? `<a class="pg" href="${prev}">${icon('chevron-left')}<span>Chapter ${n - 1}</span></a>` : '<span></span>'}
+        ${prev ? `<a class="pg" href="${prev}">${icon('chevron-left')}<span>${label(before)}</span></a>` : '<span></span>'}
         <a class="pg up" href="#top" data-top aria-label="Back to top" title="Back to top">${icon('arrow-up')}</a>
-        ${next ? `<a class="pg" href="${next}"><span>Chapter ${n + 1}</span>${icon('chevron-right')}</a>` : '<span></span>'}
+        ${next ? `<a class="pg" href="${next}"><span>${label(after)}</span>${icon('chevron-right')}</a>` : '<span></span>'}
       </nav>
     </article>
   `);
@@ -618,32 +680,11 @@ function normalRead(book, n, ch, verse) {
 
   if (verse) flashVerse(app, verse);
   else window.scrollTo({ top: 0 });
-  prefetch(book, n + 1);
-  prefetch(book, n - 1);
+  if (after) prefetch(after.book, after.n);
+  if (before) prefetch(before.book, before.n);
 
-  // Swipe left / right on a phone to go to the next / last chapter.
-  let start = null;
-  const onStart = (e) => {
-    const t = e.touches[0];
-    start = e.touches.length === 1 ? { x: t.clientX, y: t.clientY, at: Date.now() } : null;
-  };
-  const onEnd = (e) => {
-    if (!start || !getSelection().isCollapsed) return;
-    const t = e.changedTouches[0];
-    const dx = t.clientX - start.x;
-    const dy = t.clientY - start.y;
-    const quick = Date.now() - start.at < 600;
-    start = null;
-    if (!quick || Math.abs(dx) < 89 || Math.abs(dy) > 55) return;
-    const go = dx < 0 ? next : prev;
-    if (go) location.hash = go;
-  };
-  app.addEventListener('touchstart', onStart, { passive: true });
-  app.addEventListener('touchend', onEnd, { passive: true });
-  cleanup = () => {
-    app.removeEventListener('touchstart', onStart);
-    app.removeEventListener('touchend', onEnd);
-  };
+  // Swipe left / right on a phone to go to the next / last chapter (or book).
+  listenSwipe((dir) => slideTo(dir > 0 ? next : prev, dir));
 }
 
 // Focus mode: one long scroll, no verse numbers, no arrows.
@@ -1122,9 +1163,19 @@ addEventListener(
   { passive: true },
 );
 
-// Arrow keys: ← → go to the last / next chapter (normal reading mode).
+// Arrow keys: ← → go to the last / next chapter (normal reading mode),
+// or the last / next book on the chapter tiles page.
 document.addEventListener('keydown', (e) => {
-  if (focusMode || e.altKey || e.ctrlKey || e.metaKey || e.target.closest('input, textarea')) return;
+  if (e.altKey || e.ctrlKey || e.metaKey || e.target.closest('input, textarea')) return;
+  const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
+  const onBook = parts.length === 1 && findBook(parts[0]);
+  if (onBook && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
+    const dir = e.key === 'ArrowRight' ? 1 : -1;
+    const to = dir > 0 ? nextBook(onBook) : prevBook(onBook);
+    if (to) slideTo(`#/${to.id}`, dir);
+    return;
+  }
+  if (focusMode) return;
   const pg = e.key === 'ArrowLeft' ? app.querySelector('.pager > a.pg:first-child')
     : e.key === 'ArrowRight' ? app.querySelector('.pager > a.pg:last-child')
     : null;
