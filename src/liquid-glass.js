@@ -20,7 +20,10 @@ const UA = navigator.userAgent;
 /* ---------- What can this browser do? ---------- */
 // Only Chromium can run an SVG filter on what is *behind* an element.
 export const chromium = /(?:Chrome|Chromium)\/\d+/.test(UA) && !/CriOS|FxiOS|EdgiOS/.test(UA);
-export const canLive = chromium && !!(W.CSS && CSS.supports('backdrop-filter', 'url(#a)'));
+// Kyle (2026-12-15): "No more live glass, just frosted please."
+// So every browser uses the frosted look. To bring the bent "live" glass back on Chrome,
+// change false to: chromium && !!(W.CSS && CSS.supports('backdrop-filter', 'url(#a)'))
+export const canLive = false;
 
 /* ---------- One frame loop for every spring and job ---------- */
 const springs = new Set();
