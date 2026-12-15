@@ -2,7 +2,7 @@
 
 **1** Then 14 years later, I went up to Jerusalem again. This time Barnabas went with me, and I also brought Titus along.
 
-**2** I went because Jehovah showed me to go. While there, I explained the good news that I preach to the nations. I did this privately, meeting just with the men who were highly respected. I wanted to make sure that my work, past and present, was not being done for nothing.
+**2** I went up because it was revealed to me that I should go. While there, I explained the good news that I preach to the nations. I did this privately, meeting just with the men who were highly respected. I wanted to make sure that my work, past and present, was not being done for nothing.
 
 **3** Even Titus, who was with me, was not forced to be circumcised, even though he was Greek.
 
