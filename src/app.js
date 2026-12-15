@@ -2,7 +2,7 @@ import { SECTIONS, BOOKS, findBook, bookPath } from './books.js';
 import { drawIcons, icon } from './icons.js';
 import bookList from 'virtual:books'; // made by vite.config.js from public/books/
 import { registerSW } from 'virtual:pwa-register'; // Workbox, via vite-plugin-pwa
-import * as LG from './liquid-glass.js'; // Kyle's Liquid Glass UI kit
+import * as UI from './ui.js'; // springs, menu, switch, slider, segmented control (solid, no glass)
 import * as UF from './user-font.js'; // your own font for the verses (… menu)
 
 // Pages (in the address bar after #):
@@ -69,7 +69,7 @@ const inline = (s) =>
 //   browsing → Home, Search, More (theme, haptics, refresh, bookmark)
 //   reading  → Home, Focus mode, More (theme, text size, haptics, refresh, bookmark)
 //   focus    → just a back chevron (leaves focus mode)
-// The buttons share one glass capsule (from the Liquid Glass kit). The More menu grows out of its button.
+// The buttons share one solid capsule. The More menu grows out of its button.
 let dockTab = 'home';
 let dockHtml = '';
 let moreMenu = null; // opens / closes the More menu
@@ -94,20 +94,20 @@ function paintDock() {
     // Home sits in the middle, with Search and More on the sides.
     html = `<div class="dock-bar" data-lg>${link('search', '#/search', 'search', 'Search')}${link('home', '#/', 'house', 'Home')}${moreBtn}</div>${moreMenuHtml()}`;
   }
-  if (html === dockHtml) return; // nothing changed: keep the glass as it is
+  if (html === dockHtml) return; // nothing changed: keep the bar as it is
   dockHtml = html;
   moreMenu?.close();
   tools.innerHTML = html;
   drawIcons(tools);
-  LG.sweep();
-  LG.init(tools);
+  UI.sweep();
+  UI.init(tools);
   const btn = document.getElementById('more-btn');
   const panel = document.getElementById('more-panel');
   moreMenu = null;
   if (btn && panel) {
     // the open menu sits in the middle, just above the bar
-    moreMenu = LG.menu(btn, panel, (w, h) => ({ x: (tools.clientWidth - w) / 2, y: -h - 13 }));
-    LG.segmented(panel.querySelector('.lg-seg'), {
+    moreMenu = UI.menu(btn, panel, (w, h) => ({ x: (tools.clientWidth - w) / 2, y: -h - 13 }));
+    UI.segmented(panel.querySelector('.lg-seg'), {
       onSelect: (_, b) => {
         theme = b.dataset.themeSet;
         store.set('theme', theme);
@@ -136,7 +136,7 @@ where.setAttribute('data-lg-press', '');
 where.innerHTML = `<span class="where-t"></span>${icon('chevron-down', 16)}`;
 document.body.append(where);
 drawIcons(where);
-LG.add(where);
+UI.add(where);
 function setWhere(book, n) {
   where.href = `#/${book.id}`;
   where.title = `${book.name} ${n} · pick a chapter`;
@@ -146,8 +146,8 @@ function setWhere(book, n) {
 function render(html) {
   app.innerHTML = html;
   drawIcons(app);
-  LG.sweep(); // let go of the glass from the last page
-  LG.init(app);
+  UI.sweep(); // forget the surfaces from the last page
+  UI.init(app);
   app.classList.remove('enter', 'from-left', 'from-right');
   void app.offsetWidth; // restart the fade-in
   app.classList.add('enter');
@@ -157,7 +157,7 @@ function render(html) {
   }
 }
 
-// A glass banner that drops in from the top (Liquid Glass kit). Swipe it up to close it.
+// A solid banner that drops in from the top. Swipe it up to close it.
 // toast('Saved') or toast('New version', { label: 'Refresh', onClick, stay: true })
 let toastTimer;
 let toastOn = false;
@@ -168,8 +168,8 @@ toastEl.setAttribute('role', 'status');
 toastEl.innerHTML = '<span class="lg-toast__text"></span><span class="toast-act"></span>';
 toastEl.style.visibility = 'hidden';
 document.body.append(toastEl);
-LG.add(toastEl);
-const toastY = new LG.Spring(-140, {
+UI.add(toastEl);
+const toastY = new UI.Spring(-140, {
   response: 0.46,
   damping: 0.78,
   precision: 0.1,
@@ -209,7 +209,7 @@ function hideToast(vel = 0) {
 }
 {
   // swipe the banner up to close it
-  const tr = new LG.Tracker();
+  const tr = new UI.Tracker();
   let id = null;
   let sy = 0;
   toastEl.addEventListener('pointerdown', (e) => {
@@ -224,14 +224,14 @@ function hideToast(vel = 0) {
     if (e.pointerId !== id) return;
     tr.add(0, e.clientY);
     const dy = e.clientY - sy;
-    toastY.jump(dy > 0 ? LG.rubberband(dy, 120) : dy);
+    toastY.jump(dy > 0 ? UI.rubberband(dy, 120) : dy);
   });
   const up = (e) => {
     if (e.pointerId !== id) return;
     id = null;
     tr.add(0, e.clientY);
     const vy = tr.velocity()[1];
-    if (toastY.value + LG.project(vy) < -40) hideToast(vy);
+    if (toastY.value + UI.project(vy) < -40) hideToast(vy);
     else toastY.to(0, { velocity: vy });
   };
   toastEl.addEventListener('pointerup', up);
@@ -710,7 +710,7 @@ function moreMenuHtml() {
           ${icon('a-arrow-down', 16)}
           <div class="lg-slider" id="size-slider" role="slider" tabindex="0" aria-label="Text size" aria-valuemin="0" aria-valuemax="${SIZES.length - 1}" aria-valuenow="${sizeIndex}" aria-valuetext="${SIZES[sizeIndex]} pixels">
             <span class="lg-slider__track"><span class="lg-slider__fill"></span></span>
-            <span class="lg-slider__thumb"><span class="lg-solid"></span><span class="lg-replica"></span></span>
+            <span class="lg-slider__thumb"><span class="lg-solid"></span></span>
           </div>
           ${icon('a-arrow-up', 20)}
         </div>
@@ -728,7 +728,7 @@ function moreMenuHtml() {
           <span class="lbl" id="haptics-label">${icon('vibrate', 18)}<span>Haptics</span></span>
           <button type="button" class="lg-switch" role="switch" aria-checked="${haptics}" aria-labelledby="haptics-label" data-haptics>
             <span class="lg-switch__track"></span>
-            <span class="lg-switch__knob"><span class="lg-solid"></span><span class="lg-replica"></span></span>
+            <span class="lg-switch__knob"><span class="lg-solid"></span></span>
           </button>
         </div>
         <div class="more-sep"></div>
@@ -766,7 +766,7 @@ tools.addEventListener('click', (e) => {
   if (e.target.closest('[data-focus-off]')) return setFocus(false);
   if (e.target.closest('a.more-row.link')) setMenu(false);
 });
-// Haptics switch (the glass switch sends "change")
+// Haptics switch (the switch sends "change")
 tools.addEventListener('change', (e) => {
   if (e.target.id === 'font-file') return pickFont(e.target);
   const sw = e.target.closest('[data-haptics]');
@@ -775,7 +775,7 @@ tools.addEventListener('change', (e) => {
   store.set('haptics', haptics);
   if (haptics) buzz();
 });
-// Text size slider (the glass slider sends "input" with the step number)
+// Text size slider (the slider sends "input" with the step number)
 tools.addEventListener('input', (e) => {
   if (e.target.id === 'size-slider' && e.detail !== sizeIndex) setSize(e.detail);
 });
@@ -1077,7 +1077,7 @@ bar.innerHTML = `
   <button class="icon-btn sm" data-act="remove" aria-label="Remove highlight" title="Remove highlight" hidden>${icon('eraser', 18)}</button>`;
 document.body.append(bar);
 drawIcons(bar);
-LG.add(bar);
+UI.add(bar);
 
 let current = null; // { section, s, e, active, fromMark }
 const coarse = matchMedia('(pointer: coarse)').matches; // touch screen?

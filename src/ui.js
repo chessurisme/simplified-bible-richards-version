@@ -1,13 +1,9 @@
-/*! Liquid Glass UI 1.0 — Kyle's glass kit, trimmed for the Bible app. MIT License.
+/* UI parts for the Bible app: springs, a menu that grows out of its button, a switch,
+ * a slider and a segmented control.
  *
- * What is here (from the kit):
- *   - the glass material: a frosted backdrop with a tint, a bevel, a rim of light and a glow
- *     (the kit's bent "live" glass was removed on Kyle's ask: frosted only, and lighter)
- *   - springs, the "press" grow + glow, and squash-and-stretch
- *   - switch, slider, segmented control and a menu that grows out of its button
- *
- * The kit's mirror engine, sheets, alerts, Control Center slider and the WebGL melt demo are left
- * out: the app has no pictures behind its glass, so they would only add weight.
+ * Plain solid surfaces only (Kyle, 2026-12-15: "remove all liquid glass, just basic tiles").
+ * No blur, no see-through layers, no moving light, no lens or squash effects:
+ * every surface is a solid card drawn by plain CSS (see ui.css).
  */
 const W = window;
 const D = document;
@@ -133,196 +129,29 @@ export const rubberband = (o, dim, c = 0.55) => (o * dim * c) / (dim + c * Math.
 // where a flick would come to rest (Apple's deceleration rate)
 export const project = (v, d = 0.998) => ((v / 1000) * d) / (1 - d);
 
-// squash and stretch along the direction of movement, like a drop of water
-export function stretch(el, o = {}) {
-  const max = o.max ?? 0.3;
-  const gain = o.gain ?? 1 / 2400;
-  let ang = 0;
-  const amt = new Spring(0, {
-    response: 0.4,
-    damping: 0.5,
-    precision: 0.0004,
-    onUpdate: (a) => {
-      if (Math.abs(a) < 0.0006) {
-        el.style.transform = '';
-        return;
-      }
-      const s = (1 + a).toFixed(4);
-      const q = (1 / (1 + a)).toFixed(4);
-      el.style.transform =
-        o.axis === 'x' ? `scale(${s},${q})` : o.axis === 'y' ? `scale(${q},${s})` : `rotate(${ang}rad) scale(${s},${q}) rotate(${-ang}rad)`;
-    },
-  });
-  return {
-    feed(vx, vy) {
-      const sp = Math.hypot(vx, vy);
-      if (sp > 40) ang = Math.atan2(vy, vx);
-      amt.to(Math.min(max, sp * gain), { response: 0.16, damping: 1 });
-    },
-    release() {
-      amt.to(0, { response: 0.5, damping: 0.42 });
-    },
-    spring: amt,
-  };
-}
+/* ---------- Surface: a solid card ---------- */
+// Just a class: ui.css gives it a solid fill, a thin edge and a soft shadow.
+// Pressing is plain CSS (:active), so no script runs per tap.
+const registry = new Set();
+export const add = (el) => {
+  if (!el) return null;
+  el.classList.add('lg');
+  registry.add(el);
+  return el;
+};
 
-/* ---------- Light: one direction for all glass ---------- */
-// The rim light turns to face your finger or mouse.
-const light = { x: -0.55, y: -0.83 };
-const lightJob = () => later('light', writeLight);
-const LX = new Spring(light.x, { response: 0.7, precision: 0.0005, onUpdate: lightJob });
-const LY = new Spring(light.y, { response: 0.7, precision: 0.0005, onUpdate: lightJob });
-function writeLight() {
-  let x = LX.value;
-  let y = LY.value;
-  const m = Math.hypot(x, y) || 1;
-  x /= m;
-  y /= m;
-  light.x = x;
-  light.y = y;
-  lightVals = [x.toFixed(3), y.toFixed(3), (Math.atan2(x, -y) * 57.2958).toFixed(1) + 'deg'];
-  lit.forEach(paintLight);
-  for (const g of grids) paintLight(g);
-}
-// Speed: the light is written ONLY on the glass and on the tile grids, not on the whole page.
-// (Setting it on <html> made the browser re-check every word of a chapter on every mouse move.)
-let lightVals = null;
-const lit = new Set(); // glass elements
-const grids = D.getElementsByClassName('grid'); // tile grids (live list, always up to date)
-function paintLight(el) {
-  if (!lightVals) return;
-  const s = el.style;
-  s.setProperty('--lg-lx', lightVals[0]);
-  s.setProperty('--lg-ly', lightVals[1]);
-  s.setProperty('--lg-angle', lightVals[2]);
-}
-function aim(px, py) {
-  let dx = px - W.innerWidth / 2;
-  let dy = py - W.innerHeight * 0.4;
-  const m = Math.hypot(dx, dy);
-  if (m < 2) return;
-  dx /= m;
-  dy /= m;
-  LX.to(dx * 0.7 - 0.105);
-  LY.to(dy * 0.7 - 0.28); // lean toward "from above"
-}
-// Speed: the light turns toward your finger when you touch or click, not on every mouse move.
-W.addEventListener('pointerdown', (e) => aim(e.clientX, e.clientY), { passive: true });
-writeLight();
-
-/* ---------- Glass: one element of frosted glass ---------- */
-// Frosted only (Kyle, 2026-12-15): a blur of what is behind, plus a tint, bevel, rim and glow.
-// Speed: the blur (backdrop-filter) is only used on glass that FLOATS over the page
-// (bottom bar, top label, More menu, toasts, highlight bar). Glass buttons inside the page
-// and glass inside other glass (switch knob, slider thumb) sit on a plain background,
-// so a blur there would cost work and look the same. They keep the tint, bevel and rim.
-const registry = new Map();
-class Glass {
-  constructor(el) {
-    this.el = el;
-    el.classList.add('lg');
-    const fx = D.createElement('span');
-    fx.className = 'lg-fx';
-    fx.setAttribute('aria-hidden', 'true');
-    fx.innerHTML =
-      '<span class="lg-fx__tint"></span><span class="lg-fx__bevel"></span><span class="lg-fx__rim"></span><span class="lg-fx__glow"></span>';
-    el.insertBefore(fx, el.firstChild);
-    this.fx = fx;
-    registry.set(el, this);
-    lit.add(el);
-    paintLight(el);
-    if (el.hasAttribute('data-lg-press')) press(this);
-    this.frost();
-  }
-  frost() {
-    const el = this.el;
-    const flat = el.closest('#app') || el.parentElement?.closest('.lg');
-    el.setAttribute('data-lg-engine', flat ? 'flat' : 'frost');
-    if (flat) return;
-    // read the look once (no re-reading on resize: the blur does not depend on size)
-    const cs = getComputedStyle(el);
-    const num = (n, d) => {
-      const v = parseFloat(cs.getPropertyValue(n));
-      return isFinite(v) ? v : d;
-    };
-    const v = `blur(${(num('--lg-frost', 1.5) + 3.7).toFixed(1)}px) saturate(${num('--lg-saturate', 1.5)})`;
-    el.style.backdropFilter = v;
-    el.style.webkitBackdropFilter = v;
-  }
-  destroy() {
-    this.el.style.backdropFilter = this.el.style.webkitBackdropFilter = '';
-    registry.delete(this.el);
-    lit.delete(this.el);
-    this.fx.remove();
-    this.el.classList.remove('lg');
-  }
-}
-
-/* ---------- Touch: the glass grows and glows from your finger ---------- */
-function press(g) {
-  const el = g.el;
-  const S = new Spring(1, {
-    response: 0.3,
-    damping: 0.6,
-    precision: 0.0004,
-    onUpdate: (v) => {
-      el.style.scale = Math.abs(v - 1) < 0.0005 ? '' : v.toFixed(4);
-    },
-  });
-  const G = new Spring(0, { response: 0.25, precision: 0.002, onUpdate: (v) => el.style.setProperty('--glow', v.toFixed(3)) });
-  const amt = () => parseFloat(getComputedStyle(el).getPropertyValue('--lg-press')) || 1.06;
-  const at = (e) => {
-    const r = el.getBoundingClientRect();
-    el.style.setProperty('--gx', (((e.clientX - r.left) / r.width) * 100).toFixed(1) + '%');
-    el.style.setProperty('--gy', (((e.clientY - r.top) / r.height) * 100).toFixed(1) + '%');
-  };
-  let id = null;
-  el.addEventListener('pointerdown', (e) => {
-    if (e.button > 0) return;
-    id = e.pointerId;
-    at(e);
-    S.to(amt(), { response: 0.22, damping: 0.65 });
-    G.to(1, { response: 0.14 });
-  });
-  el.addEventListener('pointermove', (e) => {
-    if (e.pointerId === id) at(e);
-  });
-  const up = (e) => {
-    if (e.pointerId !== id) return;
-    id = null;
-    S.to(1, { response: 0.42, damping: 0.48 });
-    G.to(0, { response: 0.55 });
-  };
-  ['pointerup', 'pointercancel', 'pointerleave'].forEach((t) => el.addEventListener(t, up));
-  el.addEventListener('keydown', (e) => {
-    if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) {
-      el.style.setProperty('--gx', '50%');
-      el.style.setProperty('--gy', '50%');
-      S.to(amt(), { response: 0.2 });
-      G.to(0.8, { response: 0.12 });
-      setTimeout(() => {
-        S.to(1, { response: 0.42, damping: 0.48 });
-        G.to(0, { response: 0.5 });
-      }, 140);
-    }
-  });
-}
-
-export const add = (el) => (el ? registry.get(el) || new Glass(el) : null);
-
-// Glass whose element left the page (the app redraws pages) is let go.
+// Forget surfaces whose element left the page (the app redraws pages).
 export function sweep() {
-  registry.forEach((g, el) => {
-    if (!el.isConnected) g.destroy();
+  registry.forEach((el) => {
+    if (!el.isConnected) registry.delete(el);
   });
 }
 
 /* ---------- Parts ---------- */
-// Switch: the knob turns into a clear lens while you hold it
+// Switch: drag the knob or tap to flip it
 export function switchUI(sw) {
   if (!sw || sw._lg) return sw && sw._lg;
   const knob = sw.querySelector('.lg-switch__knob');
-  add(knob);
   const travel = () => sw.clientWidth - knob.offsetWidth - 4;
   let on = sw.getAttribute('aria-checked') === 'true';
   let id = null;
@@ -337,15 +166,6 @@ export function switchUI(sw) {
       knob.style.translate = v.toFixed(2) + 'px 0';
     },
   });
-  const S = new Spring(1, {
-    response: 0.28,
-    damping: 0.6,
-    precision: 0.0005,
-    onUpdate: (v) => {
-      knob.style.scale = Math.abs(v - 1) < 0.0005 ? '' : v.toFixed(4);
-    },
-  });
-  const st = stretch(knob, { axis: 'x', max: 0.22 });
   const tr = new Tracker();
   X.jump(on ? travel() : 0);
   function set(v, vel = 0) {
@@ -363,8 +183,6 @@ export function switchUI(sw) {
     moved = false;
     tr.reset();
     tr.add(e.clientX, 0);
-    sw.classList.add('is-lens');
-    S.to(1.42, { response: 0.24, damping: 0.66 });
   });
   sw.addEventListener('pointermove', (e) => {
     if (e.pointerId !== id) return;
@@ -376,7 +194,6 @@ export function switchUI(sw) {
     if (x < 0) x = -rubberband(-x, 30);
     else if (x > T) x = T + rubberband(x - T, 30);
     X.jump(x);
-    st.feed(tr.velocity()[0], 0);
   });
   const up = (e) => {
     if (e.pointerId !== id) return;
@@ -384,9 +201,6 @@ export function switchUI(sw) {
     tr.add(e.clientX, 0);
     const vx = tr.velocity()[0];
     set(moved ? X.value + project(vx) > travel() / 2 : !on, vx);
-    st.release();
-    S.to(1, { response: 0.36, damping: 0.55 });
-    sw.classList.remove('is-lens');
   };
   sw.addEventListener('pointerup', up);
   sw.addEventListener('pointercancel', up);
@@ -402,12 +216,11 @@ export function switchUI(sw) {
   });
 }
 
-// Slider: the thumb becomes a magnifier while you drag
+// Slider: drag the thumb, or use the arrow keys
 export function sliderUI(sl) {
   if (!sl || sl._lg) return sl && sl._lg;
   const thumb = sl.querySelector('.lg-slider__thumb');
   const fill = sl.querySelector('.lg-slider__fill');
-  add(thumb);
   const min = +(sl.getAttribute('aria-valuemin') || 0);
   const max = +(sl.getAttribute('aria-valuemax') || 100);
   let val = +(sl.getAttribute('aria-valuenow') || 50);
@@ -422,15 +235,6 @@ export function sliderUI(sl) {
       fill.style.width = Math.max(0, x + thumb.offsetWidth / 2).toFixed(1) + 'px';
     },
   });
-  const S = new Spring(1, {
-    response: 0.26,
-    damping: 0.62,
-    precision: 0.0005,
-    onUpdate: (v) => {
-      thumb.style.scale = Math.abs(v - 1) < 0.0005 ? '' : v.toFixed(4);
-    },
-  });
-  const st = stretch(thumb, { axis: 'x', max: 0.2, gain: 1 / 3000 });
   const tr = new Tracker();
   const xOf = (v) => ((v - min) / (max - min)) * span();
   function set(v, emit = true) {
@@ -449,8 +253,6 @@ export function sliderUI(sl) {
     sl.setPointerCapture(id);
     tr.reset();
     tr.add(e.clientX, 0);
-    sl.classList.add('is-lens');
-    S.to(1.5, { response: 0.24, damping: 0.66 });
     set(fromX(e.clientX));
     P.to(xOf(val), { response: 0.22, damping: 0.9 });
   });
@@ -464,15 +266,11 @@ export function sliderUI(sl) {
     if (x < 0) x = -rubberband(-x, 24);
     else if (x > sp) x = sp + rubberband(x - sp, 24);
     P.jump(x);
-    st.feed(tr.velocity()[0], 0);
   });
   const up = (e) => {
     if (e.pointerId !== id) return;
     id = null;
     P.to(xOf(val), { response: 0.3, damping: 0.7 });
-    st.release();
-    S.to(1, { response: 0.36, damping: 0.55 });
-    sl.classList.remove('is-lens');
   };
   sl.addEventListener('pointerup', up);
   sl.addEventListener('pointercancel', up);
@@ -501,12 +299,11 @@ export function sliderUI(sl) {
   });
 }
 
-// Segmented control: a glass pill that slides, stretches and turns into a lens when dragged
+// Segmented control: a solid pill that slides to the picked option (tap it or drag it)
 export function segmented(root, o = {}) {
   if (!root || root._lg) return root && root._lg;
   const items = [...root.querySelectorAll('[role=tab], [role=radio]')];
   const pill = root.querySelector('.lg-seg__pill');
-  add(pill);
   let idx = Math.max(
     0,
     items.findIndex((b) => b.getAttribute('aria-selected') === 'true' || b.getAttribute('aria-checked') === 'true'),
@@ -516,27 +313,14 @@ export function segmented(root, o = {}) {
   let sx = 0;
   let s0 = 0;
   let moved = false;
-  const st = stretch(pill, { axis: 'x', max: 0.24, gain: 1 / 2600 });
   const tr = new Tracker();
-  const S = new Spring(1, {
-    response: 0.26,
-    damping: 0.62,
-    precision: 0.0005,
-    onUpdate: (v) => {
-      pill.style.scale = Math.abs(v - 1) < 0.0005 ? '' : v.toFixed(4);
-    },
-  });
   const xOf = (i) => items[i].offsetLeft + (items[i].offsetWidth - pill.offsetWidth) / 2;
   const X = new Spring(0, {
     response: 0.38,
     damping: 0.76,
     precision: 0.05,
-    onUpdate: (v, s) => {
+    onUpdate: (v) => {
       pill.style.translate = v.toFixed(2) + 'px 0';
-      if (!drag) st.feed(s.velocity, 0);
-    },
-    onRest: () => {
-      if (!drag) st.release();
     },
   });
   const nearest = (x) => {
@@ -567,12 +351,6 @@ export function segmented(root, o = {}) {
     X.to(xOf(i), { velocity: vel });
     if (changed && user && o.onSelect) o.onSelect(i, items[i]);
   }
-  function lens(onOff) {
-    root.classList.toggle('is-lens', onOff);
-    S.to(onOff ? o.lens || 1.14 : 1, onOff ? { response: 0.24, damping: 0.66 } : { response: 0.38, damping: 0.55 });
-    pill.style.setProperty('--lg-zoom', onOff ? '0.14' : '');
-    refresh(pill);
-  }
   root.addEventListener('pointerdown', (e) => {
     if (e.button > 0) return;
     id = e.pointerId;
@@ -585,7 +363,6 @@ export function segmented(root, o = {}) {
     drag = b === items[idx];
     if (drag) {
       root.setPointerCapture(id);
-      lens(true);
     }
   });
   root.addEventListener('pointermove', (e) => {
@@ -599,7 +376,6 @@ export function segmented(root, o = {}) {
     if (x < lo) x = lo - rubberband(lo - x, 50);
     else if (x > hi) x = hi + rubberband(x - hi, 50);
     X.jump(x);
-    st.feed(tr.velocity()[0], 0);
     const n = nearest(x);
     items.forEach((b, j) => b.classList.toggle('is-near', j === n));
   });
@@ -610,9 +386,7 @@ export function segmented(root, o = {}) {
     const vx = tr.velocity()[0];
     if (drag) {
       drag = false;
-      lens(false);
-      st.release();
-      items.forEach((b) => b.classList.remove('is-near'));
+        items.forEach((b) => b.classList.remove('is-near'));
       select(nearest(X.value + project(vx) * 0.25), vx);
     } else if (!moved) {
       const b = e.target.closest('[role=tab], [role=radio]');
@@ -716,10 +490,9 @@ export function menu(btn, m, place) {
   };
 }
 
-// Turn every [data-lg] inside root into glass, and wire up switches, sliders and segmented controls.
+// Give every [data-lg] inside root the solid card look, and wire up switches, sliders and segmented controls.
 export function init(root = D) {
   root.querySelectorAll('[data-lg]').forEach(add);
-  for (const g of grids) paintLight(g); // new tiles get the light right away
   root.querySelectorAll('.lg-switch').forEach(switchUI);
   root.querySelectorAll('.lg-slider').forEach(sliderUI);
 }

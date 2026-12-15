@@ -1,95 +1,46 @@
 /*! Liquid Glass UI 1.0 — styles, from Kyle's glass kit (trimmed for the Bible app). MIT License. */
+/* UI parts: solid surfaces only. No blur, no see-through layers, no moving light. */
 :root {
   --lg-font: var(--sans);
   --lg-accent: #6e56cf; /* the app icon's purple */
   --lg-green: #34c759;
-  --lg-red: #ff3b30;
-  --lg-look: 0.1; /* 0 = clear, 1 = tinted */
-  --lg-lx: -0.55;
-  --lg-ly: -0.83;
-  --lg-angle: -33deg; /* light, set by the engine */
   --lg-ease: cubic-bezier(0.23, 1, 0.32, 1);
   --lg-ink: var(--ink);
   --lg-ink-2: var(--muted);
-  --lg-fill-rgb: 255 255 255;
-  --lg-shadow: 0 10px 28px -8px rgb(0 0 0 / 0.28), 0 2px 6px -1px rgb(0 0 0 / 0.12);
+  --lg-knob: #ffffff;
 }
 :root[data-theme='dark'] {
   --lg-accent: #a594f0;
-  --lg-fill-rgb: 58 65 65; /* the app's slate */
-  --lg-shadow: 0 10px 28px -8px rgb(0 0 0 / 0.6), 0 2px 6px -1px rgb(0 0 0 / 0.35);
+  --lg-knob: #e2e2e2;
 }
 
-/* ---- The material ---- */
-:where(.lg) { position: relative; }
+/* ---- The surface: a plain solid card (same as the tiles) ---- */
 .lg {
-  --lg-fill-a: 0.16;
-  --lg-look-k: 0.6;
-  --lg-shine: 1;
-  isolation: isolate;
+  position: relative;
   color: var(--lg-ink);
+  background: var(--card);
+  border: 1px solid var(--card-edge);
+  box-shadow: var(--card-float);
   -webkit-tap-highlight-color: transparent;
-  box-shadow: var(--lg-shadow);
 }
-.lg--clear { --lg-fill-a: 0.02; --lg-look-k: 0.4; --lg-frost: 0.4; --lg-rainbow: 0.5; }
-.lg-fx, .lg-fx > * { position: absolute; inset: 0; border-radius: inherit; pointer-events: none; }
-.lg-fx { z-index: -1; }
-.lg-fx__tint {
-  background: rgb(var(--lg-fill-rgb) / calc(var(--lg-fill-a) + var(--lg-look) * var(--lg-look-k)));
-  transition: background-color 0.3s ease;
-}
-.lg-fx__bevel {
-  box-shadow:
-    inset calc(var(--lg-lx) * -7px) calc(var(--lg-ly) * -7px) 12px -8px rgb(255 255 255 / calc(0.8 * var(--lg-shine))),
-    inset calc(var(--lg-lx) * 6px) calc(var(--lg-ly) * 6px) 12px -8px rgb(255 255 255 / calc(0.38 * var(--lg-shine))),
-    inset 0 0 0 0.5px rgb(255 255 255 / calc(0.18 * var(--lg-shine))),
-    inset 0 0 0 0.5px rgb(0 0 0 / 0.05);
-}
-.lg-fx__rim {
-  padding: 1.3px;
-  opacity: min(1, var(--lg-shine));
-  background: conic-gradient(from var(--lg-angle), rgb(255 255 255 / 0.95), rgb(255 255 255 / 0.32) 12%, rgb(255 255 255 / 0.06) 25%, rgb(255 255 255 / 0.5) 50%, rgb(255 255 255 / 0.06) 75%, rgb(255 255 255 / 0.32) 88%, rgb(255 255 255 / 0.95));
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-}
-.lg-fx__glow {
-  opacity: max(var(--glow, 0), var(--hov, 0));
-  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgb(255 255 255 / 0.5), rgb(255 255 255 / 0.14) 56px, transparent 140px);
-}
-:root[data-theme='dark'] .lg-fx__glow {
-  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgb(255 255 255 / 0.22), rgb(255 255 255 / 0.07) 56px, transparent 140px);
-}
-:root[data-theme='dark'] .lg { --lg-shine: 0.55; }
-@media (hover: hover) and (pointer: fine) { [data-lg-press]:hover { --hov: 0.22; } }
+/* inside the page (buttons) the card sits lower */
+#app .lg { box-shadow: var(--card-shadow); }
+@media (hover: hover) and (pointer: fine) { [data-lg-press]:hover { background: var(--card-hover); } }
+[data-lg-press] { transition: background-color var(--fast) var(--ease), box-shadow var(--fast) var(--ease); }
+[data-lg-press]:active { box-shadow: var(--card-press); border-color: transparent; }
 .lg:focus-visible, .lg-switch:focus-visible, .lg-slider:focus-visible, .lg-seg [role='radio']:focus-visible {
   outline: 2.5px solid var(--lg-accent);
   outline-offset: 3px;
 }
 
-/* lens helpers: a solid face that fades away, and a stand-in for what is under the lens */
+/* the solid face of the switch knob, slider thumb and theme pill */
 .lg-solid {
   position: absolute;
   inset: 0;
   z-index: -1;
   border-radius: inherit;
-  background: #fff;
-  transition: opacity 0.18s var(--lg-ease);
+  background: var(--lg-knob);
 }
-.is-lens .lg-solid { opacity: 0; }
-.lg-replica {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  z-index: -2;
-  translate: 0 -50%;
-  opacity: 0;
-  transition: opacity 0.15s ease;
-}
-.is-lens .lg-replica { opacity: 1; }
-.lg-switch__knob, .lg-slider__thumb, .lg-seg__pill { overflow: hidden; }
-[data-lg-engine='live'] > .lg-replica { display: none; }
 
 /* ---- Buttons ---- */
 .lg-btn {
@@ -117,8 +68,9 @@
 .lg-btn--lg { --h: var(--control-lg); padding: 0 26px; }
 .lg-btn--icon { width: var(--h); padding: 0; }
 .lg-btn--prominent { color: #fff; }
-.lg-btn--prominent > .lg-fx > .lg-fx__tint { background: color-mix(in srgb, var(--lg-tint, var(--lg-accent)) 84%, transparent); }
-/* plain buttons for use on top of glass (never stack glass on glass) */
+.lg-btn--prominent, .lg.lg-btn--prominent { background: var(--lg-accent); border-color: var(--lg-accent); }
+@media (hover: hover) and (pointer: fine) { .lg-btn--prominent[data-lg-press]:hover { background: var(--lg-accent); filter: brightness(1.06); } }
+/* plain buttons for use on top of a card */
 .lg-btn--plain { background: color-mix(in srgb, currentColor 11%, transparent); color: inherit; }
 .lg-btn--plain:active { scale: 0.97; }
 
@@ -182,15 +134,8 @@
   width: 40px;
   height: 26px;
   border-radius: 999px;
-  --lg-bezel: 11;
-  --lg-bend: 9;
-  --lg-zoom: 0.16;
-  --lg-frost: 0;
-  --lg-rainbow: 0.5;
   box-shadow: 0 3px 8px rgb(0 0 0 / 0.18), 0 1px 1px rgb(0 0 0 / 0.06);
 }
-.lg-switch .lg-replica { height: 116%; background: rgb(120 120 128 / 0.5); }
-.lg-switch[aria-checked='true'] .lg-replica { background: var(--lg-green); }
 
 /* ---- Slider ---- */
 .lg-slider { position: relative; display: flex; align-items: center; flex: 1; min-width: 120px; height: 44px; cursor: pointer; touch-action: none; }
@@ -204,14 +149,8 @@
   width: 38px;
   height: 24px;
   border-radius: 99px;
-  --lg-bezel: 10;
-  --lg-bend: 8;
-  --lg-zoom: 0.22;
-  --lg-frost: 0;
-  --lg-rainbow: 0.5;
   box-shadow: 0 2px 7px rgb(0 0 0 / 0.22);
 }
-.lg-slider .lg-replica { height: 25%; background: linear-gradient(90deg, var(--lg-accent) 50%, rgb(120 120 128 / 0.55) 50%); }
 
 /* ---- Segmented control ---- */
 .lg-seg {
@@ -231,13 +170,10 @@
   top: 2px;
   bottom: 2px;
   border-radius: 999px;
-  --lg-bezel: 12;
-  --lg-bend: 10;
-  --lg-frost: 0;
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.16);
 }
-.lg-seg__pill .lg-solid { background: rgb(255 255 255 / 0.95); }
-:root[data-theme='dark'] .lg-seg__pill .lg-solid { background: rgb(255 255 255 / 0.2); }
+:root[data-theme='dark'] .lg-seg__pill .lg-solid { background: var(--surface); }
+:root[data-theme='dark'] .lg-switch__knob .lg-solid, :root[data-theme='dark'] .lg-slider__thumb .lg-solid { background: var(--lg-knob); }
 .lg-seg [role='radio'] {
   position: relative;
   z-index: 1;
@@ -254,7 +190,6 @@
   transition: opacity 0.2s ease;
 }
 .lg-seg [role='radio'][aria-checked='false'] { opacity: 0.6; }
-.lg-seg.is-lens [role='radio'].is-near { opacity: 1; }
 
 /* ---- Menu ---- */
 .lg-menu {
@@ -265,12 +200,7 @@
   overflow: hidden;
   visibility: hidden;
   border-radius: 24px;
-  --lg-bezel: 22;
-  --lg-bend: 16;
-  --lg-frost: 5;
-  --lg-fill-a: 0.55;
 }
-:root[data-theme='dark'] .lg-menu { --lg-fill-a: 0.62; }
 .lg-menu.is-open { visibility: visible; }
 .lg-menu__items {
   position: absolute;
@@ -301,16 +231,11 @@
   border-radius: 28px;
   touch-action: none;
   cursor: grab;
-  --lg-frost: 7;
-  --lg-fill-a: 0.5;
 }
 .lg-toast:not(.has-btn) { padding-right: 20px; }
 .lg-toast__text { font: 500 var(--text-sm) / 1.35 var(--lg-font); }
 
 /* ---- Accessibility ---- */
-@media (prefers-reduced-transparency: reduce) { .lg-fx__tint { background: rgb(var(--lg-fill-rgb) / 0.94); } }
-@media (prefers-contrast: more) {
-  .lg { outline: 1.5px solid var(--lg-ink-2); outline-offset: -1.5px; }
-  .lg-fx__tint { background: rgb(var(--lg-fill-rgb) / 0.86); }
-}
-@media (prefers-reduced-motion: reduce) { .lg-solid, .lg-replica, .lg-menu__items { transition: none; } }
+@media (prefers-contrast: more) { .lg { outline: 1.5px solid var(--lg-ink-2); outline-offset: -1.5px; } }
+@media (prefers-reduced-motion: reduce) { .lg-menu__items { transition: none; } }
+.lg-switch__knob, .lg-slider__thumb, .lg-seg__pill { isolation: isolate; overflow: hidden; }
