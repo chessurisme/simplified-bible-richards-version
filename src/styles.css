@@ -180,42 +180,19 @@ a { color: inherit; text-decoration: none; }
 /* thin, quiet scrollbar */
 * { scrollbar-width: thin; scrollbar-color: var(--faint) transparent; }
 
-/* ---------- tiles: "glass lite" from the Liquid Glass kit ----------
-   Real glass (liquid-glass.css) is used on the floating parts: the bottom bar, the top label,
-   the More menu, buttons, the highlight bar and the toasts. Tiles come in big numbers
-   (Psalms has 150), so they get the same bevel and rim of light in plain CSS, with no filter. */
+/* ---------- tiles: plain solid cards ----------
+   A light fill, a thin edge, a soft shadow. No moving light, no blur: cheap to draw,
+   even with 150 tiles (Psalms). Pressed = pushed in, the shape does not move. */
 .tile {
   --fill: var(--card);
   position: relative;
-  border: 1px solid transparent;
-  background:
-    var(--fill) padding-box,
-    conic-gradient(from var(--lg-angle), #ffffffee, #ffffff40 12%, #0000000d 25%, #ffffff80 50%, #0000000d 75%, #ffffff40 88%, #ffffffee) border-box;
-  box-shadow:
-    inset calc(var(--lg-lx) * -5px) calc(var(--lg-ly) * -5px) 9px -7px #ffffffd9,
-    inset calc(var(--lg-lx) * 4px) calc(var(--lg-ly) * 4px) 9px -7px #ffffff73,
-    0 0 0 0.5px #00000014,
-    0 1px 2px #0000000a,
-    0 6px 14px -6px #00000024;
-  /* No box-shadow here: the light moves every frame, and a shadow transition on
-     150 tiles made each mouse move cost ~5x more. */
-  transition:
-    background-color var(--fast) var(--ease),
-    scale var(--response) var(--ease);
-}
-:root[data-theme='dark'] .tile {
-  background:
-    var(--fill) padding-box,
-    conic-gradient(from var(--lg-angle), #ffffff59, #ffffff1a 12%, #00000033 25%, #ffffff26 50%, #00000033 75%, #ffffff1a 88%, #ffffff59) border-box;
-  box-shadow:
-    inset calc(var(--lg-lx) * -5px) calc(var(--lg-ly) * -5px) 9px -7px #ffffff40,
-    inset calc(var(--lg-lx) * 4px) calc(var(--lg-ly) * 4px) 9px -7px #ffffff1a,
-    0 0 0 0.5px #00000066,
-    0 6px 14px -6px #000000a6;
+  border: 1px solid var(--card-edge);
+  background: var(--fill);
+  box-shadow: var(--card-shadow);
+  transition: box-shadow var(--fast) var(--ease), border-color var(--fast) var(--ease);
 }
 a.tile:hover { --fill: var(--card-hover); }
-/* pressed = the tile grows a little, like the kit's glass */
-a.tile:active { scale: 1.06; transition-duration: var(--instant); }
+a.tile:active { box-shadow: var(--card-press); border-color: transparent; }
 .icon-btn:active { box-shadow: var(--inset); }
 
 .icon-btn {
@@ -325,13 +302,10 @@ h1, h2 {
   height: var(--control-lg);
   margin-bottom: var(--space-4);
   padding: 0 var(--space-5);
-  border: 0;
   border-radius: 999px;
-  background: none;
   color: var(--ink);
   font: 500 var(--text-base) var(--sans);
   cursor: pointer;
-  --lg-press: 1.03;
 }
 .wide-btn.lg-btn--prominent { color: #fff; }
 
@@ -469,7 +443,7 @@ h1, h2 {
 }
 
 /* ---------- More menu (…) ---------- */
-/* A glass menu (Liquid Glass kit) that grows out of the … button and opens above the bar. */
+/* A solid menu that grows out of the … button and opens above the bar. */
 .more-items { width: 267px; padding: var(--space-3); }
 .more-row {
   display: flex;
@@ -560,8 +534,6 @@ mark.pink { background: var(--hl-pink); }
   gap: var(--space-2);
   padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
   border-radius: 999px;
-  --lg-fill-a: 0.55;
-  --lg-frost: 6;
   animation: appear var(--fast) var(--ease);
 }
 .hl-bar .icon-btn { border-radius: 999px; }
@@ -685,7 +657,7 @@ body:not(.reading) .progress-line { display: none; }
 }
 
 /* ---------- floating bottom bar: Search, Home (middle), More ---------- */
-/* One glass capsule (Liquid Glass kit). The page shows through it, bent at the rim. */
+/* One solid capsule (a plain card). */
 .dock {
   position: fixed;
   left: 50%;
@@ -706,10 +678,6 @@ body:not(.reading) .progress-line { display: none; }
   gap: var(--space-1);
   padding: 5px;
   border-radius: 999px;
-  --lg-bezel: 18;
-  --lg-bend: 16;
-  --lg-frost: 2.5;
-  --lg-fill-a: 0.32;
 }
 .dock-btn {
   display: grid;
@@ -734,9 +702,9 @@ body:not(.reading) .progress-line { display: none; }
 }
 .dock-btn[aria-current='page'] .icon,
 .dock-btn[aria-expanded='true'] .icon { stroke-width: 2.25; }
-/* focus mode: one round glass button */
-.dock-btn.dock-solo { width: var(--control-lg); height: var(--control-lg); color: var(--ink); --lg-fill-a: 0.32; }
-.dock-btn.dock-solo:active { background: none; }
+/* focus mode: one round solid button */
+.dock-btn.dock-solo { width: var(--control-lg); height: var(--control-lg); color: var(--ink); background: var(--card); border: 1px solid var(--card-edge); }
+.dock-btn.dock-solo:active { background: var(--card); }
 
 /* ---------- floating label at the top: "Genesis 3" ---------- */
 /* Same soft card as the dock buttons. Shows on scroll up, hides on scroll down. */
@@ -756,8 +724,6 @@ body:not(.reading) .progress-line { display: none; }
   font-size: var(--text-sm);
   font-weight: 500;
   white-space: nowrap;
-  --lg-frost: 2.5;
-  --lg-fill-a: 0.35;
   transform: translate(-50%, calc(-100% - var(--space-6)));
   opacity: 0;
   pointer-events: none;
@@ -795,8 +761,8 @@ a.kicker { margin: 0 0 var(--space-2); }
 .crumb:hover, a.kicker:hover { color: var(--ink); }
 
 /* ---------- search ---------- */
-/* glass search field from the Liquid Glass kit (see .lg-search) */
-.search-box { margin-bottom: var(--space-5); --lg-fill-a: 0.4; }
+/* solid search field (see .lg-search in ui.css) */
+.search-box { margin-bottom: var(--space-5); }
 .search-box input { font-weight: 500; color: var(--ink); }
 #results .note { margin-top: 0; }
 
