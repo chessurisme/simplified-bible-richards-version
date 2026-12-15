@@ -1,8 +1,8 @@
 /*! Liquid Glass UI 1.0 — Kyle's glass kit, trimmed for the Bible app. MIT License.
  *
  * What is here (from the kit):
- *   - the glass material: a bent, frosted backdrop with a tint, a bevel, a rim of light and a glow
- *     (Chrome/Edge/Android bend what is behind; Safari and Firefox get the frosted look)
+ *   - the glass material: a frosted backdrop with a tint, a bevel, a rim of light and a glow
+ *     (the kit's bent "live" glass was removed on Kyle's ask: frosted only, and lighter)
  *   - springs, the "press" grow + glow, and squash-and-stretch
  *   - switch, slider, segmented control and a menu that grows out of its button
  *
@@ -11,19 +11,9 @@
  */
 const W = window;
 const D = document;
-const ROOT = D.documentElement;
-const NS = 'http://www.w3.org/2000/svg';
 const RM = W.matchMedia('(prefers-reduced-motion: reduce)');
 const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
-const UA = navigator.userAgent;
-
-/* ---------- What can this browser do? ---------- */
-// Only Chromium can run an SVG filter on what is *behind* an element.
-export const chromium = /(?:Chrome|Chromium)\/\d+/.test(UA) && !/CriOS|FxiOS|EdgiOS/.test(UA);
-// Kyle (2026-12-15): "No more live glass, just frosted please."
-// So every browser uses the frosted look. To bring the bent "live" glass back on Chrome,
-// change false to: chromium && !!(W.CSS && CSS.supports('backdrop-filter', 'url(#a)'))
-export const canLive = false;
+let uid = 0;
 
 /* ---------- One frame loop for every spring and job ---------- */
 const springs = new Set();
@@ -216,167 +206,20 @@ function aim(px, py) {
   LX.to(dx * 0.7 - 0.105);
   LY.to(dy * 0.7 - 0.28); // lean toward "from above"
 }
-W.addEventListener('pointermove', (e) => aim(e.clientX, e.clientY), { passive: true });
+// Speed: the light turns toward your finger when you touch or click, not on every mouse move.
 W.addEventListener('pointerdown', (e) => aim(e.clientX, e.clientY), { passive: true });
 writeLight();
 
-/* ---------- Bend profiles: the shape of the glass rim ---------- */
-const PROFILES = {
-  squircle: (t) => Math.pow(1 - Math.pow(1 - t, 4), 0.25),
-  circle: (t) => Math.sqrt(1 - (1 - t) * (1 - t)),
-  lip: (t) => {
-    const c = Math.pow(1 - Math.pow(1 - Math.min(1, t * 2), 4), 0.25);
-    const s = t < 0.5 ? 0 : (t - 0.5) * 2;
-    return c * (1 - 0.32 * s * s * (3 - 2 * s));
-  },
-};
-const luts = new Map();
-// For each spot on the rim: how far a ray of light shifts after it enters the glass (Snell's law, n = 1.5).
-function getLUT(name) {
-  let l = luts.get(name);
-  if (l) return l;
-  const f = PROFILES[name] || PROFILES.squircle;
-  const N = 256;
-  const e = 1 / N;
-  let max = 0;
-  l = new Float32Array(N + 1);
-  for (let i = 0; i <= N; i++) {
-    const t = i / N;
-    const a = Math.max(0, t - e);
-    const b = Math.min(1, t + e);
-    const slope = (f(b) - f(a)) / (b - a);
-    const th = Math.atan(Math.abs(slope));
-    const ph = Math.asin(Math.sin(th) / 1.5);
-    const d = (0.35 + f(t)) * Math.tan(th - ph) * Math.sign(slope);
-    l[i] = d;
-    if (Math.abs(d) > max) max = Math.abs(d);
-  }
-  for (let i = 0; i <= N; i++) l[i] /= max || 1;
-  luts.set(name, l);
-  return l;
-}
-// bend vector at one point of a rounded box (x, y in CSS px)
-function fieldAt(p, lut, x, y, out) {
-  const cx = p.w / 2;
-  const cy = p.h / 2;
-  const px = x - cx;
-  const py = y - cy;
-  const r = p.r;
-  const qx = Math.abs(px) - (cx - r);
-  const qy = Math.abs(py) - (cy - r);
-  let dist;
-  let nx;
-  let ny;
-  if (qx > 0 && qy > 0) {
-    const l = Math.sqrt(qx * qx + qy * qy);
-    dist = r - l;
-    nx = qx / l;
-    ny = qy / l;
-  } else if (qx > qy) {
-    dist = r - qx;
-    nx = 1;
-    ny = 0;
-  } else {
-    dist = r - qy;
-    nx = 0;
-    ny = 1;
-  }
-  if (px < 0) nx = -nx;
-  if (py < 0) ny = -ny;
-  let dx = 0;
-  let dy = 0;
-  if (dist > 0 && dist < p.bezel) {
-    const t = (dist / p.bezel) * 256;
-    const i = t | 0;
-    const f = t - i;
-    const m = (lut[i] * (1 - f) + lut[Math.min(256, i + 1)] * f) * p.bend;
-    dx = -nx * m;
-    dy = -ny * m; // look inward
-  }
-  if (p.zoom) {
-    dx -= px * p.zoom;
-    dy -= py * p.zoom;
-  }
-  out[0] = dx;
-  out[1] = dy;
-  return dist;
-}
-// the bend map as an image: red = move sideways, green = move up/down, gray = stay
-const mapC = D.createElement('canvas');
-const mapX = mapC.getContext('2d');
-function makeMap(p) {
-  const w = Math.max(1, Math.round(p.w));
-  const h = Math.max(1, Math.round(p.h));
-  const lut = getLUT(p.profile);
-  const vx = new Float32Array(w * h);
-  const vy = new Float32Array(w * h);
-  const v = [0, 0];
-  let max = 0.5;
-  for (let j = 0, k = 0; j < h; j++)
-    for (let i = 0; i < w; i++, k++) {
-      fieldAt(p, lut, i + 0.5, j + 0.5, v);
-      vx[k] = v[0];
-      vy[k] = v[1];
-      const a = Math.max(Math.abs(v[0]), Math.abs(v[1]));
-      if (a > max) max = a;
-    }
-  mapC.width = w;
-  mapC.height = h;
-  const img = mapX.createImageData(w, h);
-  const d = img.data;
-  const s = 127.5 / max;
-  for (let k = 0, o = 0; k < w * h; k++, o += 4) {
-    d[o] = 127.5 + vx[k] * s;
-    d[o + 1] = 127.5 + vy[k] * s;
-    d[o + 2] = 128;
-    d[o + 3] = 255;
-  }
-  mapX.putImageData(img, 0, 0);
-  return { url: mapC.toDataURL(), max };
-}
-
-// Speed: buttons of the same size share one bend map, so a page redraw does not
-// build (and PNG-encode) the same map again. Keeps the last 24.
-const mapCache = new Map();
-function cachedMap(key, p) {
-  let m = mapCache.get(key);
-  if (m) {
-    mapCache.delete(key);
-  } else {
-    m = makeMap(p);
-    if (mapCache.size >= 24) mapCache.delete(mapCache.keys().next().value);
-  }
-  mapCache.set(key, m);
-  return m;
-}
-
-const LOOK = 0.1; // 0 = clear, 1 = tinted (the kit's "Tint" slider)
-const blurOf = (p) => p.frost + LOOK * 7;
-let uid = 0;
-let defsEl = null;
+/* ---------- Glass: one element of frosted glass ---------- */
+// Frosted only (Kyle, 2026-12-15): a blur of what is behind, plus a tint, bevel, rim and glow.
+// Speed: the blur (backdrop-filter) is only used on glass that FLOATS over the page
+// (bottom bar, top label, More menu, toasts, highlight bar). Glass buttons inside the page
+// and glass inside other glass (switch knob, slider thumb) sit on a plain background,
+// so a blur there would cost work and look the same. They keep the tint, bevel and rim.
 const registry = new Map();
-const defs = () => {
-  if (!defsEl) {
-    const s = D.createElementNS(NS, 'svg');
-    s.setAttribute('aria-hidden', 'true');
-    s.setAttribute('width', '0');
-    s.setAttribute('height', '0');
-    s.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden;pointer-events:none';
-    defsEl = D.createElementNS(NS, 'defs');
-    s.appendChild(defsEl);
-    D.body.appendChild(s);
-  }
-  return defsEl;
-};
-const cm = (i, v, r) => `<feColorMatrix in="${i}" type="matrix" values="${v}" result="${r}"/>`;
-
-/* ---------- Glass: one element of glass ---------- */
 class Glass {
   constructor(el) {
     this.el = el;
-    this.id = ++uid;
-    this.mode = '';
-    this.p = null;
     el.classList.add('lg');
     const fx = D.createElement('span');
     fx.className = 'lg-fx';
@@ -389,170 +232,31 @@ class Glass {
     lit.add(el);
     paintLight(el);
     if (el.hasAttribute('data-lg-press')) press(this);
-    ro.observe(el);
-    this.refresh(true);
+    this.frost();
   }
-  params() {
+  frost() {
     const el = this.el;
+    const flat = el.closest('#app') || el.parentElement?.closest('.lg');
+    el.setAttribute('data-lg-engine', flat ? 'flat' : 'frost');
+    if (flat) return;
+    // read the look once (no re-reading on resize: the blur does not depend on size)
     const cs = getComputedStyle(el);
     const num = (n, d) => {
       const v = parseFloat(cs.getPropertyValue(n));
       return isFinite(v) ? v : d;
     };
-    const w = el.offsetWidth;
-    const h = el.offsetHeight;
-    const br = cs.borderTopLeftRadius;
-    let r = parseFloat(br) || 0;
-    if (br.indexOf('%') > -1) r = (r / 100) * Math.min(w, h);
-    r = Math.min(r, w / 2, h / 2);
-    let bezel = num('--lg-bezel', NaN);
-    if (!isFinite(bezel)) bezel = clamp(Math.min(w, h) * 0.32, 6, 30);
-    bezel = Math.max(1, Math.min(bezel, w / 2, h / 2));
-    let bend = num('--lg-bend', NaN);
-    if (!isFinite(bend)) bend = bezel * 0.9;
-    return {
-      w,
-      h,
-      r,
-      bezel,
-      bend,
-      rainbow: num('--lg-rainbow', 0.3),
-      frost: num('--lg-frost', 1.5),
-      zoom: num('--lg-zoom', 0),
-      sat: num('--lg-saturate', 1.5),
-      profile: cs.getPropertyValue('--lg-profile').trim() || 'squircle',
-    };
-  }
-  refresh(full) {
-    if (!this.el.isConnected) return;
-    const p = this.params();
-    this.p = p;
-    // While the glass moves or changes size, it uses the cheap frosted look (held);
-    // the bent "live" look comes back once it stops. Bending every frame made animations lag.
-    const m = canLive && !this.held && this.el.getAttribute('data-lg-mode') !== 'frost' ? 'live' : 'frost';
-    if (m !== this.mode) {
-      this.teardown();
-      this.mode = m;
-      this.el.setAttribute('data-lg-engine', m);
-      full = true;
-    }
-    if (p.w && p.h) {
-      if (m === 'live') this.live(full);
-      else this.frost();
-    }
-  }
-  scheduleRefresh() {
-    if (this.held && this.mode === 'frost') return; // nothing to redo while moving
-    later('r' + this.id, () => this.refresh());
-  }
-  hold(on) {
-    if (!canLive || this.held === on) return;
-    this.held = on;
-    this.refresh(true);
-  }
-  // Live engine: an SVG filter bends whatever is behind the glass (Chromium only).
-  live(full) {
-    const p = this.p;
-    let f = this.filter;
-    if (!f) {
-      f = D.createElementNS(NS, 'filter');
-      f.id = 'lgf' + this.id;
-      [
-        ['x', '0'],
-        ['y', '0'],
-        ['width', '100%'],
-        ['height', '100%'],
-        ['color-interpolation-filters', 'sRGB'],
-      ].forEach((a) => f.setAttribute(a[0], a[1]));
-      defs().appendChild(f);
-      this.filter = f;
-      full = true;
-    }
-    const key = [p.w, p.h, p.r, p.bezel, p.bend, p.zoom, p.profile].join(',');
-    const now = performance.now();
-    if (key !== this.mapKey) {
-      if (mapCache.has(key) || full || !this.map || now - (this.mapT || 0) > 70) {
-        this.map = cachedMap(key, p);
-        this.mapKey = key;
-        this.mapT = now;
-      } else {
-        clearTimeout(this.mapTO);
-        this.mapTO = setTimeout(() => this.scheduleRefresh(), 90);
-      }
-    }
-    const blur = blurOf(p);
-    const k = p.rainbow * 0.16;
-    const S = this.map.max * 2;
-    const IN = blur > 0.05 ? 's' : 'SourceGraphic';
-    const dm = (sc, res) =>
-      `<feDisplacementMap in="${IN}" in2="m" scale="${sc.toFixed(2)}" xChannelSelector="R" yChannelSelector="G" result="${res}"/>`;
-    let html =
-      (blur > 0.05 ? `<feGaussianBlur in="SourceGraphic" stdDeviation="${blur.toFixed(2)}" result="s"/>` : '') +
-      `<feImage href="${this.map.url}" x="0" y="0" width="${p.w}" height="${p.h}" preserveAspectRatio="none" result="m"/>`;
-    html +=
-      k > 0.001
-        ? dm(S * (1 + k), 'dr') +
-          cm('dr', '1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0', 'r') +
-          dm(S, 'dg') +
-          cm('dg', '0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0', 'g') +
-          dm(S * (1 - k), 'db') +
-          cm('db', '0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0', 'b') +
-          '<feComposite in="r" in2="g" operator="arithmetic" k2="1" k3="1" result="rg"/><feComposite in="rg" in2="b" operator="arithmetic" k2="1" k3="1" result="d"/>'
-        : dm(S, 'd');
-    html += `<feColorMatrix in="d" type="saturate" values="${p.sat}"/>`;
-    if (html !== this.fhtml) {
-      f.innerHTML = html;
-      this.fhtml = html;
-    }
-    const v = `url(#${f.id})`;
-    if (this.el.style.backdropFilter !== v) {
-      this.el.style.backdropFilter = v;
-      this.el.style.webkitBackdropFilter = v;
-    }
-  }
-  // Frost engine: blur, tint and shine with no bending (Safari, Firefox).
-  frost() {
-    const p = this.p;
-    const v = `blur(${(blurOf(p) + 3).toFixed(1)}px) saturate(${p.sat})`;
-    if (this.fv !== v) {
-      this.fv = v;
-      this.el.style.backdropFilter = v;
-      this.el.style.webkitBackdropFilter = v;
-    }
-  }
-  teardown() {
-    if (this.filter) {
-      this.filter.remove();
-      this.filter = null;
-      this.fhtml = '';
-      this.mapKey = '';
-      this.map = null;
-    }
-    this.fv = '';
-    this.el.style.backdropFilter = this.el.style.webkitBackdropFilter = '';
+    const v = `blur(${(num('--lg-frost', 1.5) + 3.7).toFixed(1)}px) saturate(${num('--lg-saturate', 1.5)})`;
+    el.style.backdropFilter = v;
+    el.style.webkitBackdropFilter = v;
   }
   destroy() {
-    this.teardown();
-    clearTimeout(this.mapTO);
-    ro.unobserve(this.el);
+    this.el.style.backdropFilter = this.el.style.webkitBackdropFilter = '';
     registry.delete(this.el);
     lit.delete(this.el);
     this.fx.remove();
     this.el.classList.remove('lg');
   }
 }
-
-const ro = new ResizeObserver((es) =>
-  es.forEach((e) => {
-    const g = registry.get(e.target);
-    if (g) g.scheduleRefresh();
-  }),
-);
-// The app re-checks its glass when you switch dark/light (the tint color changes).
-new MutationObserver(() => registry.forEach((g) => g.scheduleRefresh())).observe(ROOT, {
-  attributes: true,
-  attributeFilter: ['data-theme'],
-});
 
 /* ---------- Touch: the glass grows and glows from your finger ---------- */
 function press(g) {
@@ -605,7 +309,6 @@ function press(g) {
 }
 
 export const add = (el) => (el ? registry.get(el) || new Glass(el) : null);
-export const refresh = (el) => registry.get(el)?.refresh(true);
 
 // Glass whose element left the page (the app redraws pages) is let go.
 export function sweep() {
@@ -961,11 +664,8 @@ export function menu(btn, m, place) {
     s.height = Math.max(1, sp.h.value).toFixed(1) + 'px';
     s.borderRadius = Math.max(0, sp.r.value).toFixed(1) + 'px';
   };
-  // the menu and the glass inside it (switch knob, slider thumb)
-  const g = { hold: (on) => holdIn(m, on) };
   const done = () => {
     if (keys.some((k) => sp[k].moving)) return;
-    g?.hold(false); // stopped: bend the glass again
     if (!open) {
       m.classList.remove('is-open');
       btn.style.opacity = '';
@@ -984,7 +684,6 @@ export function menu(btn, m, place) {
   function show() {
     if (open) return;
     open = true;
-    g?.hold(true);
     const b = rel(btn);
     keys.forEach((k) => sp[k].jump(k === 'r' ? b.h / 2 : b[k]));
     apply();
@@ -1003,7 +702,6 @@ export function menu(btn, m, place) {
     open = false;
     m.classList.remove('is-shown');
     if (!btn.isConnected) return;
-    g?.hold(true);
     const b = rel(btn);
     keys.forEach((k) => sp[k].to(k === 'r' ? b.h / 2 : b[k], { response: 0.34, damping: 0.92 }));
     btn.setAttribute('aria-expanded', 'false');
@@ -1016,19 +714,6 @@ export function menu(btn, m, place) {
       return open;
     },
   };
-}
-
-// While `el` slides or fades (a CSS transition on it), its glass (inside it, or itself)
-// uses the cheap frosted look, and bends again when it stops. Used for the bottom bar
-// and the top label, which slide away while you scroll.
-export const holdIn = (el, on) => registry.forEach((g, gel) => el.contains(gel) && g.hold(on));
-export function holdWhileMoving(el) {
-  let n = 0;
-  const set = (on) => holdIn(el, on);
-  el.addEventListener('transitionrun', (e) => e.target === el && n++ === 0 && set(true));
-  const off = (e) => e.target === el && n > 0 && --n === 0 && set(false);
-  el.addEventListener('transitionend', off);
-  el.addEventListener('transitioncancel', off);
 }
 
 // Turn every [data-lg] inside root into glass, and wire up switches, sliders and segmented controls.
