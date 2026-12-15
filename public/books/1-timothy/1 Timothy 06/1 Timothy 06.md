@@ -24,7 +24,7 @@ Keep teaching these things and encouraging others with them.
 
 **13** In the presence of God, who keeps all things alive, and of Christ Jesus, who also spoke so well in front of Pontius Pilate, I command you **14** to keep this command without fault or blame, until our Lord Jesus Christ appears.
 
-**15** God will bring this about at the proper time — he is the happy and only Ruler, the King over all kings, and the Lord over all lords.
+**15** He will bring this about at the proper time — he is the happy and only Ruler, the King over all kings, and the Lord over all lords.
 
 **16** He alone cannot die, and he lives in light that no one can approach. No human has ever seen him or can see him. To him be honor and power forever. Amen.
 
