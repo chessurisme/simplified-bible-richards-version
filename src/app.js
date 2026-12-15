@@ -86,6 +86,10 @@ function paintDock() {
       <button class="dock-btn" data-focus-on aria-label="Focus mode" title="Focus mode">${icon('circle')}</button>
       ${link('home', '#/', 'house', 'Home')}${moreBtn}
     </div>${moreMenuHtml()}`;
+  } else if (dockTab === 'start') {
+    // The home page (book tiles): Refresh instead of More, so no menu opens here (Kyle's ask).
+    const refreshBtn = `<button class="dock-btn" data-refresh aria-label="Refresh" title="Refresh">${icon('rotate-cw')}</button>`;
+    html = `<div class="dock-bar" data-lg>${link('search', '#/search', 'search', 'Search')}${link('start', '#/', 'house', 'Home')}${refreshBtn}</div>`;
   } else {
     // Home sits in the middle, with Search and More on the sides.
     html = `<div class="dock-bar" data-lg>${link('search', '#/search', 'search', 'Search')}${link('home', '#/', 'house', 'Home')}${moreBtn}</div>${moreMenuHtml()}`;
@@ -514,7 +518,7 @@ function flashVerse(root, v) {
 
 // ---------- pages ----------
 function booksPage() {
-  setTop('Bible', 'home');
+  setTop('Bible', 'start'); // the home page has its own bar: Search · Home · Refresh
   const sections = SECTIONS.map(
     (s) => `
       <section class="group">
