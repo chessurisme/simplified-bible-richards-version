@@ -133,6 +133,8 @@ where.innerHTML = `<span class="where-t"></span>${icon('chevron-down', 16)}`;
 document.body.append(where);
 drawIcons(where);
 LG.add(where);
+LG.holdWhileMoving(where);
+LG.holdWhileMoving(tools); // the bottom bar slides away while you scroll down
 function setWhere(book, n) {
   where.href = `#/${book.id}`;
   where.title = `${book.name} ${n} · pick a chapter`;
