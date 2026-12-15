@@ -3,6 +3,7 @@ import { drawIcons, icon } from './icons.js';
 import bookList from 'virtual:books'; // made by vite.config.js from public/books/
 import { registerSW } from 'virtual:pwa-register'; // Workbox, via vite-plugin-pwa
 import * as LG from './liquid-glass.js'; // Kyle's Liquid Glass UI kit
+import * as UF from './user-font.js'; // your own font for the verses (… menu)
 
 // Pages (in the address bar after #):
 //   #/                      book tiles
@@ -452,6 +453,7 @@ function textHtml(ch, heads = []) {
 // public/outlines.json: { "genesis": { "1": [[1, "Creation of heavens and earth"], ...] } }
 // Only the first level of each chapter's outline, from the NWT "Outline of Contents".
 let outlines = null;
+let outlineData = {}; // the loaded outlines (for redrawing a chapter after a highlight)
 function loadOutlines() {
   outlines ??= fetch(`${import.meta.env.BASE_URL}outlines.json`)
     .then((res) => (res.ok ? res.json() : {}))
@@ -707,7 +709,15 @@ function moreMenuHtml() {
             <span class="lg-slider__thumb"><span class="lg-solid"></span><span class="lg-replica"></span></span>
           </div>
           ${icon('a-arrow-up', 20)}
-        </div>`
+        </div>
+        <label class="more-row link" title="Pick a font file from your device">
+          <span class="lbl">${icon('type', 18)}<span>Verse font</span></span>
+          <span class="more-meta font-name" id="font-name">${esc(UF.fontName || 'MiSans')}</span>
+          <input type="file" id="font-file" class="sr-only" accept="${FONT_TYPES}" />
+        </label>
+        <button class="more-row link" data-font-reset${UF.fontName ? '' : ' hidden'}>
+          <span class="lbl">${icon('undo-2', 18)}<span>Use MiSans again</span></span>
+        </button>`
             : ''
         }
         <div class="more-row">
@@ -747,12 +757,14 @@ tools.addEventListener('click', (e) => {
   }
   if (e.target.closest('[data-theme-set], [data-haptics], .lg-slider')) return; // handled below
   if (e.target.closest('[data-refresh]')) return refreshApp(e.target.closest('[data-refresh]'));
+  if (e.target.closest('[data-font-reset]')) return resetFont();
   if (e.target.closest('[data-focus-on]')) return setFocus(true);
   if (e.target.closest('[data-focus-off]')) return setFocus(false);
   if (e.target.closest('a.more-row.link')) setMenu(false);
 });
 // Haptics switch (the glass switch sends "change")
 tools.addEventListener('change', (e) => {
+  if (e.target.id === 'font-file') return pickFont(e.target);
   const sw = e.target.closest('[data-haptics]');
   if (!sw) return;
   haptics = sw.getAttribute('aria-checked') === 'true';
@@ -769,6 +781,41 @@ function setFocus(on) {
   focusMode = on;
   store.set('focusMode', on);
   route();
+}
+
+// ---------- your own verse font ----------
+// Any font file works: .ttf, .otf, .woff, .woff2. (Phones name font files in many ways,
+// so the list is wide; a file that is not a font is turned away with a message.)
+const FONT_TYPES =
+  '.ttf,.otf,.woff,.woff2,.ttc,font/ttf,font/otf,font/woff,font/woff2,font/collection,font/sfnt,application/font-sfnt,application/x-font-ttf,application/x-font-otf,application/font-woff,application/vnd.ms-opentype';
+function paintFontRow() {
+  const name = document.getElementById('font-name');
+  if (name) name.textContent = UF.fontName || 'MiSans';
+  const again = tools.querySelector('[data-font-reset]');
+  if (again) again.hidden = !UF.fontName;
+}
+async function pickFont(input) {
+  const file = input.files?.[0];
+  input.value = ''; // so picking the same file again still works
+  if (!file) return;
+  try {
+    const name = await UF.useFile(file);
+    toast(`Verse font: ${name}. Saved for offline.`);
+    store.set('highlightsUsed', true); // ask the browser to keep the app's saved data
+    keepData();
+  } catch (err) {
+    toast(
+      err.message === 'big' ? 'That file is too big (25 MB at most).'
+        : err.message === 'bad' ? 'That file is not a font we can use.'
+          : 'Could not save the font.',
+    );
+  }
+  paintFontRow();
+}
+async function resetFont() {
+  await UF.reset();
+  paintFontRow();
+  toast('Verse font: MiSans');
 }
 
 // close the menu when you click away or press Escape
@@ -849,11 +896,19 @@ async function readPage(book, n, verse) {
   } catch (err) {
     return missingPage(book, n, err);
   }
+  // A saved verse font loads from this device in a moment; wait for it (at most 0.6 s)
+  // so the text does not jump from one font to the other.
+  if (UF.fontName) {
+    const at = location.hash;
+    await Promise.race([UF.ready, new Promise((ok) => setTimeout(ok, 600))]);
+    if (location.hash !== at) return;
+  }
   rememberRead(book.id, n);
   document.body.classList.add('reading');
   if (!focusMode) return normalRead(book, n, ch, verse);
   const at = location.hash;
   const outline = await loadOutlines();
+  outlineData = outline;
   if (location.hash !== at) return; // moved to another page meanwhile
   return focusRead(book, n, ch, verse, outline);
 }
@@ -1080,7 +1135,10 @@ function paintHighlights(section) {
 function repaint(section) {
   const ch = cache.get(keyOf(section));
   if (!ch) return;
-  section.querySelector('.text').innerHTML = textHtml(ch);
+  // In focus mode, keep the outline titles when the text is redrawn.
+  const heads = section.closest('.focus') ? outlineData[section.dataset.book]?.[section.dataset.ch] || [] : [];
+  section.querySelector('.text').innerHTML = textHtml(ch, heads);
+  if (heads.length) paintOutlineMarks(section);
   paintHighlights(section);
 }
 

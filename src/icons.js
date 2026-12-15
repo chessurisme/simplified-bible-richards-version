@@ -34,6 +34,8 @@ import {
   RotateCw,
   Vibrate,
   WifiOff,
+  Type,
+  Undo2,
 } from 'lucide';
 
 const ICONS = {
@@ -69,6 +71,8 @@ const ICONS = {
   'rotate-cw': RotateCw,
   'vibrate': Vibrate,
   'wifi-off': WifiOff,
+  'type': Type,
+  'undo-2': Undo2,
 };
 
 // Turn every <i data-icon="name"></i> inside `root` into an SVG icon.
