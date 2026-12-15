@@ -424,7 +424,9 @@ class Glass {
     if (!this.el.isConnected) return;
     const p = this.params();
     this.p = p;
-    const m = canLive && this.el.getAttribute('data-lg-mode') !== 'frost' ? 'live' : 'frost';
+    // While the glass moves or changes size, it uses the cheap frosted look (held);
+    // the bent "live" look comes back once it stops. Bending every frame made animations lag.
+    const m = canLive && !this.held && this.el.getAttribute('data-lg-mode') !== 'frost' ? 'live' : 'frost';
     if (m !== this.mode) {
       this.teardown();
       this.mode = m;
@@ -437,7 +439,13 @@ class Glass {
     }
   }
   scheduleRefresh() {
+    if (this.held && this.mode === 'frost') return; // nothing to redo while moving
     later('r' + this.id, () => this.refresh());
+  }
+  hold(on) {
+    if (!canLive || this.held === on) return;
+    this.held = on;
+    this.refresh(true);
   }
   // Live engine: an SVG filter bends whatever is behind the glass (Chromium only).
   live(full) {
@@ -950,8 +958,12 @@ export function menu(btn, m, place) {
     s.height = Math.max(1, sp.h.value).toFixed(1) + 'px';
     s.borderRadius = Math.max(0, sp.r.value).toFixed(1) + 'px';
   };
+  // the menu and the glass inside it (switch knob, slider thumb)
+  const g = { hold: (on) => holdIn(m, on) };
   const done = () => {
-    if (!open && keys.every((k) => !sp[k].moving)) {
+    if (keys.some((k) => sp[k].moving)) return;
+    g?.hold(false); // stopped: bend the glass again
+    if (!open) {
       m.classList.remove('is-open');
       btn.style.opacity = '';
     }
@@ -969,6 +981,7 @@ export function menu(btn, m, place) {
   function show() {
     if (open) return;
     open = true;
+    g?.hold(true);
     const b = rel(btn);
     keys.forEach((k) => sp[k].jump(k === 'r' ? b.h / 2 : b[k]));
     apply();
@@ -987,6 +1000,7 @@ export function menu(btn, m, place) {
     open = false;
     m.classList.remove('is-shown');
     if (!btn.isConnected) return;
+    g?.hold(true);
     const b = rel(btn);
     keys.forEach((k) => sp[k].to(k === 'r' ? b.h / 2 : b[k], { response: 0.34, damping: 0.92 }));
     btn.setAttribute('aria-expanded', 'false');
@@ -999,6 +1013,19 @@ export function menu(btn, m, place) {
       return open;
     },
   };
+}
+
+// While `el` slides or fades (a CSS transition on it), its glass (inside it, or itself)
+// uses the cheap frosted look, and bends again when it stops. Used for the bottom bar
+// and the top label, which slide away while you scroll.
+export const holdIn = (el, on) => registry.forEach((g, gel) => el.contains(gel) && g.hold(on));
+export function holdWhileMoving(el) {
+  let n = 0;
+  const set = (on) => holdIn(el, on);
+  el.addEventListener('transitionrun', (e) => e.target === el && n++ === 0 && set(true));
+  const off = (e) => e.target === el && n > 0 && --n === 0 && set(false);
+  el.addEventListener('transitionend', off);
+  el.addEventListener('transitioncancel', off);
 }
 
 // Turn every [data-lg] inside root into glass, and wire up switches, sliders and segmented controls.
