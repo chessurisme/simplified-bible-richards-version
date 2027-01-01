@@ -10,7 +10,7 @@
 
 **5** Keep acting wisely toward people who are not believers, making good use of your time.
 
-**6** Let your words always be kind, seasoned with wisdom, so that you will know how to answer each person properly.
+**6** Let your words always be kind, seasoned with salt, so that you will know how to answer each person properly.
 
 **7** Tychicus, my dear brother, faithful helper, and fellow worker in the Lord, will tell you all the news about me.
 
